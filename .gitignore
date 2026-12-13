@@ -1,0 +1,18 @@
+# provided data and duplicates
+dataset/
+/marketing_requests.csv
+
+# environments, secrets
+.venv/
+.env
+.env.*
+*.key
+
+# caches and run artifacts
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.cache/
+outputs/
+checkpoints/
