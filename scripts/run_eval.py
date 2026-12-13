@@ -101,7 +101,7 @@ def main() -> int:
             note=(
                 f"Of the {len(evals)} requests, "
                 f"{sum(1 for r in ckpt.values() if r.get('meta', {}).get('model'))} were completed by the "
-                "models (usage below); the rest received the verified model-free reference plan and used no "
+                "models (usage below); the rest received the reference-rule plan and used no "
                 "tokens. Cached replays carry the original call's tokens."
             ),
         )

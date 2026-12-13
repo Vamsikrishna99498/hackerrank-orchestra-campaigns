@@ -1,7 +1,7 @@
 """Sequential runner with a per-case checkpoint, so a run can stop and resume.
 
 A model-quota or outage stop (LLMUnavailable) ends the run cleanly and keeps everything finished.
-Any other unexpected error in one case is recorded and that case gets a model-free reference plan,
+Any other unexpected error in one case is recorded and that case gets a rule-based reference plan,
 so one bad case never stops the other 499.
 """
 

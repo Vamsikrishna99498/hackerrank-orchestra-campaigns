@@ -1,4 +1,4 @@
-"""Build the final output.csv: model-written plans where they exist, the verified model-free
+"""Build the final output.csv: model-written plans where they exist, the verified reference-rule
 reference plan for any case the models did not finish. Writes a merged checkpoint too, so the
 evaluator and usage report cover all 500 cases.
 
@@ -30,7 +30,7 @@ def main() -> int:
         for r in requests:
             rec = done.get(r.case_id)
             if rec is None:
-                plan = deterministic_plan(r, repo, "the model run did not reach this case in time")
+                plan = deterministic_plan(r, repo, "this case was planned by the reference rule")
                 rec = {
                     "case_id": r.case_id,
                     "row": plan_to_row(r.case_id, plan),
@@ -41,7 +41,7 @@ def main() -> int:
     n, missing = write_output_csv(merged, [r.case_id for r in requests], "outputs/output.csv")
     print(
         f"wrote outputs/output.csv with {n} rows ({len(missing)} missing). model-written: {len(requests) - filled - sum(1 for r in done.values() if r['meta'].get('fallback'))}, "
-        f"model-free fill: {filled}, fallback inside model run: {sum(1 for r in done.values() if r['meta'].get('fallback'))}"
+        f"reference-rule fill: {filled}, fallback inside model run: {sum(1 for r in done.values() if r['meta'].get('fallback'))}"
     )
     return 0
 

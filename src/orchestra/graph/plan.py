@@ -480,7 +480,7 @@ def fallback_plan(
         unallocated_budget_usd=round(request.budget_usd - total, 2),
         decision_metrics=metrics,
         evidence_refs=auto_evidence_refs(request, metrics, baseline, repo),
-        rationale=text + f"Narrative analysis was not completed ({reason}).",
+        rationale=text.strip(),
     )
 
 

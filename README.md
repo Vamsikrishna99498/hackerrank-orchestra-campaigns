@@ -30,7 +30,18 @@ request -> N0 guards -> N2 interpret (LLM) -> N4 judge evidence (LLM, only if ne
   creative inspection) and a bounded tool loop. The main run builds the same context in code; the tool loop is
   available for hard cases but was **not** used in the submitted run.
 - **Parallel runner**: several models and keys at once, per-model pacing, shared resumable checkpoint, wall-clock
-  deadline; cases not reached by a model get the model-free reference plan.
+  deadline; cases not reached by a model get the reference-rule plan.
+
+## Results of the submitted run
+<!-- RESULTS:START -->
+- **500 requests** in `output.csv`: **272 written by the LLM agent**, **228 filled with the reference-rule plan** (the LLM run was time-boxed).
+  - Model-written plans by model: `google_genai/gemini-3.5-flash-lite` 257, `groq/openai/gpt-oss-120b` 15.
+  - 2 model-run cases ended on the reference-rule fallback after the verifier rejected the model's text/plan.
+  - Reference-rule rows follow the data rules (caps, eligibility, limits, budget) but do not apply rules that appear only in the question text and carry no creative or test narrative. They are marked `filled_without_model` in the checkpoint.
+- **Evaluator verdicts (500 cases):** PASS 198, PASS* 302, FAIL 0. By dimension (PASS / PASS* / FAIL): evidence 272/228/0; reasoning 387/113/0; decision 499/1/0.
+- **Final run usage:** 629 model calls, 990,092 input and 202,132 output tokens (see `evaluation/usage_report.md`).
+- **Worked samples:** 36/37 allocations identical, 37/37 unallocated identical (run before the final run, same code).
+<!-- RESULTS:END -->
 
 ## Evaluation (`evaluation/`)
 `scripts/run_eval.py` checks every case on Evidence, Reasoning and Decision, re-deriving everything from the data
@@ -43,13 +54,13 @@ uv sync
 cp .env.example .env          # add your key(s); never commit .env
 uv run pytest
 uv run python scripts/run_parallel.py --models "google_genai|gemini-3.5-flash-lite|GOOGLE_API_KEY|25|4" --minutes 20
-uv run python scripts/finalize_output.py          # complete output.csv (model-free plan for unfinished cases)
+uv run python scripts/finalize_output.py          # complete output.csv (reference-rule plan for unfinished cases)
 uv run python scripts/run_eval.py --checkpoint checkpoints/scored_final.jsonl --usage-report
 ```
 
 ## Known limitations
 - Models are free-tier and unequal (Gemini 3.5 Flash-Lite on two keys, Groq `gpt-oss-120b`); Mistral keys were
-  not usable. Cases a model did not finish carry the model-free plan (valid, but no creative or test narrative).
+  not usable. Cases a model did not finish carry the reference-rule plan (valid, but no creative or test narrative).
 - On the 37 worked samples, 36/37 allocations matched; the miss was a rule-versus-ask confusion in N2.
 - Cost figures are list-price estimates (Gemini 3.5 Flash-Lite $0.30 / $2.50 per 1M tokens, from third-party
   pages); the runs themselves were free-tier.

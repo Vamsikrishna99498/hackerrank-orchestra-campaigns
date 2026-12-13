@@ -2,7 +2,7 @@
 
 Each model has its own client (its own quota and pace); each thread has its own repository.
 If a model runs out of quota its worker stops and puts the case back, so the other models carry
-on. A wall-clock deadline lets the caller keep whatever finished and fill the rest model-free.
+on. A wall-clock deadline lets the caller keep whatever finished and fill the rest rule-based.
 """
 
 from __future__ import annotations
