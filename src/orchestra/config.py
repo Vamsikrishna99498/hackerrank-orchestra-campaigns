@@ -9,6 +9,7 @@ from __future__ import annotations
 import os
 from pathlib import Path
 
+from dotenv import load_dotenv
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
@@ -29,3 +30,13 @@ class Settings(BaseSettings):
     def api_key(self) -> str | None:
         """Value of the key variable. Used only when building the client; never log it."""
         return os.environ.get(self.llm_api_key_env)
+
+
+def load_settings(env_file: str | Path = ".env") -> Settings:
+    """Load `env_file` into the process environment (real variables win), then read Settings.
+
+    Loading into os.environ is what lets `api_key()` and LangChain's own variables
+    (e.g. LANGSMITH_*) see values kept in .env. Values are never printed or logged.
+    """
+    load_dotenv(dotenv_path=Path(env_file), override=False)
+    return Settings()

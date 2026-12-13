@@ -6,7 +6,7 @@ from collections.abc import Sequence
 
 from pydantic import BaseModel
 
-from orchestra.config import Settings
+from orchestra.config import Settings, load_settings
 from orchestra.llm.cache import DiskCache
 from orchestra.llm.client import LLMClient
 from orchestra.llm.types import BackendResult, Message, MissingApiKey
@@ -56,7 +56,7 @@ class LangChainBackend:
 
 
 def build_client(settings: Settings | None = None) -> LLMClient:
-    s = settings or Settings()
+    s = settings or load_settings()
     return LLMClient(
         LangChainBackend(s),
         cache=DiskCache(s.llm_cache_dir),

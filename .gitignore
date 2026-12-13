@@ -6,6 +6,7 @@ dataset/
 .venv/
 .env
 .env.*
+!.env.example
 *.key
 
 # caches and run artifacts

@@ -1,7 +1,7 @@
 import pytest
 from pydantic import BaseModel
 
-from orchestra.config import Settings
+from orchestra.config import Settings, load_settings
 from orchestra.llm.cache import DiskCache
 from orchestra.llm.client import LLMClient
 from orchestra.llm.factory import LangChainBackend
@@ -113,3 +113,18 @@ def test_missing_key_fails_clearly_before_any_network_call(monkeypatch):
     monkeypatch.delenv("KEY_THAT_IS_NOT_SET", raising=False)
     with pytest.raises(MissingApiKey, match="KEY_THAT_IS_NOT_SET"):
         LangChainBackend(Settings())
+
+
+def test_load_settings_reads_dotenv_but_real_env_wins(tmp_path, monkeypatch):
+    env = tmp_path / ".env"
+    env.write_text("LLM_MODEL=from-dotenv\nLLM_PROVIDER=from-dotenv\nMY_DOTENV_KEY=abc\n")
+    for name in ("LLM_MODEL", "MY_DOTENV_KEY"):
+        monkeypatch.setenv(name, "placeholder")  # registers the variable for restore on teardown
+        monkeypatch.delenv(name)
+    monkeypatch.setenv("LLM_PROVIDER", "from-real-env")
+    s = load_settings(env)
+    assert s.llm_model == "from-dotenv"  # taken from the file
+    assert s.llm_provider == "from-real-env"  # real environment variable has priority
+    import os
+
+    assert os.environ["MY_DOTENV_KEY"] == "abc"  # visible to api_key() and LangChain
