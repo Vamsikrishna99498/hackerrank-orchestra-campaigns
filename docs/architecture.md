@@ -24,7 +24,7 @@ flowchart LR
         CCACHE[(creative cache JSON)]
     end
 
-    subgraph LLMKIT[LLM kit ⬜]
+    subgraph LLMKIT[LLM kit ✅ written]
         FAC[factory<br/>LLM_PROVIDER / LLM_MODEL / key env name]
         CACHE[(response cache)]
         RATE[rate limiter + retry]
@@ -69,6 +69,7 @@ flowchart LR
 
 ```mermaid
 flowchart TD
+    N0["N0 input guards — code ✅<br/>check_request (errors stop the case, warnings logged)<br/>injection tripwire = log only"]
     N1["N1 load_case — code ✅<br/>set ctx(as_of, event, metric)<br/>brief · scopes · slots"]
     N2["N2 interpret_case — LLM ⬜<br/>CaseCard: asks[], per-ad values from text,<br/>test prices/deadline, special rules"]
     N3["N3 build_evidence — code ✅<br/>delivery + pooled rows, caps,<br/>pending / upcoming limits, deadline timing"]
@@ -81,7 +82,7 @@ flowchart TD
     N8{"N8 verify — code ⬜<br/>budget sum · caps · eligibility<br/>limit pass · IDs real and visible at as_of"}
     N9["N9 write_row — code ⬜<br/>8 columns → checkpoint → output.csv"]
 
-    N1 --> N2 --> N3 --> FLAG
+    N0 --> N1 --> N2 --> N3 --> FLAG
     FLAG -- yes --> LOOP --> N4
     FLAG -- no --> N4
     N4 --> N5 --> N6 --> N7 --> N8
@@ -93,6 +94,7 @@ flowchart TD
 
 | Decision | Who | Why |
 |---|---|---|
+| Request sanity, injection tripwire, fencing untrusted text in prompts | Code (N0) | Dataset is clean today; cheap insurance. Tripwire logs, never blocks |
 | Which reports are visible at the cutoff, status, pending vs confirmed | Code (views) | Pure rule; must never be skipped |
 | Does a `measurement_definition` disqualify a number (placeholder, dashboard, open review)? | LLM (N4) | Needs reading; 2 scored cases show the latest snapshot can be the wrong one |
 | Cost per outcome, net value, rates, limit pass/fail, tolerable count, projections | Code | Exact math, tested on 270 sample rows |
@@ -138,15 +140,17 @@ flowchart TD
 
 ```
 src/orchestra/
+  guards/    input.py: check_request · scan_untrusted_text · wrap_untrusted ✅
   schemas/   request ✅  output (metric rows ✅; allocations, comparisons, evidence ⬜)
   data/      views.sql ✅  repository.py ✅
   metrics/   calculators ✅  decision ✅
-  llm/       factory · cache · rate limit · usage · fake        ⬜ (Step 3)
+  config.py  Settings (env only; key variable name, never the key) ✅
+  llm/       types · cache · usage · client · fake · factory   ✅ written (Step 3)
   creative/  keyframes · VLM description cache                  ⬜ (Step 4)
   tools/     LangChain tools over data + creative cache          ⬜ (Step 5)
   graph/     state · nodes N1–N9 · build                        ⬜ (Step 5)
   eval/      checks · judge · sample scoring · reports          ⬜ (Step 6)
 scripts/     preprocess_media · run_agent · run_eval            ⬜
-tests/       repository ✅ metrics ✅
+tests/       repository ✅ metrics ✅ guards · llm (written)
 evaluation/  evaluation.md · usage_report.md                    ⬜ (final run)
 ```
