@@ -14,10 +14,10 @@ DATASET = Path(__file__).resolve().parents[1] / "dataset"
 
 
 # ------------------------------------------------------------------ pure math
-def test_rate_rounds_half_up_not_bankers():
+def test_rate_rounds_like_the_worked_samples():
     assert calc.rate_pct(1, 8) == 12.5
-    assert calc.rate_pct(1, 16) == 6.25
-    assert calc.rate_pct(267.5, 10000) == 2.68  # 2.675 exactly -> half-up
+    assert calc.rate_pct(1, 32) == 3.12  # 3.125 -> sample answer says 3.12 (float round)
+    assert calc.rate_pct(1, 3) == 33.33
     assert calc.rate_pct(None, 10) is None
     assert calc.rate_pct(3, 0) is None
 
@@ -87,7 +87,7 @@ def test_decision_metrics_match_all_sample_rows():
                 if want["value"] is None:
                     assert have.value is None, ctx
                 else:
-                    assert have.value == pytest.approx(want["value"], abs=0.011), ctx
+                    assert have.value == want["value"], ctx  # exact, no tolerance
             assert got.secondary.meets_limit == row["secondary"]["meets_limit"], ctx
             assert got.secondary.operator == row["secondary"]["operator"], ctx
             assert got.secondary.limit == row["secondary"]["limit"], ctx

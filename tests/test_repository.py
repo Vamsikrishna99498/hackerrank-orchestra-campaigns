@@ -37,7 +37,7 @@ def test_case_01_delivery_metrics(repo, requests):
     assert [m[k]["cost_per_outcome"] for k in sorted(m)] == [6.0, 9.0, 6.0, 10.0]
     assert m["delivery_01"]["secondary_rate_pct"] == 12.0  # 3 of 25, over the 10% limit
     assert m["delivery_02"]["secondary_rate_pct"] == 4.0
-    assert m["delivery_03"]["secondary_rate_pct"] == 3.33
+    assert m["delivery_03"]["secondary_rate_pct"] == pytest.approx(3.33, abs=0.01)
     # Seattle text uninstall report settles after the cutoff, so it is pending, with no rate
     assert m["delivery_04"]["secondary_status"] == "pending"
     assert m["delivery_04"]["secondary_rate_pct"] is None

@@ -1,4 +1,5 @@
--- Evidence views. All of them read the one-row temp table `ctx`, so the evidence cutoff
+-- Evidence views. Rates and costs here are unrounded; metrics/ rounds them for output.
+-- All of them read the one-row temp table `ctx`, so the evidence cutoff
 -- (as_of) is applied everywhere and cannot be forgotten by a caller.
 -- Attached schemas: ads_db, case_scopes_db, ad_limits_db, delivery_report_db,
 -- outcome_reports_db, secondary_reports_db, ab_tests_db, video_segment_metrics_db.
@@ -66,7 +67,7 @@ WITH vis AS (
                 WHEN r.settles_on IS NOT NULL AND r.settles_on > ctx.as_of THEN 'pending'
                 ELSE 'confirmed' END AS status,
            CASE WHEN r.numerator IS NOT NULL AND r.denominator > 0
-                THEN ROUND(100.0 * r.numerator / r.denominator, 2) END AS rate_pct,
+                THEN 100.0 * r.numerator / r.denominator END AS rate_pct,
            (r.metric = ctx.secondary_metric) AS is_target_metric
     FROM secondary_reports_db.secondary_reports r, ctx
     WHERE r.reported_on <= ctx.as_of
@@ -89,7 +90,7 @@ SELECT d.delivery_id, d.scope_id, d.ad_id, d.delivery_date,
        o.measurement_definition AS outcome_definition,
        COALESCE(o.n_snapshots, 0) AS outcome_snapshots,
        CASE WHEN o.status = 'confirmed' AND o.count > 0
-            THEN ROUND(d.spend_usd / o.count, 2) END AS cost_per_outcome,
+            THEN d.spend_usd / o.count END AS cost_per_outcome,
        s.report_id AS secondary_report_id, s.numerator AS secondary_numerator,
        s.denominator AS secondary_denominator, s.window_days AS secondary_window_days,
        COALESCE(s.status, 'unavailable') AS secondary_status,
@@ -128,13 +129,13 @@ SELECT agg.*,
        CASE WHEN n_outcome_confirmed = n_deliveries THEN 'confirmed'
             WHEN n_outcome_confirmed > 0 THEN 'partial'
             WHEN n_outcome_pending > 0 THEN 'pending' ELSE 'unavailable' END AS outcome_status,
-       CASE WHEN outcomes > 0 THEN ROUND(spend_confirmed_usd / outcomes, 2) END
+       CASE WHEN outcomes > 0 THEN spend_confirmed_usd / outcomes END
             AS cost_per_outcome,
        CASE WHEN n_secondary_confirmed = n_deliveries THEN 'confirmed'
             WHEN n_secondary_confirmed > 0 THEN 'partial'
             WHEN n_secondary_pending > 0 THEN 'pending' ELSE 'unavailable' END AS secondary_status,
        CASE WHEN secondary_denominator > 0
-            THEN ROUND(100.0 * secondary_numerator / secondary_denominator, 2) END
+            THEN 100.0 * secondary_numerator / secondary_denominator END
             AS secondary_rate_pct
 FROM agg;
 

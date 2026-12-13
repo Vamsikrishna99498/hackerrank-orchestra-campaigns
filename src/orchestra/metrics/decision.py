@@ -64,6 +64,7 @@ def build_decision_metrics(
 
         sec_status = _STATUS[p["secondary_status"]]
         num, den = p["secondary_numerator"], p["secondary_denominator"]
+        rate = calc.rate_pct(num, den) if sec_status != "unavailable" else None
         verdict = (
             calc.meets_limit(num, den, request.secondary_operator, request.secondary_limit_pct)
             if sec_status == "confirmed"
@@ -80,7 +81,7 @@ def build_decision_metrics(
                 ),
                 secondary=SecondaryMetric(
                     name=request.secondary_metric,
-                    value=p["secondary_rate_pct"] if sec_status != "unavailable" else None,
+                    value=rate,
                     status=sec_status,
                     operator=request.secondary_operator,
                     limit=request.secondary_limit_pct,
@@ -89,3 +90,22 @@ def build_decision_metrics(
             )
         )
     return rows
+
+
+def build_case_metrics(
+    request: MarketingRequest,
+    repo: Any,
+    *,
+    value_per_outcome: Mapping[str, float] | float | None = None,
+    incentive_per_outcome: float | None = None,
+) -> list[DecisionMetricRow]:
+    """decision_metrics_json rows for the current case: every ELIGIBLE (scope, ad) slot with
+    deliveries, one row per pair. (The worked samples list exactly these slots.)"""
+    eligible = {(s["scope_id"], s["ad_id"]) for s in repo.slots() if s["eligible"] != 0}
+    pooled = [p for p in repo.pooled_metrics() if (p["scope_id"], p["ad_id"]) in eligible]
+    return build_decision_metrics(
+        request,
+        pooled,
+        value_per_outcome=value_per_outcome,
+        incentive_per_outcome=incentive_per_outcome,
+    )

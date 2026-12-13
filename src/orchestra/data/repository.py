@@ -147,3 +147,108 @@ class Repository:
         for path, start, end in rows:
             out.setdefault(path, []).append((start, end))
         return out
+
+    # ------------------------------------------------------ citation checking
+    def _delivery_in_scope(self, delivery_id: str) -> bool:
+        row = self._con.execute(
+            """SELECT 1 FROM v_delivery v, ctx WHERE v.delivery_id = ?
+               AND ((v.case_id = ctx.case_id AND v.ad_source = 'campaign')
+                    OR (v.ad_source = 'peer' AND v.campaign_id = ctx.campaign_id))""",
+            (delivery_id,),
+        ).fetchone()
+        return row is not None
+
+    def source_status(self, source_id: str) -> str:
+        """Can this ID be cited as evidence for the current case?
+
+        'ok'           exists, belongs to this case (or a peer of its campaign), visible at as_of
+        'unknown'      no such record
+        'after_cutoff' exists but was reported after the evidence cutoff
+        'out_of_scope' exists but belongs to another case
+        'unsupported'  not a recognised kind of source
+        """
+        if self.request is None:
+            raise RuntimeError("call set_case() before querying evidence")
+        req, cutoff = self.request, self.request.as_of.isoformat()
+        kind = source_id.rsplit("_", 1)[0] if "_" in source_id else source_id
+
+        def dated(sql: str, delivery_col: bool = True) -> str:
+            row = self._con.execute(sql, (source_id,)).fetchone()
+            if row is None:
+                return "unknown"
+            if delivery_col and not self._delivery_in_scope(row[0]):
+                return "out_of_scope"
+            return "ok" if row[1] <= cutoff else "after_cutoff"
+
+        if kind == "case":
+            return "ok" if source_id == req.case_id else "out_of_scope"
+        if kind == "campaign":
+            return "ok" if source_id == req.campaign_id else "out_of_scope"
+        if kind == "ad":
+            row = self._con.execute(
+                "SELECT 1 FROM ads_db.ads WHERE ad_id = ?", (source_id,)
+            ).fetchone()
+            return "ok" if row else "unknown"
+        if kind == "scope":
+            row = self._con.execute(
+                "SELECT case_id FROM case_scopes_db.case_scopes WHERE scope_id = ?", (source_id,)
+            ).fetchone()
+            if row is None:
+                return "unknown"
+            if row[0] == req.case_id:
+                return "ok"
+            peer = self._con.execute(
+                "SELECT 1 FROM v_delivery v, ctx WHERE v.scope_id = ? AND v.ad_source = 'peer' "
+                "AND v.campaign_id = ctx.campaign_id",
+                (source_id,),
+            ).fetchone()
+            return "ok" if peer else "out_of_scope"
+        if kind == "delivery":
+            row = self._con.execute(
+                "SELECT delivery_id, delivery_date FROM delivery_report_db.delivery_report "
+                "WHERE delivery_id = ?",
+                (source_id,),
+            ).fetchone()
+            if row is None:
+                return "unknown"
+            if not self._delivery_in_scope(source_id):
+                return "out_of_scope"
+            return "ok" if row[1] <= cutoff else "after_cutoff"
+        if kind == "outcome-report":
+            return dated(
+                "SELECT delivery_id, reported_on FROM outcome_reports_db.outcome_reports "
+                "WHERE report_id = ?"
+            )
+        if kind == "secondary-report":
+            return dated(
+                "SELECT delivery_id, reported_on FROM secondary_reports_db.secondary_reports "
+                "WHERE report_id = ?"
+            )
+        if kind == "video-segment":
+            return dated(
+                "SELECT delivery_id, reported_on FROM video_segment_metrics_db."
+                "video_segment_metrics WHERE segment_report_id = ?"
+            )
+        if kind == "ad-limit":
+            row = self._con.execute(
+                "SELECT l.scope_id, l.reported_on, s.case_id FROM ad_limits_db.ad_limits l "
+                "JOIN case_scopes_db.case_scopes s ON s.scope_id = l.scope_id "
+                "WHERE l.limit_id = ?",
+                (source_id,),
+            ).fetchone()
+            if row is None:
+                return "unknown"
+            if row[2] != req.case_id:
+                return "out_of_scope"
+            return "ok" if row[1] <= cutoff else "after_cutoff"
+        if kind == "ab-test":
+            rows = self._con.execute(
+                "SELECT delivery_id, reported_on FROM ab_tests_db.ab_tests WHERE comparison_id = ?",
+                (source_id,),
+            ).fetchall()
+            if not rows:
+                return "unknown"
+            if not any(self._delivery_in_scope(r[0]) for r in rows):
+                return "out_of_scope"
+            return "ok" if any(r[1] <= cutoff for r in rows) else "after_cutoff"
+        return "unsupported"
