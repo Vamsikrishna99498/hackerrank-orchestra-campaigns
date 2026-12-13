@@ -122,7 +122,7 @@ def test_reports_are_written(repo, reqs, answers, tmp_path):
             label="x", model="m", input_tokens=1000, output_tokens=200, cached=True, case_id="c2"
         ),
     ]
-    write_usage_report(recs, 2, tmp_path / "u.md", prices={"m": (0.10, 0.40)})
+    write_usage_report([("Run", recs, 2)], tmp_path / "u.md", prices={"m": (0.10, 0.40)})
     u = (tmp_path / "u.md").read_text()
     assert (
         "2,000" in u and "Average tokens | 1,200" in u and "0.0004" in u

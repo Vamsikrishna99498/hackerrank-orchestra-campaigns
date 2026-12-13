@@ -124,25 +124,13 @@ def write_evaluation_md(
     Path(path).write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
-def write_usage_report(
+def _usage_table(
     records: list[UsageRecord],
     n_requests: int,
-    path: str | Path,
-    *,
-    prices: dict[str, tuple[float, float]] | None = None,
-    note: str = "",
-) -> None:
-    """prices: model -> (USD per million input tokens, USD per million output tokens)."""
+    prices: dict[str, tuple[float, float]] | None,
+) -> tuple[list[str], float | None]:
     s = summarize(records)
     lines = [
-        "# Token usage and cost",
-        "",
-        note
-        or "Usage logged by the LLM client for every model call (cache replays are listed "
-        "with the tokens of the original call, so totals reflect the full run).",
-        "",
-        f"Requests in the run: **{n_requests}**.",
-        "",
         "| Provider | Model | Calls | Cached replays | Input tokens | Output tokens | Total tokens | Est. cost (USD) |",
         "|---|---|---|---|---|---|---|---|",
     ]
@@ -155,23 +143,61 @@ def write_usage_report(
             ) / 1e6
         total_cost = None if (cost is None or total_cost is None) else total_cost + cost
         lines.append(
-            f"| google_genai | {model} | {m['calls']} | {m['cached_calls']} | {m['input_tokens']:,} | "
+            f"| {model.split('/')[0] if '/' in model else 'google_genai'} | "
+            f"{model.split('/', 1)[-1]} | {m['calls']} | {m['cached_calls']} | {m['input_tokens']:,} | "
             f"{m['output_tokens']:,} | {m['input_tokens'] + m['output_tokens']:,} | "
             f"{'n/a' if cost is None else f'{cost:.4f}'} |"
         )
-    t = s["total"]
+    tt = s["total"]
+    lines.append(
+        f"| **Total** | | {tt['calls']} | {tt['cached_calls']} | {tt['input_tokens']:,} | "
+        f"{tt['output_tokens']:,} | {tt['total_tokens']:,} | "
+        f"{'n/a' if total_cost is None else f'{total_cost:.4f}'} |"
+    )
     lines += [
-        f"| **Total** | | {t['calls']} | {t['cached_calls']} | {t['input_tokens']:,} | {t['output_tokens']:,} | "
-        f"{t['total_tokens']:,} | {'n/a' if total_cost is None else f'{total_cost:.4f}'} |",
         "",
         "| Per request | Value |",
         "|---|---|",
-        f"| Average model calls | {t['calls'] / n_requests:.2f} |",
-        f"| Average tokens | {t['total_tokens'] / n_requests:,.0f} |",
+        f"| Requests | {n_requests} |",
+        f"| Average model calls | {tt['calls'] / n_requests:.2f} |",
+        f"| Average tokens | {tt['total_tokens'] / n_requests:,.0f} |",
         f"| Estimated cost per request (USD) | {'n/a' if total_cost is None else f'{total_cost / n_requests:.5f}'} |",
+    ]
+    return lines, total_cost
+
+
+def write_usage_report(
+    sections: list[tuple[str, list[UsageRecord], int]],
+    path: str | Path,
+    *,
+    prices: dict[str, tuple[float, float]] | None = None,
+    note: str = "",
+) -> None:
+    """sections: (title, records, number of requests for the per-request averages).
+    prices: model -> (USD per million input tokens, USD per million output tokens)."""
+    lines = [
+        "# Token usage and cost",
         "",
-        "Billing: the runs used a free-tier key, so nothing was charged. Estimated cost applies the "
-        "per-million-token list prices passed to the report (shown as n/a when none were given).",
+        note
+        or "Usage logged by the LLM client for every model call. Cached replays are listed with the "
+        "tokens of the original call, so totals reflect the full run.",
+        "",
+    ]
+    grand: list[UsageRecord] = []
+    for title, records, n in sections:
+        table, _ = _usage_table(records, n, prices)
+        lines += [f"## {title}", ""] + table + [""]
+        grand += records
+    if len(sections) > 1:
+        table, _ = _usage_table(grand, sections[0][2], prices)
+        lines += (
+            ["## Overall (all sections; per-request averages use the main run's request count)", ""]
+            + table
+            + [""]
+        )
+    lines += [
+        "Billing: the runs used free-tier keys, so nothing was charged. Estimated cost applies the "
+        "per-million-token list price given for a model; n/a means no price was applied.",
     ]
     Path(path).parent.mkdir(parents=True, exist_ok=True)
     Path(path).write_text("\n".join(lines) + "\n", encoding="utf-8")

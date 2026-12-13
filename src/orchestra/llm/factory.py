@@ -38,7 +38,11 @@ class LangChainBackend:
         key = settings.api_key()
         if not key:
             raise MissingApiKey(f"environment variable {settings.llm_api_key_env} is not set")
-        self.model_name = settings.llm_model
+        self.model_name = (
+            settings.llm_model
+            if settings.llm_provider == "google_genai"
+            else f"{settings.llm_provider}/{settings.llm_model}"
+        )
         self._model = init_chat_model(
             settings.llm_model,
             model_provider=settings.llm_provider,

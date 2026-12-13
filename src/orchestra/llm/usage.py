@@ -6,6 +6,7 @@ resumed from the cache still reports the tokens the full run consumed.
 
 from __future__ import annotations
 
+import threading
 from datetime import UTC, datetime
 from pathlib import Path
 
@@ -22,13 +23,16 @@ class UsageRecord(BaseModel):
     case_id: str | None = None
 
 
+_WRITE_LOCK = threading.Lock()
+
+
 class UsageLog:
     def __init__(self, path: str | Path):
         self.path = Path(path)
 
     def record(self, rec: UsageRecord) -> None:
         self.path.parent.mkdir(parents=True, exist_ok=True)
-        with self.path.open("a", encoding="utf-8") as f:
+        with _WRITE_LOCK, self.path.open("a", encoding="utf-8") as f:
             f.write(rec.model_dump_json() + "\n")
 
     def records(self) -> list[UsageRecord]:

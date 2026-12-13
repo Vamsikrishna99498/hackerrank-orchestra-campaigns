@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import threading
 import time
 from collections.abc import Callable, Sequence
 from typing import TypeVar
@@ -42,6 +43,7 @@ class LLMClient:
         self._min_interval = 60.0 / requests_per_minute if requests_per_minute > 0 else 0.0
         self._sleep, self._clock = sleep, clock
         self._last_call: float | None = None
+        self._pace_lock = threading.Lock()
 
     # ---------------------------------------------------------------- public
     def structured(
@@ -102,11 +104,12 @@ class LLMClient:
         raise LLMUnavailable(f"no valid answer after {self.max_retries + 1} attempts: {last}")
 
     def _throttle(self) -> None:
-        if self._min_interval and self._last_call is not None:
-            wait = self._min_interval - (self._clock() - self._last_call)
-            if wait > 0:
-                self._sleep(wait)
-        self._last_call = self._clock()
+        with self._pace_lock:  # threads sharing a client share one request pace
+            if self._min_interval and self._last_call is not None:
+                wait = self._min_interval - (self._clock() - self._last_call)
+                if wait > 0:
+                    self._sleep(wait)
+            self._last_call = self._clock()
 
     def _log(self, label: str, case_id: str | None, result: BackendResult, cached: bool) -> None:
         if self.usage:

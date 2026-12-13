@@ -18,7 +18,6 @@ from orchestra.data.repository import Repository
 from orchestra.eval.calibrate import calibrate
 from orchestra.eval.checks import CaseEval, evaluate_row
 from orchestra.eval.report import write_evaluation_md, write_usage_report
-from orchestra.llm.usage import UsageLog
 from orchestra.run.runner import load_checkpoint
 from orchestra.schemas.request import load_requests
 
@@ -90,14 +89,13 @@ def main() -> int:
     c = {v: sum(e.verdict == v for e in evals) for v in ("PASS", "PASS*", "FAIL")}
     print(f"evaluated {len(evals)} case(s): {c}; not run: {len(missing)}; wrote {out}")
     if args.usage_report:
-        prices = (
-            {s.llm_model: (args.price_in, args.price_out)}
-            if args.price_in is not None and args.price_out is not None
-            else None
-        )
+        from orchestra.eval.usage_sections import build_sections
+
+        prices = {
+            "gemini-3.5-flash-lite": (0.30, 2.50)
+        }  # list price; other models: no price applied
         write_usage_report(
-            UsageLog(s.usage_log_path).records(),
-            len(evals) or 1,
+            build_sections(s.usage_log_path, len(evals) or 1),
             Path(args.out_dir) / "usage_report.md",
             prices=prices,
         )
