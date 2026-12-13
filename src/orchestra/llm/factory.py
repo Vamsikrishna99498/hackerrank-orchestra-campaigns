@@ -9,8 +9,24 @@ from pydantic import BaseModel
 from orchestra.config import Settings, load_settings
 from orchestra.llm.cache import DiskCache
 from orchestra.llm.client import LLMClient
-from orchestra.llm.types import BackendResult, Message, MissingApiKey
+from orchestra.llm.types import BackendResult, Message, MissingApiKey, NonRetryableError
 from orchestra.llm.usage import UsageLog
+
+_FATAL_MARKERS = (
+    "NOT_FOUND",
+    "PERMISSION_DENIED",
+    "UNAUTHENTICATED",
+    "INVALID_ARGUMENT",
+    "API_KEY_INVALID",
+    "API key not valid",
+    "no longer available",
+)
+
+
+def is_fatal_provider_error(exc: Exception) -> bool:
+    """True for errors a retry cannot fix. Rate limits (429) and outages stay retryable."""
+    text = str(exc)
+    return any(marker in text for marker in _FATAL_MARKERS)
 
 
 class LangChainBackend:
@@ -32,6 +48,16 @@ class LangChainBackend:
 
     def complete(
         self, messages: Sequence[Message], *, response_schema: type[BaseModel] | None = None
+    ) -> BackendResult:
+        try:
+            return self._complete(messages, response_schema)
+        except Exception as exc:
+            if is_fatal_provider_error(exc):
+                raise NonRetryableError(str(exc)) from exc
+            raise
+
+    def _complete(
+        self, messages: Sequence[Message], response_schema: type[BaseModel] | None
     ) -> BackendResult:
         if response_schema is None:
             msg = self._model.invoke(list(messages))

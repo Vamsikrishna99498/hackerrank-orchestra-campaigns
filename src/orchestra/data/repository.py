@@ -127,3 +127,23 @@ class Repository:
     def peer_deliveries(self) -> list[Row]:
         """Peer-brand deliveries for this campaign; use as benchmarks only when comparable."""
         return self._rows("SELECT * FROM v_peer_delivery ORDER BY delivery_id")
+
+    # ------------------------------------------- creative metadata (no case needed)
+    def all_ads(self) -> list[Row]:
+        """Every ad in the catalog (client and peer). Not evidence: no cutoff applies."""
+        return [dict(r) for r in self._con.execute("SELECT * FROM ads_db.ads ORDER BY ad_id")]
+
+    def media_segment_boundaries(self) -> dict[str, list[tuple[int, int]]]:
+        """Distinct (start_ms, end_ms) windows reported per video file, used to pick frames.
+        Only timing is read here, never engagement, so no case cutoff is needed."""
+        rows = self._con.execute(
+            """SELECT DISTINCT a.media_path, v.segment_start_ms, v.segment_end_ms
+               FROM video_segment_metrics_db.video_segment_metrics v
+               JOIN delivery_report_db.delivery_report d ON d.delivery_id = v.delivery_id
+               JOIN ads_db.ads a ON a.ad_id = d.ad_id
+               ORDER BY a.media_path, v.segment_start_ms, v.segment_end_ms"""
+        )
+        out: dict[str, list[tuple[int, int]]] = {}
+        for path, start, end in rows:
+            out.setdefault(path, []).append((start, end))
+        return out

@@ -27,6 +27,10 @@ class ChatBackend(Protocol):
         ...
 
 
+class NonRetryableError(RuntimeError):
+    """A failure retrying cannot fix (model not found, bad key, rejected request)."""
+
+
 class LLMUnavailable(RuntimeError):
     """The model could not produce a valid answer after all retries (quota, outage, bad JSON)."""
 

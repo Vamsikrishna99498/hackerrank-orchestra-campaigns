@@ -4,9 +4,9 @@ from pydantic import BaseModel
 from orchestra.config import Settings, load_settings
 from orchestra.llm.cache import DiskCache
 from orchestra.llm.client import LLMClient
-from orchestra.llm.factory import LangChainBackend
+from orchestra.llm.factory import LangChainBackend, is_fatal_provider_error
 from orchestra.llm.fake import FakeBackend
-from orchestra.llm.types import LLMUnavailable, MissingApiKey
+from orchestra.llm.types import LLMUnavailable, MissingApiKey, NonRetryableError
 from orchestra.llm.usage import UsageLog, summarize
 
 
@@ -128,3 +128,19 @@ def test_load_settings_reads_dotenv_but_real_env_wins(tmp_path, monkeypatch):
     import os
 
     assert os.environ["MY_DOTENV_KEY"] == "abc"  # visible to api_key() and LangChain
+
+
+def test_non_retryable_error_fails_fast_without_backoff(tmp_path):
+    sleeps: list[float] = []
+    backend = FakeBackend([NonRetryableError("404 NOT_FOUND: model gone")])
+    c = client(backend, tmp_path, sleep=sleeps.append, requests_per_minute=0)
+    with pytest.raises(LLMUnavailable, match="not retrying"):
+        c.text(MSG, label="x")
+    assert len(backend.calls) == 1 and sleeps == []
+
+
+def test_provider_error_classification():
+    assert is_fatal_provider_error(RuntimeError("404 NOT_FOUND. no longer available to new users"))
+    assert is_fatal_provider_error(RuntimeError("400 INVALID_ARGUMENT: API key not valid"))
+    assert not is_fatal_provider_error(RuntimeError("429 RESOURCE_EXHAUSTED: quota"))
+    assert not is_fatal_provider_error(RuntimeError("503 UNAVAILABLE: overloaded"))

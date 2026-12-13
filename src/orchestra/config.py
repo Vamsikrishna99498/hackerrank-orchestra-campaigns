@@ -17,7 +17,7 @@ class Settings(BaseSettings):
     model_config = SettingsConfigDict(extra="ignore")
 
     llm_provider: str = "google_genai"
-    llm_model: str = "gemini-2.5-flash"
+    llm_model: str = "gemini-3.5-flash-lite"
     llm_api_key_env: str = "GOOGLE_API_KEY"
     llm_temperature: float = 0.0
     llm_requests_per_minute: int = 10

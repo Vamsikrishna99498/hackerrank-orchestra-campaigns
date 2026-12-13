@@ -9,7 +9,13 @@ from typing import TypeVar
 from pydantic import BaseModel
 
 from orchestra.llm.cache import DiskCache
-from orchestra.llm.types import BackendResult, ChatBackend, LLMUnavailable, Message
+from orchestra.llm.types import (
+    BackendResult,
+    ChatBackend,
+    LLMUnavailable,
+    Message,
+    NonRetryableError,
+)
 from orchestra.llm.usage import UsageLog, UsageRecord
 
 T = TypeVar("T", bound=BaseModel)
@@ -87,7 +93,9 @@ class LLMClient:
                 if schema is not None:
                     schema.model_validate_json(result.text)  # invalid JSON counts as a failure
                 return result
-            except Exception as exc:  # noqa: BLE001 - provider errors vary; all are retried
+            except NonRetryableError as exc:
+                raise LLMUnavailable(f"not retrying: {exc}") from exc
+            except Exception as exc:  # noqa: BLE001 - provider errors vary; the rest are retried
                 last = exc
                 if attempt < self.max_retries:
                     self._sleep(min(2 ** (attempt + 1), 60))
