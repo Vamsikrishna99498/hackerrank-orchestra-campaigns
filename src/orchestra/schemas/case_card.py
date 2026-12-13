@@ -42,6 +42,8 @@ class SharedCapTerm(BaseModel):
 
 
 class TestRequest(BaseModel):
+    __test__ = False  # not a pytest class
+
     requested: bool = False
     draft_question: str | None = Field(default=None, description="The creative question to test")
     per_arm_media_usd: float | None = None

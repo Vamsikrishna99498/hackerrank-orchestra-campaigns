@@ -33,7 +33,8 @@ def verify_plan(
     value_per_outcome: Mapping[str, float] | float | None = None,
     tol: float = 0.011,
 ) -> list[Violation]:
-    repo.set_case(request)
+    if repo.request is None or repo.request.case_id != request.case_id:
+        repo.set_case(request)  # an already-set case keeps the judge's choices
     out: list[Violation] = []
     con = constraints or AllocationConstraints()
     if min_confirmed_outcomes is None:

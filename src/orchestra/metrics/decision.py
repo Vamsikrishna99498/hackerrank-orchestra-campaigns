@@ -51,9 +51,10 @@ def build_decision_metrics(
         if request.objective == "cost_per_outcome":
             value, unit = calc.cost_per_outcome(spend, outcomes), "USD"
         elif request.objective == "net_value":
-            value = calc.net_value(
-                outcomes, spend, _per_ad(value_per_outcome, p["ad_id"]), incentive_per_outcome
-            )
+            per_ad = _per_ad(value_per_outcome, p["ad_id"])
+            if per_ad is None:
+                per_ad = request.outcome_value_usd
+            value = calc.net_value(outcomes, spend, per_ad, incentive_per_outcome)
             unit = "USD"
             if value is None and primary_status == "confirmed":
                 primary_status = "unavailable"  # outcomes known, but no value per outcome
