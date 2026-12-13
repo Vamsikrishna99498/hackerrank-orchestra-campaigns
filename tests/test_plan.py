@@ -235,3 +235,12 @@ def test_constraints_change_the_reference_allocation(repo, reqs):
         req, metrics, slots, AllocationConstraints(min_confirmed_outcomes=999)
     )
     assert none == []
+
+
+def test_catches_leaked_self_talk_in_written_text(repo, case01):
+    req, plan = case01
+    plan = plan.model_copy(deep=True)
+    plan.rationale = "Fund ad_12. Both pass? Wait, the video fails the limit."
+    assert "TEXT_ARTIFACT" in codes(repo, req, plan)
+    plan.rationale = "Fund ad_12 and ad_13; the Boston video misses the uninstall limit."
+    assert "TEXT_ARTIFACT" not in codes(repo, req, plan)

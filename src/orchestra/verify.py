@@ -6,6 +6,7 @@ checks power the evaluator's "decision" layer.
 
 from __future__ import annotations
 
+import re
 from collections import Counter
 from collections.abc import Mapping
 
@@ -16,6 +17,8 @@ from orchestra.metrics.allocate import AllocationConstraints
 from orchestra.metrics.decision import build_case_metrics
 from orchestra.schemas.output import CasePlan
 from orchestra.schemas.request import MarketingRequest
+
+_SELF_TALK = re.compile(r"\?|\bwait\b|\bactually,|\bhmm\b|\blet me\b", re.IGNORECASE)
 
 
 class Violation(BaseModel):
@@ -145,6 +148,16 @@ def verify_plan(
             bad("EVIDENCE_" + status.upper(), f"{source_id} cannot be cited ({status})")
     if plan.allocations and not plan.evidence_refs:
         bad("EVIDENCE_EMPTY", "a funded plan must cite its evidence")
+
+    # ---- the written text must be finished prose (no leaked self-talk)
+    texts = [("rationale", plan.rationale)]
+    texts += [
+        (f"comparison {c.comparison_id or c.arms}", c.finding or "") for c in plan.comparisons
+    ]
+    texts += [("creative reason", c.reason or "") for c in plan.creative_recommendations]
+    for where, text in texts:
+        if _SELF_TALK.search(text):
+            bad("TEXT_ARTIFACT", f"{where} contains unfinished reasoning or a question; rewrite it")
 
     # ---- completeness of the written parts
     if not plan.rationale.strip():

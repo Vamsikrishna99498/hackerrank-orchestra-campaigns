@@ -4,6 +4,7 @@ the test arithmetic and the core evidence refs, and the verifier has the last wo
 
 from __future__ import annotations
 
+import re
 from typing import Any
 
 from pydantic import BaseModel, Field
@@ -39,6 +40,11 @@ from orchestra.schemas.request import MarketingRequest
 from orchestra.verify import Violation, verify_plan
 
 MAX_RETRIES = 2
+
+
+def _tidy_numbers(text: str) -> str:
+    """110.0 -> 110 (keeps 3.05 and dates intact)."""
+    return re.sub(r"(?<![\d.])(\d+)\.0(?!\d)", r"\1", text)
 
 
 # ------------------------------------------------- the model-facing output (flat, no extras)
@@ -98,6 +104,19 @@ ALLOCATION
 - allocations lists only funded placements; unallocated money is computed by code.
 
 WRITING
+- Write dollar amounts and counts as plain numbers ($110, 8 orders). Use the exact figures in the
+  tables (counts, denominators, rates); never restate them from memory.
+- For an ask of kind reservation_order (or "which should lead"), give the order from the REFERENCE
+  ALLOCATION, best first, and justify it with the objective (for example net value per dollar of
+  spend), unless the request itself dictates an order.
+- For a tolerable_count ask, use the LIMIT HEADROOM figures in the slot notes.
+- Write finished prose only: no questions, no self-corrections, no "wait" or "actually".
+- If the question describes an ad by its numbers ("the creative with the most fulfilled units",
+  "the cheapest", "the apparent winner"), find that ad in the table by that measure, whether or
+  not it was funded, and say what happened to it (for example that it failed the limit, with its
+  numbers).
+- When the best option on the primary metric was not funded, say why in the rationale (it missed
+  the limit, its result is pending, or a cap blocked it), with its numbers.
 - rationale: 2-5 plain sentences. Lead with the decision, then why (objective, limit, caps),
   then anything pending or upcoming with its date compared to the decision deadline, then what
   would change the plan. Answer every ask in ASKS, each in a clause.
@@ -106,11 +125,19 @@ WRITING
   `source_id`. Credit a specific element for a result only when a comparison isolates it; when
   several things differ, compare whole ads. For language, check both the copy language and the
   audience language setting. Use peer results only if goal, audience and window are comparable.
-- comparisons: 'analyzed' for a completed test (use its comparison id and arm ids; give each arm's
-  primary and secondary result, which arms meet the limit, and what is pending); 'proposed' for a
-  test the request or the evidence calls for: arms, the ONE thing that varies, what is held fixed,
-  and a decision_rule naming the primary and secondary results that would change the plan. Code
-  fills in test costs and timing; do not invent numbers for them.
+- comparisons: 'analyzed' for a completed test: use its comparison id and its arm ids exactly as
+  in the table (arm_01, arm_02), say what varied, and give each arm's primary and secondary
+  result, which arms meet the limit, and what is pending. 'proposed' for a test the request or the
+  evidence calls for: give each arm a short descriptive name in words (for example "current
+  opening" and "phone shot first"; never arm_01 or arm_02, which belong to completed tests), the ONE thing that varies, everything held fixed (audience, placement,
+  offer, copy, CTA, budget per arm), and a decision_rule that names the primary and secondary
+  results that would switch the plan and says it applies after both arms settle. Code fills in
+  test costs and timing; do not invent numbers for them.
+- When a test changes copy, always add a creative recommendation whose `reference` quotes the exact
+  current line of copy and whose `proposed_change` gives the replacement wording; use the ad id
+  as source_id. When a video is involved, a window with a much higher CTA per 100 playbacks than
+  the opening shows what moves viewers: propose opening with what is shown in that window, cite
+  the window (for example 00:03–00:04) and use the video-segment id as source_id.
 - evidence_refs: add citations only for things the code did not already cite: video segments,
   A/B tests, creatives (use the ad id), peers. Use only ids that appear in the context.
 Return only the JSON."""
@@ -146,6 +173,16 @@ def _slot_line(
             )
         if d["outcome_snapshots"] > 1:
             notes.append(f"{d['delivery_id']} has {d['outcome_snapshots']} outcome snapshots")
+        den = d["secondary_denominator"]
+        if den:
+            bound = calc.limit_boundary_count(
+                int(den), request.secondary_operator, request.secondary_limit_pct
+            )
+            word = "at most" if request.secondary_operator == "<=" else "at least"
+            notes.append(
+                f"LIMIT HEADROOM {d['delivery_id']}: {d['secondary_numerator']} of {int(den)} "
+                f"reviewed; the limit allows {word} {bound}"
+            )
     if slot["upcoming_limit_id"]:
         when = calc.timing_vs_deadline(
             slot["upcoming_limit_effective_on"], request.decision_deadline
@@ -234,12 +271,23 @@ def _creative_text(
                 lines.append(
                     f"    t={f.t_ms // 1000 // 60:02d}:{f.t_ms // 1000 % 60:02d} text=[{text}] scene={f.scene[:90]}"
                 )
+        frames = []
+        for path in str(ad["media_path"]).splitlines():
+            rec = store.get(path.strip()) if store else None
+            if rec is not None and rec.kind == "video":
+                frames = rec.description.frames
         for s in repo.video_segments():
             if s["ad_id"] == ad_id:
+                shown = "; ".join(
+                    "[" + ", ".join(f.on_screen_text)[:60] + "]"
+                    for f in frames
+                    if s["segment_start_ms"] <= f.t_ms < s["segment_end_ms"] and f.on_screen_text
+                )
                 lines.append(
                     f"    segment {s['segment_report_id']} {s['window_label']} ({s['delivery_id']}): "
                     f"playbacks {s['playbacks_at_start']}->{s['playbacks_at_end']}, "
-                    f"cta_clicks {s['cta_clicks']}, cta/100 {s['cta_per_100_playbacks']}"
+                    f"cta_clicks {s['cta_clicks']}, cta/100 playbacks {s['cta_per_100_playbacks']}"
+                    + (f", on screen: {shown}" if shown else "")
                 )
         parts.append("\n".join(lines))
     return "CREATIVES (descriptions of what viewers saw)\n" + wrap_untrusted(
@@ -328,7 +376,7 @@ def build_context(
             )
             for m in metrics
         ),
-        "REFERENCE ALLOCATION\n"
+        "REFERENCE ALLOCATION (in booking order, best first)\n"
         + (
             "\n".join(
                 f"{a.ad_variant_id} @ {a.scope.scope_id}: ${a.allocation_usd}" for a in baseline
@@ -358,7 +406,7 @@ def build_context(
     ):
         if extra:
             sections.append(extra)
-    return "\n\n".join(sections)
+    return _tidy_numbers("\n\n".join(sections))
 
 
 # ------------------------------------------------------------------- the planner node

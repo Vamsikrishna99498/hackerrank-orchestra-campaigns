@@ -20,6 +20,12 @@ Rules for the card:
   the same term at several dates (for example a cap or contribution that was "published and
   effective on" two different dates), return EVERY dated term; code picks the one in effect.
 - Map place names ("Northeast", "Midwest", "Chicago") to scope_ids using the scope table only.
+- Rules versus asks. min_confirmed_outcomes, max_placements, exclude_ads and
+  reservation_order_scope_ids are RULES: fill them only when the question states them as an
+  instruction ("use at most one", "reserve New York City and Chicago first", "require at least 9
+  confirmed outcomes"). When the question asks YOU to work something out ("give the buyer the
+  order in which to reserve", "which should lead") it is an ask, not a rule: add it to asks and
+  leave the rule field empty. The order places are merely mentioned in is NOT an instruction.
 - Use only ad_ids and scope_ids that appear in the tables provided. Never invent ids.
 - needs_creative_inspection is true only if the decision depends on what an ad shows or says
   (wording requirements, creative edits, openings, placement approval of copy).
