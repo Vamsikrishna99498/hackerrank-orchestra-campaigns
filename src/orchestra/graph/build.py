@@ -109,6 +109,7 @@ def build_graph(client: LLMClient, repo: Repository, store: CreativeStore | None
             "fallback": result.fallback if result else False,
             "violations": [v.model_dump() for v in result.violations] if result else [],
             "asks": [a.model_dump() for a in state["card"].asks] if "card" in state else [],
+            "card": state["card"].model_dump(mode="json") if "card" in state else None,
         }
         return {"row": plan_to_row(req.case_id, plan), "meta": meta}
 

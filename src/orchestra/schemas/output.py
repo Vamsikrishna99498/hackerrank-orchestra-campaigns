@@ -146,3 +146,19 @@ def plan_to_row(case_id: str, plan: CasePlan) -> dict[str, Any]:
         "evidence_refs_json": _dump(plan.evidence_refs),
         "rationale": plan.rationale,
     }
+
+
+def row_to_plan(row: dict[str, Any]) -> CasePlan:
+    """Parse an output.csv row back into a CasePlan (raises ValueError on malformed cells)."""
+    try:
+        return CasePlan(
+            allocations=json.loads(row["allocations_json"]),
+            unallocated_budget_usd=float(row["unallocated_budget_usd"]),
+            decision_metrics=json.loads(row["decision_metrics_json"]),
+            creative_recommendations=json.loads(row["creative_recommendations_json"]),
+            comparisons=json.loads(row["comparisons_json"]),
+            evidence_refs=json.loads(row["evidence_refs_json"]),
+            rationale=str(row["rationale"]),
+        )
+    except (KeyError, TypeError, json.JSONDecodeError) as exc:
+        raise ValueError(f"malformed row: {exc}") from exc
