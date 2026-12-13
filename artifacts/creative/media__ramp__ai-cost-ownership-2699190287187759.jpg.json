@@ -1,0 +1,41 @@
+{
+  "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+  "kind": "image",
+  "duration_ms": null,
+  "frame_times_ms": [],
+  "model": "gemini-3.5-flash-lite",
+  "description": {
+    "summary": "An advertisement for Ramp showcasing AI cost management and spending visibility features with UI interface elements overlaying a blurry green background.",
+    "opening": "The single image ad displays the Ramp logo at the top left, headlines about AI costs and clearer ownership, and UI widgets detailing weekly spend and token consumption.",
+    "frames": [
+      {
+        "t_ms": 0,
+        "scene": "A single promotional graphic showing white text, the Ramp logo, and floating white UI cards displaying financial and usage data against a gradient green background.",
+        "on_screen_text": [
+          "ramp",
+          "AI costs.",
+          "Clearer ownership.",
+          "See spend by team, project or key where available.",
+          "$884K spent this week",
+          "Claude Opus 4.6",
+          "$598,400",
+          "Opus 4.6",
+          "Highest spend",
+          "984M",
+          "Total tokens consumed"
+        ]
+      }
+    ],
+    "product_or_offer_first_shown_ms": 0,
+    "cta_text": null,
+    "claims_and_offers": [
+      "AI costs. Clearer ownership."
+    ],
+    "people_and_objects": [
+      "ramp logo",
+      "UI dashboard cards",
+      "spend progress bar"
+    ],
+    "language": "English"
+  }
+}

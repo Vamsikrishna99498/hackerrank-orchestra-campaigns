@@ -1,0 +1,34 @@
+{
+  "media_path": "media/chagee/tiramisu-teas-2-1891550318706123-03.jpg",
+  "kind": "image",
+  "duration_ms": null,
+  "frame_times_ms": [],
+  "model": "gemini-3.5-flash-lite",
+  "description": {
+    "summary": "An advertisement for CHAGEE featuring a cup of tea on a polaroid photograph with handwritten-style descriptive notes.",
+    "opening": "A polaroid style photo showing a CHAGEE branded cup on a textured background with handwritten text annotations.",
+    "frames": [
+      {
+        "t_ms": 0,
+        "scene": "A top-down view of a CHAGEE cup featured inside a polaroid picture frame, surrounded by handwritten descriptions on a textured white background.",
+        "on_screen_text": [
+          "CHAGEE",
+          "velvety, full-bodied, smooth",
+          "tiramisu Base",
+          "Da Hong Pao tea",
+          "tiramisu Da Hong Pao Milk tea"
+        ]
+      }
+    ],
+    "product_or_offer_first_shown_ms": 0,
+    "cta_text": null,
+    "claims_and_offers": [
+      "velvety, full-bodied, smooth"
+    ],
+    "people_and_objects": [
+      "CHAGEE cup",
+      "polaroid photo frame"
+    ],
+    "language": "en"
+  }
+}

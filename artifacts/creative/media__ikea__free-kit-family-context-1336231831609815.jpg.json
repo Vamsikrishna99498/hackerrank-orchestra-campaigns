@@ -1,0 +1,35 @@
+{
+  "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+  "kind": "image",
+  "duration_ms": null,
+  "frame_times_ms": [],
+  "model": "gemini-3.5-flash-lite",
+  "description": {
+    "summary": "An ad featuring a woman holding a drill in front of a dresser while a child plays with blocks on the floor, promoting furniture safety.",
+    "opening": "An ad showing a woman holding a power drill with a child playing in the background.",
+    "frames": [
+      {
+        "t_ms": 0,
+        "scene": "A medium shot of an adult woman wearing a red cardigan and holding a power drill, with her arms crossed. In the background, a small child plays with wooden blocks on the floor near a white dresser and a small lit lamp.",
+        "on_screen_text": [
+          "Anchoring furniture",
+          "keeps homes safer"
+        ]
+      }
+    ],
+    "product_or_offer_first_shown_ms": null,
+    "cta_text": null,
+    "claims_and_offers": [
+      "Anchoring furniture keeps homes safer"
+    ],
+    "people_and_objects": [
+      "woman",
+      "child",
+      "power drill",
+      "dresser",
+      "lamp",
+      "wooden blocks"
+    ],
+    "language": "en"
+  }
+}

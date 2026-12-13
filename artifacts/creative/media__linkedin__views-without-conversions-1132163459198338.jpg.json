@@ -1,0 +1,36 @@
+{
+  "media_path": "media/linkedin/views-without-conversions-1132163459198338.jpg",
+  "kind": "image",
+  "duration_ms": null,
+  "frame_times_ms": [],
+  "model": "gemini-3.5-flash-lite",
+  "description": {
+    "summary": "An advertisement for LinkedIn showing a woman looking skeptically at smoke rising from a coffee setup in an office setting.",
+    "opening": "A woman in a red sweater looks upward with a questioning expression while holding a white mug near a smoking coffee apparatus.",
+    "frames": [
+      {
+        "t_ms": 0,
+        "scene": "A woman in a rust-colored long-sleeve shirt stands in an office looking up at smoke. In the foreground is a wooden tray with coffee beans and a small flask, plus a white mug held in her hand.",
+        "on_screen_text": [
+          "Cut the",
+          "bull$pend.",
+          "Linked in"
+        ]
+      }
+    ],
+    "product_or_offer_first_shown_ms": 0,
+    "cta_text": null,
+    "claims_and_offers": [
+      "Cut the bull$pend."
+    ],
+    "people_and_objects": [
+      "woman",
+      "white mug",
+      "wooden tray",
+      "coffee beans",
+      "glass flask",
+      "smoke"
+    ],
+    "language": "en"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "media_path": "media/renault/discover-kangoo-28046608111677272.jpg",
+  "kind": "image",
+  "duration_ms": null,
+  "frame_times_ms": [],
+  "model": "gemini-3.5-flash-lite",
+  "description": {
+    "summary": "An advertisement featuring a white Renault Kangoo Van against a grey studio background with the Renault logo.",
+    "opening": "A white Renault Kangoo Van is displayed in a studio setting with text on the top left and a Renault logo on the bottom right.",
+    "frames": [
+      {
+        "t_ms": 0,
+        "scene": "A white Renault Kangoo Van parked in a brightly lit studio with a gradient grey background. The shot is angled from the front left.",
+        "on_screen_text": [
+          "RENAULT",
+          "KANGOO VAN",
+          "KANGOO VAN"
+        ]
+      }
+    ],
+    "product_or_offer_first_shown_ms": 0,
+    "cta_text": null,
+    "claims_and_offers": [],
+    "people_and_objects": [
+      "Renault Kangoo Van",
+      "Renault logo"
+    ],
+    "language": "en"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "media_path": "media/ramp/ai-spend-visibility-29895819873336825.jpg",
+  "kind": "image",
+  "duration_ms": null,
+  "frame_times_ms": [],
+  "model": "gemini-3.5-flash-lite",
+  "description": {
+    "summary": "An advertisement for Ramp showcasing AI token spend insights and analytics.",
+    "opening": "A single image showing the Ramp logo, headline text about AI spend, and a user interface mockup of AI token spend insights against a blurred green background.",
+    "frames": [
+      {
+        "t_ms": 0,
+        "scene": "A single creative image featuring the Ramp logo in the top left, large headline text, descriptive subheading, and UI cards displaying AI token spend data on a blurred green gradient background.",
+        "on_screen_text": [
+          "ramp",
+          "AI spend changed. Know why.",
+          "Trace changes by provider and model.",
+          "Cursor",
+          "$1,090",
+          "Insights",
+          "AI token spend",
+          "Overview",
+          "Briefing",
+          "API keys",
+          "People",
+          "2.46B",
+          "Output tokens",
+          "Total spend",
+          "$106K",
+          "+ 32%",
+          "Price per million tokens",
+          "$9.51",
+          "-1.1%"
+        ]
+      }
+    ],
+    "product_or_offer_first_shown_ms": 0,
+    "cta_text": null,
+    "claims_and_offers": [
+      "AI spend changed. Know why.",
+      "Trace changes by provider and model."
+    ],
+    "people_and_objects": [
+      "Ramp logo",
+      "UI cards representing software interface"
+    ],
+    "language": "English"
+  }
+}

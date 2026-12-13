@@ -1,0 +1,33 @@
+{
+  "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+  "kind": "image",
+  "duration_ms": null,
+  "frame_times_ms": [],
+  "model": "gemini-3.5-flash-lite",
+  "description": {
+    "summary": "A woman with long red braids wearing a black top works in a server room, interacting with server racks.",
+    "opening": "The image shows a woman with long braided hair and a black top pulling open a server rack in a server room.",
+    "frames": [
+      {
+        "t_ms": 0,
+        "scene": "A woman with long braided red hair, wearing a black top, hoop earrings, and a black headband, is seen from the side and back in a server room. She is using both hands to open a textured server rack unit.",
+        "on_screen_text": [
+          "NVIDIA"
+        ]
+      }
+    ],
+    "product_or_offer_first_shown_ms": 0,
+    "cta_text": null,
+    "claims_and_offers": [],
+    "people_and_objects": [
+      "woman",
+      "long red braids",
+      "black top",
+      "hoop earrings",
+      "black headband",
+      "server racks",
+      "server room"
+    ],
+    "language": "en"
+  }
+}

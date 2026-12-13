@@ -1,0 +1,29 @@
+{
+  "media_path": "media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg",
+  "kind": "image",
+  "duration_ms": null,
+  "frame_times_ms": [],
+  "model": "gemini-3.5-flash-lite",
+  "description": {
+    "summary": "A person holds up a pair of Anker earbuds toward the camera while wearing a dark t-shirt.",
+    "opening": "A man smiling and holding up Anker earbuds in front of a blurred background.",
+    "frames": [
+      {
+        "t_ms": 0,
+        "scene": "A man in a dark t-shirt holds out a pair of black clip-on earbuds in his outstretched hand, with the earbuds in sharp focus and his face slightly blurred in the background.",
+        "on_screen_text": [
+          "The Anker"
+        ]
+      }
+    ],
+    "product_or_offer_first_shown_ms": 0,
+    "cta_text": null,
+    "claims_and_offers": [],
+    "people_and_objects": [
+      "man",
+      "earbuds",
+      "t-shirt"
+    ],
+    "language": "en"
+  }
+}

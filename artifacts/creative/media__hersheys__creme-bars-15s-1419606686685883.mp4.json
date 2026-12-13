@@ -1,0 +1,111 @@
+{
+  "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+  "kind": "video",
+  "duration_ms": 15015,
+  "frame_times_ms": [
+    0,
+    1000,
+    1609,
+    2219,
+    3000,
+    4275,
+    6000,
+    8000,
+    10000,
+    11000,
+    13000,
+    14915
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "description": {
+    "summary": "A stylish commercial features diverse models enjoying new Hershey's Creme Bars on a subway train and platform.",
+    "opening": "A blonde woman in a yellow top stands on a moving subway car, pulling a Hershey's chocolate bar out of her black bag.",
+    "frames": [
+      {
+        "t_ms": 0,
+        "scene": "Medium shot of a blonde woman holding a Hershey's chocolate bar in a subway car.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 1000,
+        "scene": "Close-up of the blonde woman holding up a Hershey's bar in the subway car.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 1609,
+        "scene": "Close-up profile shot of the woman taking a bite of the chocolate bar.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 2219,
+        "scene": "Close-up of the chocolate bar showing a bite taken out with caramel filling stretching.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 3000,
+        "scene": "Medium shot of the blonde woman dancing and holding the chocolate bar inside the subway car.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 4275,
+        "scene": "Wide shot of the subway interior with the blonde woman dancing in the aisle.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 6000,
+        "scene": "Medium shot of a woman with brown hair holding a chocolate bar while seated on the subway.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 8000,
+        "scene": "Close-up shot of another woman dancing inside the subway train.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 10000,
+        "scene": "Medium shot of a woman with dark hair walking on a subway platform in front of a sign.",
+        "on_screen_text": [
+          "Hershey's Avenue"
+        ]
+      },
+      {
+        "t_ms": 11000,
+        "scene": "Close-up of the dark-haired woman on the subway platform pointing upward.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 13000,
+        "scene": "Close-up of two hands holding up two different Hershey's Creme bars against a blurred subway background.",
+        "on_screen_text": [
+          "NEW",
+          "HERSHEY'S",
+          "Creme Bars"
+        ]
+      },
+      {
+        "t_ms": 14915,
+        "scene": "Final close-up of two hands holding up two different Hershey's Creme bars with motion blur.",
+        "on_screen_text": [
+          "NEW",
+          "HERSHEY'S",
+          "Creme Bars"
+        ]
+      }
+    ],
+    "product_or_offer_first_shown_ms": 0,
+    "cta_text": null,
+    "claims_and_offers": [
+      "NEW HERSHEY'S Creme Bars"
+    ],
+    "people_and_objects": [
+      "blonde woman",
+      "brown-haired woman",
+      "dark-haired woman",
+      "subway car",
+      "subway platform",
+      "Hershey's chocolate bars",
+      "handbag"
+    ],
+    "language": "en"
+  }
+}

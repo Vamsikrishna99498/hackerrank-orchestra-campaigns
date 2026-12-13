@@ -1,0 +1,122 @@
+{
+  "media_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+  "kind": "video",
+  "duration_ms": 15015,
+  "frame_times_ms": [
+    0,
+    1334,
+    2000,
+    2669,
+    4004,
+    4900,
+    5800,
+    6700,
+    7797,
+    8895,
+    9697,
+    14915
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "description": {
+    "summary": "A woman receives grocery delivery from Amazon Grocery, prepares food with children, and views low price messaging.",
+    "opening": "A woman stands outside her front door with three brown grocery bags on the porch.",
+    "frames": [
+      {
+        "t_ms": 0,
+        "scene": "A woman walks out of her house where three Amazon Grocery bags sit on the porch.",
+        "on_screen_text": [
+          "amazon grocery",
+          "amazon grocery",
+          "amazon grocery"
+        ]
+      },
+      {
+        "t_ms": 1334,
+        "scene": "Close-up of the woman talking while standing near the doorway.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 2000,
+        "scene": "Close-up of the woman talking while standing near the doorway.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 2669,
+        "scene": "A hand holds a smartphone displaying the Amazon app with an Amazon Grocery graphic and text.",
+        "on_screen_text": [
+          "amazon",
+          "Low prices, every day.",
+          "amazon grocery"
+        ]
+      },
+      {
+        "t_ms": 4004,
+        "scene": "A hand holds a smartphone displaying the Amazon app with grocery items and pricing message.",
+        "on_screen_text": [
+          "amazon",
+          "Low prices, every day.",
+          "amazon grocery"
+        ]
+      },
+      {
+        "t_ms": 4900,
+        "scene": "A hand holds a smartphone displaying the Amazon app with grocery items and pricing message.",
+        "on_screen_text": [
+          "amazon",
+          "Low prices, every day.",
+          "amazon grocery"
+        ]
+      },
+      {
+        "t_ms": 5800,
+        "scene": "The woman stands at a dining table filled with food and sandwiches, alongside two children.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 6700,
+        "scene": "Medium shot of the woman and children at the dining table with prepared food.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 7797,
+        "scene": "Medium shot of the woman looking at the camera while standing by the table.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 8895,
+        "scene": "Medium shot of the woman and children at the table; a child eats food.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 9697,
+        "scene": "Medium shot of the woman smiling as children eat at the table.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 14915,
+        "scene": "An Amazon Grocery paper bag filled with fresh produce sits on a wooden table with text above it.",
+        "on_screen_text": [
+          "Spend less.",
+          "Smile more.",
+          "amazon grocery"
+        ]
+      }
+    ],
+    "product_or_offer_first_shown_ms": 0,
+    "cta_text": null,
+    "claims_and_offers": [
+      "Low prices, every day.",
+      "Spend less. Smile more."
+    ],
+    "people_and_objects": [
+      "woman",
+      "children",
+      "grocery bags",
+      "smartphone",
+      "sandwiches",
+      "fruit",
+      "vegetables"
+    ],
+    "language": "en"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "media_path": "media/apple/android-trade-in-1059952120380116.jpg",
+  "kind": "image",
+  "duration_ms": null,
+  "frame_times_ms": [],
+  "model": "gemini-3.5-flash-lite",
+  "description": {
+    "summary": "This creative showcases two black smartphones side by side, one showing the back with a triple camera setup and Apple logo, and the other showing the front screen with an abstract black and white graphic wallpaper.",
+    "opening": "The image displays two black smartphones against a white background.",
+    "frames": [
+      {
+        "t_ms": 0,
+        "scene": "Studio shot of two black smartphones placed side by side, one showing the rear camera module and Apple logo, and the other showing the front screen.",
+        "on_screen_text": []
+      }
+    ],
+    "product_or_offer_first_shown_ms": 0,
+    "cta_text": null,
+    "claims_and_offers": [],
+    "people_and_objects": [
+      "smartphones",
+      "Apple logo",
+      "camera module"
+    ],
+    "language": null
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "media_path": "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+  "kind": "image",
+  "duration_ms": null,
+  "frame_times_ms": [],
+  "model": "gemini-3.5-flash-lite",
+  "description": {
+    "summary": "A woman stands next to a white chest of drawers with multiple open drawers, pointing towards it.",
+    "opening": "A woman in a red cardigan and patterned shirt stands beside a white dresser holding multiple open drawers filled with items, gesturing with her hand.",
+    "frames": [
+      {
+        "t_ms": 0,
+        "scene": "A woman stands in front of a grey studio background next to a white chest of drawers. The dresser has four drawers pulled open, containing various items such as a stuffed animal, clothes, and accessories. A lamp and decorative objects sit on top of the dresser.",
+        "on_screen_text": []
+      }
+    ],
+    "product_or_offer_first_shown_ms": 0,
+    "cta_text": null,
+    "claims_and_offers": [],
+    "people_and_objects": [
+      "woman",
+      "white chest of drawers",
+      "lamp",
+      "stuffed animal",
+      "clothing items",
+      "picture frame"
+    ],
+    "language": null
+  }
+}

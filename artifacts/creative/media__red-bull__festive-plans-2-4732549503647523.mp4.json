@@ -1,0 +1,79 @@
+{
+  "media_path": "media/red-bull/festive-plans-2-4732549503647523.mp4",
+  "kind": "video",
+  "duration_ms": 6000,
+  "frame_times_ms": [
+    0,
+    1340,
+    2000,
+    2680,
+    3470,
+    5000
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "description": {
+    "summary": "An animated holiday-themed advertisement featuring dancing reindeer and people celebrating with Red Bull cans, ending with a product shot in a sleigh.",
+    "opening": "Two animated reindeer are dancing in the foreground while a man and woman with reindeer antlers dance in the background under fairy lights.",
+    "frames": [
+      {
+        "t_ms": 0,
+        "scene": "Wide shot of two reindeer dancing in the foreground, with a woman and man dancing in the background under string lights.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 1340,
+        "scene": "Slightly closer action shot of the same dancing characters with musical notes floating around them.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 2000,
+        "scene": "Reindeer in the foreground holds up a Red Bull can toward the dancing people.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 2680,
+        "scene": "Close-up shot of a furry character's hand holding a Red Bull can in the air.",
+        "on_screen_text": [
+          "dBull"
+        ]
+      },
+      {
+        "t_ms": 3470,
+        "scene": "Close-up shot of a furry character holding a Red Bull can near their shoulder.",
+        "on_screen_text": [
+          "dBull"
+        ]
+      },
+      {
+        "t_ms": 5000,
+        "scene": "A silver Red Bull Zero can and a pink Red Bull The Pink Edition Sugarfree can sitting inside a small pink sleigh.",
+        "on_screen_text": [
+          "ZERO CALORIES",
+          "Red Bu",
+          "ZER",
+          "RED BULL",
+          "THE PINK",
+          "EDITION",
+          "SUGARFREE",
+          "Forest Fruits",
+          "ENERGY",
+          "Red Bull gives you wiiings."
+        ]
+      }
+    ],
+    "product_or_offer_first_shown_ms": 2000,
+    "cta_text": null,
+    "claims_and_offers": [
+      "Red Bull gives you wiiings."
+    ],
+    "people_and_objects": [
+      "reindeer",
+      "man",
+      "woman",
+      "Red Bull cans",
+      "sleigh",
+      "fairy lights"
+    ],
+    "language": "en"
+  }
+}

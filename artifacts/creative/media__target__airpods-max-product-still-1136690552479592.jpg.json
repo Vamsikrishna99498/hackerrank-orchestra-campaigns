@@ -1,0 +1,25 @@
+{
+  "media_path": "media/target/airpods-max-product-still-1136690552479592.jpg",
+  "kind": "image",
+  "duration_ms": null,
+  "frame_times_ms": [],
+  "model": "gemini-3.5-flash-lite",
+  "description": {
+    "summary": "An image displaying two white wireless earbuds against a plain white background.",
+    "opening": "Two white wireless earbuds are shown against a white background.",
+    "frames": [
+      {
+        "t_ms": 0,
+        "scene": "Close-up shot of two white wireless earbuds, one showing the stem and inner grille with the letter R, and the other showing the outer black mesh grill against a clean white background.",
+        "on_screen_text": []
+      }
+    ],
+    "product_or_offer_first_shown_ms": 0,
+    "cta_text": null,
+    "claims_and_offers": [],
+    "people_and_objects": [
+      "earbuds"
+    ],
+    "language": null
+  }
+}

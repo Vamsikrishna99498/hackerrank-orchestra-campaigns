@@ -1,0 +1,36 @@
+{
+  "media_path": "media/square/merchant-payment-setup-1430259711995845.jpg",
+  "kind": "image",
+  "duration_ms": null,
+  "frame_times_ms": [],
+  "model": "gemini-3.5-flash-lite",
+  "description": {
+    "summary": "An advertisement showcasing an easy setup and ready to sell platform, featuring a busy shop interior scene with workers and a customer.",
+    "opening": "A white background with black text and a logo at the top, and a blurred photo of a shop counter with people at the bottom.",
+    "frames": [
+      {
+        "t_ms": 0,
+        "scene": "Split view with a white background on top containing a black logo and text, and a motion-blurred image of a store interior at the bottom showing people working behind a counter and a customer holding a credit card.",
+        "on_screen_text": [
+          "Easy to set up.",
+          "Ready to sell."
+        ]
+      }
+    ],
+    "product_or_offer_first_shown_ms": 0,
+    "cta_text": null,
+    "claims_and_offers": [
+      "Easy to set up.",
+      "Ready to sell."
+    ],
+    "people_and_objects": [
+      "Workers",
+      "Customer",
+      "Credit card",
+      "Food in checkered paper",
+      "Counter",
+      "Logo"
+    ],
+    "language": "en"
+  }
+}

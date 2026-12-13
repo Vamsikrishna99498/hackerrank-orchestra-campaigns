@@ -1,0 +1,251 @@
+{
+  "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+  "kind": "video",
+  "duration_ms": 11967,
+  "frame_times_ms": [
+    0,
+    625,
+    1250,
+    2170,
+    3259,
+    4501,
+    5184,
+    6000,
+    8000,
+    8700,
+    9627,
+    10758
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "description": {
+    "summary": "This video ad demonstrates how to automate repetitive workflows using the GitHub Copilot App by setting up a recurring changelog draft task.",
+    "opening": "The video opens with an interface screen of the GitHub Copilot App showing automation options and the header text GITHUB COPILOT APP.",
+    "frames": [
+      {
+        "t_ms": 0,
+        "scene": "An application window showing an automations setup dashboard with a list of tasks like Issue triage, Changelog draft, Repo audit, and Telemetry review.",
+        "on_screen_text": [
+          "GITHUB COPILOT APP",
+          "Automations",
+          "Set up automations",
+          "Use agents to handle recurring work on a cadence you choose or triggered by events. You can start from scratch or turn an existing agent skill into an automation.",
+          "Start automating",
+          "New automation",
+          "Issue triage",
+          "Review the latest GitHub issues and propose priorities and owners.",
+          "Changelog draft",
+          "Summarize key merged PRs this week into a release-note draft.",
+          "Repo audit",
+          "Audit open PRs and identify blockers or risky changes.",
+          "Telemetry review",
+          "Review a PR for user-facing changes and suggest required telemetry events and properties."
+        ]
+      },
+      {
+        "t_ms": 625,
+        "scene": "The same dashboard interface with newly added headline text above it.",
+        "on_screen_text": [
+          "GITHUB COPILOT APP",
+          "Put repetitive work on auto-repeat.",
+          "Automations",
+          "Set up automations",
+          "Use agents to handle recurring work on a cadence you choose or triggered by events. You can start from scratch or turn an existing agent skill into an automation.",
+          "Start automating",
+          "New automation",
+          "Issue triage",
+          "Review the latest GitHub issues and propose priorities and owners.",
+          "Changelog draft",
+          "Summarize key merged PRs this week into a release-note draft.",
+          "Repo audit",
+          "Audit open PRs and identify blockers or risky changes.",
+          "Telemetry review",
+          "Review a PR for user-facing changes and suggest required telemetry events and properties."
+        ]
+      },
+      {
+        "t_ms": 1250,
+        "scene": "Zoomed-in view of the dashboard with cursor hovering near the top right area.",
+        "on_screen_text": [
+          "GITHUB COPILOT APP",
+          "Put repetitive work on auto-repeat.",
+          "Set up automations",
+          "New automation",
+          "Start automating"
+        ]
+      },
+      {
+        "t_ms": 2170,
+        "scene": "Cursor clicking on the New automation button.",
+        "on_screen_text": [
+          "GITHUB COPILOT APP",
+          "Put repetitive work on auto-repeat.",
+          "New automation"
+        ]
+      },
+      {
+        "t_ms": 3259,
+        "scene": "A pop-up window titled New automation appears on screen with form fields for Name, Trigger, Time of day, Day of week, and Prompt.",
+        "on_screen_text": [
+          "GITHUB COPILOT APP",
+          "Put repetitive work on auto-repeat.",
+          "New automation",
+          "Name",
+          "Trigger",
+          "Weekly",
+          "Time of day",
+          "10:00 AM",
+          "Day of week",
+          "Friday",
+          "Run in the cloud",
+          "Run even when your computer is off, triggered by events or on a schedule.",
+          "Prompt",
+          "Autopilot GPT-3.5 Std Medium",
+          "Cancel",
+          "Create"
+        ]
+      },
+      {
+        "t_ms": 4501,
+        "scene": "The New automation pop-up where the Name field is filled with Changelog Draft.",
+        "on_screen_text": [
+          "GITHUB COPILOT APP",
+          "Put repetitive work on auto-repeat.",
+          "New automation",
+          "Name",
+          "Changelog Draft",
+          "Trigger",
+          "Weekly",
+          "Time of day",
+          "10:00 AM",
+          "Day of week",
+          "Friday",
+          "Run in the cloud",
+          "Prompt",
+          "Summarize key merged PRs...",
+          "Autopilot GPT-3.5 Std Medium",
+          "Cancel",
+          "Create"
+        ]
+      },
+      {
+        "t_ms": 5184,
+        "scene": "The form remains filled with the cursor positioned inside the prompt text area.",
+        "on_screen_text": [
+          "GITHUB COPILOT APP",
+          "Put repetitive work on auto-repeat.",
+          "New automation",
+          "Name",
+          "Changelog Draft",
+          "Trigger",
+          "Weekly",
+          "Time of day",
+          "10:00 AM",
+          "Day of week",
+          "Friday",
+          "Run in the cloud",
+          "Prompt",
+          "Summarize key merged PRs this week into a release-note draft.",
+          "Autopilot GPT-3.5 Std Medium",
+          "Cancel",
+          "Create"
+        ]
+      },
+      {
+        "t_ms": 6000,
+        "scene": "Cursor moving to click the Create button at the bottom right of the pop-up.",
+        "on_screen_text": [
+          "GITHUB COPILOT APP",
+          "Put repetitive work on auto-repeat.",
+          "New automation",
+          "Name",
+          "Changelog Draft",
+          "Trigger",
+          "Weekly",
+          "Time of day",
+          "10:00 AM",
+          "Day of week",
+          "Friday",
+          "Run in the cloud",
+          "Prompt",
+          "Summarize key merged PRs this week into a release-note draft.",
+          "Autopilot GPT-3.5 Std Medium",
+          "Cancel",
+          "Create"
+        ]
+      },
+      {
+        "t_ms": 8000,
+        "scene": "The view switches to show the newly created Changelog draft automation executing and generating text responses.",
+        "on_screen_text": [
+          "GITHUB COPILOT APP",
+          "Put repetitive work on auto-repeat.",
+          "Automations / Changelog draft",
+          "Weekly",
+          "Open as session",
+          "Edit",
+          "Run automation",
+          "Summarize key merged PRs this week into a release-note draft.",
+          "I'll review PRs merged since Monday and distill the user-facing, high-impact changes into a concise release-note draft.",
+          "Fetch this week's merged pull requests",
+          "Fetch milestone weekly PR set"
+        ]
+      },
+      {
+        "t_ms": 8700,
+        "scene": "The automation execution continues generating additional status updates.",
+        "on_screen_text": [
+          "GITHUB COPILOT APP",
+          "Put repetitive work on auto-repeat.",
+          "Automations / Changelog draft",
+          "Weekly",
+          "Summarize key merged PRs this week into a release-note draft.",
+          "I'll review PRs merged since Monday and distill the user-facing, high-impact changes into a concise release-note draft.",
+          "The merged set is large (198 PRs), so I'm narrowing it to broadly user-visible features and consequential reliability fixes rather than..."
+        ]
+      },
+      {
+        "t_ms": 9627,
+        "scene": "More detailed extraction logs appear under the prompt output.",
+        "on_screen_text": [
+          "GITHUB COPILOT APP",
+          "Put repetitive work on auto-repeat.",
+          "Automations / Changelog draft",
+          "Weekly",
+          "Summarize key merged PRs this week into a release-note draft.",
+          "I'll review PRs merged since Monday and distill the user-facing, high-impact changes into a concise release-note draft.",
+          "The merged set is large (198 PRs), so I'm narrowing it to broadly user-visible features and consequential reliability fixes rather than listing internal refactors or minor polish.",
+          "Inspect key pull request diffs",
+          "Read concise key PR summaries"
+        ]
+      },
+      {
+        "t_ms": 10758,
+        "scene": "The final generated release notes draft is displayed on the screen.",
+        "on_screen_text": [
+          "GITHUB COPILOT APP",
+          "Put repetitive work on auto-repeat.",
+          "Automations / Changelog draft",
+          "Weekly",
+          "Summarize key merged PRs this week into a release-note draft.",
+          "Release notes draft — August 17–21, 2026",
+          "Highlights",
+          "More capable pull request workflows: All users now see the complete set of PR checks, merged PR sessions retain their original IDs, and expanded diff context in search helps with Find-to-progress inline review comments and stay preserved while selecting or navigating code.",
+          "Better session and project navigation: The redesigned sidebar configuration menu is now available to everyone, standalone sessions gain sleeker file tree and Find/File Explorer actions, and commonly used actions such as Manage sessions are easier to find in the command palette.",
+          "Improved canvas authoring: Canvas Dev Mode is now a standard feature, Markdown diagrams remain editable alongside surrounding Markdown, and C4-style diagrams render correctly.",
+          "Stronger Windows and WSL support: WSL workspaces can open in Windows apps and Explorer, Windows-style paths work in Go to File, external links open correctly from WSL, and Windows updates wait for the running app to exit before installing."
+        ]
+      }
+    ],
+    "product_or_offer_first_shown_ms": 0,
+    "cta_text": "Run automation",
+    "claims_and_offers": [
+      "Put repetitive work on auto-repeat."
+    ],
+    "people_and_objects": [
+      "Computer screen",
+      "Cursor",
+      "Software application window"
+    ],
+    "language": "EN"
+  }
+}

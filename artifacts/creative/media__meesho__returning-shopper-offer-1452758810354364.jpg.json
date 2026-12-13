@@ -1,0 +1,29 @@
+{
+  "media_path": "media/meesho/returning-shopper-offer-1452758810354364.jpg",
+  "kind": "image",
+  "duration_ms": null,
+  "frame_times_ms": [],
+  "model": "gemini-3.5-flash-lite",
+  "description": {
+    "summary": "An image showing a cluster of shiny metallic purple and gold balloons.",
+    "opening": "A close-up shot of glossy purple and gold balloons against a white background.",
+    "frames": [
+      {
+        "t_ms": 0,
+        "scene": "A close-up image showing a bunch of metallic shiny balloons in purple and gold colors against a white background. Code text is visible in the bottom left corner.",
+        "on_screen_text": [
+          "s-100891401"
+        ]
+      }
+    ],
+    "product_or_offer_first_shown_ms": 0,
+    "cta_text": null,
+    "claims_and_offers": [],
+    "people_and_objects": [
+      "balloons",
+      "purple balloons",
+      "gold balloons"
+    ],
+    "language": "en"
+  }
+}

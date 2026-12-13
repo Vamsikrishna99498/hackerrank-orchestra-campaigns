@@ -1,0 +1,128 @@
+{
+  "media_path": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+  "kind": "video",
+  "duration_ms": 30000,
+  "frame_times_ms": [
+    0,
+    1540,
+    3080,
+    4100,
+    5000,
+    8000,
+    12000,
+    15000,
+    19000,
+    22000,
+    26000,
+    29000
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "description": {
+    "summary": "A holiday-themed toy advertisement showcasing the Calico Critters Red Roof Country Home Gift Set with miniature animal figures and accessories.",
+    "opening": "A blurred shot of a Calico Critters dollhouse on a table with a red festive border and snowflakes.",
+    "frames": [
+      {
+        "t_ms": 0,
+        "scene": "A blurred medium shot of the Calico Critters dollhouse on a tabletop.",
+        "on_screen_text": [
+          "Calico Critters®"
+        ]
+      },
+      {
+        "t_ms": 1540,
+        "scene": "Slightly clearer medium shot of the closed dollhouse.",
+        "on_screen_text": [
+          "Calico Critters®"
+        ]
+      },
+      {
+        "t_ms": 3080,
+        "scene": "A hand opens the dollhouse doors revealing the interior rooms.",
+        "on_screen_text": [
+          "Calico Critters®"
+        ]
+      },
+      {
+        "t_ms": 4100,
+        "scene": "Front view of the fully opened dollhouse with various animal figures inside.",
+        "on_screen_text": [
+          "Calico Critters®"
+        ]
+      },
+      {
+        "t_ms": 5000,
+        "scene": "Slight angle change showing the fully opened dollhouse and figures.",
+        "on_screen_text": [
+          "Calico Critters®"
+        ]
+      },
+      {
+        "t_ms": 8000,
+        "scene": "Close-up of a child's hand interacting with miniature animal figures.",
+        "on_screen_text": [
+          "Calico Critters®"
+        ]
+      },
+      {
+        "t_ms": 12000,
+        "scene": "Bright flash transition effect.",
+        "on_screen_text": [
+          "Calico Critters®"
+        ]
+      },
+      {
+        "t_ms": 15000,
+        "scene": "Dollhouse interior scene with a miniature Christmas tree, piano, and animal figures.",
+        "on_screen_text": [
+          "Calico Critters®"
+        ]
+      },
+      {
+        "t_ms": 19000,
+        "scene": "Close-up of several animal figures gathered around a Christmas tree inside the dollhouse.",
+        "on_screen_text": [
+          "Calico Critters®"
+        ]
+      },
+      {
+        "t_ms": 22000,
+        "scene": "Wide shot of the opened dollhouse at night with simulated snow falling.",
+        "on_screen_text": [
+          "Calico Critters®"
+        ]
+      },
+      {
+        "t_ms": 26000,
+        "scene": "Close-up of a smiling young girl with a headband.",
+        "on_screen_text": [
+          "Calico Critters®"
+        ]
+      },
+      {
+        "t_ms": 29000,
+        "scene": "Product packaging box displayed on screen with descriptive text.",
+        "on_screen_text": [
+          "Calico Critters®",
+          "Red Roof Country Home Gift Set - Secret Attic Playroom -",
+          "Ensemble cadeau Maison de campagne au toit rouge",
+          "- Salle de jeux secrète du grenier -",
+          "Sylvanian Families",
+          "Red Roof Country Home",
+          "Secret Attic Playroom",
+          "EPOCH"
+        ]
+      }
+    ],
+    "product_or_offer_first_shown_ms": 0,
+    "cta_text": null,
+    "claims_and_offers": [],
+    "people_and_objects": [
+      "dollhouse",
+      "miniature animal figures",
+      "Christmas tree",
+      "piano",
+      "child"
+    ],
+    "language": "en"
+  }
+}

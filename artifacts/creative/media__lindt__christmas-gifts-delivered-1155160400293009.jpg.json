@@ -1,0 +1,36 @@
+{
+  "media_path": "media/lindt/christmas-gifts-delivered-1155160400293009.jpg",
+  "kind": "image",
+  "duration_ms": null,
+  "frame_times_ms": [],
+  "model": "gemini-3.5-flash-lite",
+  "description": {
+    "summary": "A holiday-themed ad showing a decorated Christmas tree with wrapped gifts and the Lindt logo against a red background.",
+    "opening": "A decorated Christmas tree with a star on top and wrapped presents underneath, set in a room with red walls and curtains.",
+    "frames": [
+      {
+        "t_ms": 0,
+        "scene": "A decorated Christmas tree with a gold star on top, surrounded by wrapped gifts, with red walls and curtains in the background.",
+        "on_screen_text": [
+          "Lindt",
+          "Chocolate Gifts",
+          "Delivered",
+          "to your Door"
+        ]
+      }
+    ],
+    "product_or_offer_first_shown_ms": 0,
+    "cta_text": null,
+    "claims_and_offers": [
+      "Chocolate Gifts Delivered to your Door"
+    ],
+    "people_and_objects": [
+      "Christmas tree",
+      "Wrapped gifts",
+      "Gold star",
+      "Red curtains",
+      "Red walls"
+    ],
+    "language": "en"
+  }
+}

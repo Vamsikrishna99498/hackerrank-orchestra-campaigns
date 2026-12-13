@@ -1,0 +1,31 @@
+{
+  "media_path": "media/gong-cha-vietnam/mint-series-drinks-preview-1803877917548951.jpg",
+  "kind": "image",
+  "duration_ms": null,
+  "frame_times_ms": [],
+  "model": "gemini-3.5-flash-lite",
+  "description": {
+    "summary": "An advertisement showcasing three mint beverages on a light blue surface decorated with holiday ornaments and cookies.",
+    "opening": "An overhead shot of three mint drinks arranged on a light blue surface with holiday decorations.",
+    "frames": [
+      {
+        "t_ms": 0,
+        "scene": "Overhead shot of three mint beverages placed on a light blue background, accompanied by cookies, mint leaves, and red and blue holiday ornaments.",
+        "on_screen_text": [
+          "Mint"
+        ]
+      }
+    ],
+    "product_or_offer_first_shown_ms": 0,
+    "cta_text": null,
+    "claims_and_offers": [],
+    "people_and_objects": [
+      "mint beverages",
+      "cookies",
+      "mint leaves",
+      "holiday ornaments",
+      "red paper tree"
+    ],
+    "language": "en"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "media_path": "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg",
+  "kind": "image",
+  "duration_ms": null,
+  "frame_times_ms": [],
+  "model": "gemini-3.5-flash-lite",
+  "description": {
+    "summary": "An advertisement for New Balance featuring promotional sale messaging and shopping bags against a beige background.",
+    "opening": "A shot showing the New Balance logo, promotional text, three shopping bags, and terms at the bottom.",
+    "frames": [
+      {
+        "t_ms": 0,
+        "scene": "Centered shot of three New Balance shopping bags (white, red, and grey) with tissue paper on a beige background, with the New Balance logo at the top and promotional text.",
+        "on_screen_text": [
+          "Up to 40% off",
+          "select styles",
+          "new balance",
+          "Offer is valid on newbalance.com and in participating stores from November 19, 2026 through December 28, 2026. Exclusions apply. Can't be applied to previous purchases or purchase of gift cards and cannot be redeemed for cash or used in combination with any other offer."
+        ]
+      }
+    ],
+    "product_or_offer_first_shown_ms": 0,
+    "cta_text": null,
+    "claims_and_offers": [
+      "Up to 40% off select styles"
+    ],
+    "people_and_objects": [
+      "New Balance shopping bags",
+      "tissue paper"
+    ],
+    "language": "en"
+  }
+}

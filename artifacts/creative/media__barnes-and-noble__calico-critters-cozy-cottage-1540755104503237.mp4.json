@@ -1,0 +1,128 @@
+{
+  "media_path": "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+  "kind": "video",
+  "duration_ms": 15015,
+  "frame_times_ms": [
+    0,
+    817,
+    1635,
+    3370,
+    4000,
+    6000,
+    7000,
+    9000,
+    10000,
+    12000,
+    13000,
+    14915
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "description": {
+    "summary": "A commercial for Calico Critters showcasing the Red Roof Cozy Cottage Starter Home, featuring children playing with the toy set and detailed shots of the miniature dollhouse and animal figures.",
+    "opening": "An outdoor scene showing the Calico Critters dollhouse surrounded by various animal figures and a brand logo overlay.",
+    "frames": [
+      {
+        "t_ms": 0,
+        "scene": "Wide shot of the Calico Critters dollhouse outdoors with multiple animal figures standing around it, under a blue sky.",
+        "on_screen_text": [
+          "Calico Critters®"
+        ]
+      },
+      {
+        "t_ms": 817,
+        "scene": "Slightly altered wide shot of the Calico Critters dollhouse outdoors with animal figures.",
+        "on_screen_text": [
+          "Calico Critters®"
+        ]
+      },
+      {
+        "t_ms": 1635,
+        "scene": "Indoor shot of a young girl and boy excitedly looking at the dollhouse placed on a table in front of them.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 3370,
+        "scene": "Close-up of the boy opening the front door of the toy house while looking amazed.",
+        "on_screen_text": [
+          "※Actual product may differ in design and specifications"
+        ]
+      },
+      {
+        "t_ms": 4000,
+        "scene": "Close-up of the girl smiling and looking at the balcony level of the dollhouse.",
+        "on_screen_text": [
+          "※Actual product may differ in design and specifications"
+        ]
+      },
+      {
+        "t_ms": 6000,
+        "scene": "Wide exterior shot of the dollhouse with a single rabbit figure standing near the entrance.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 7000,
+        "scene": "Split screen showing a rabbit figure near the front door on the left, and a rabbit figure sitting on a miniature sofa with a table on the right.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 9000,
+        "scene": "Split screen showing a rabbit figure in bed under the roof on the left, and a rabbit figure standing next to a miniature bathtub on the right.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 10000,
+        "scene": "Split screen showing a rabbit figure in bed on the left, and a rabbit figure by the bathtub on the right.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 12000,
+        "scene": "Product packaging on the left and the open dollhouse playset interior setup on the right.",
+        "on_screen_text": [
+          "Calico Critters®",
+          "Red Roof Cozy Cottage Starter Home",
+          "Premier chalet douillet au toit rouge",
+          "3+",
+          "40th",
+          "▲ WARNING:",
+          "CHOKING HAZARD - Small parts. Not for children under 3 years."
+        ]
+      },
+      {
+        "t_ms": 13000,
+        "scene": "Product packaging on the left and the open dollhouse playset interior setup on the right.",
+        "on_screen_text": [
+          "Calico Critters®",
+          "Red Roof Cozy Cottage Starter Home",
+          "Premier chalet douillet au toit rouge",
+          "3+",
+          "40th",
+          "▲ WARNING:",
+          "CHOKING HAZARD - Small parts. Not for children under 3 years."
+        ]
+      },
+      {
+        "t_ms": 14915,
+        "scene": "Product packaging on the left and the open dollhouse playset interior setup on the right.",
+        "on_screen_text": [
+          "Calico Critters®",
+          "Red Roof Cozy Cottage Starter Home",
+          "Premier chalet douillet au toit rouge",
+          "3+",
+          "40th",
+          "▲ WARNING:",
+          "CHOKING HAZARD - Small parts. Not for children under 3 years."
+        ]
+      }
+    ],
+    "product_or_offer_first_shown_ms": 0,
+    "cta_text": null,
+    "claims_and_offers": [],
+    "people_and_objects": [
+      "Calico Critters dollhouse",
+      "Animal figures",
+      "Children",
+      "Miniature furniture"
+    ],
+    "language": "en"
+  }
+}

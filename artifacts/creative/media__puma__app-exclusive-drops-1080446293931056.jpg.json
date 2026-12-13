@@ -1,0 +1,28 @@
+{
+  "media_path": "media/puma/app-exclusive-drops-1080446293931056.jpg",
+  "kind": "image",
+  "duration_ms": null,
+  "frame_times_ms": [],
+  "model": "gemini-3.5-flash-lite",
+  "description": {
+    "summary": "A Puma branded advertisement featuring a woman holding a smartphone in a studio with pink lighting.",
+    "opening": "A woman in a Puma tracksuit jacket holding a smartphone, with the Puma logo visible in the top right corner.",
+    "frames": [
+      {
+        "t_ms": 0,
+        "scene": "A medium shot of a woman in a black and white Puma tracksuit jacket, leaning on a white block and looking at a smartphone she is holding. The background is a studio with purple and pink lighting, and the white Puma leaping cat logo is in the top right corner.",
+        "on_screen_text": []
+      }
+    ],
+    "product_or_offer_first_shown_ms": 0,
+    "cta_text": null,
+    "claims_and_offers": [],
+    "people_and_objects": [
+      "woman",
+      "Puma tracksuit jacket",
+      "smartphone",
+      "Puma logo"
+    ],
+    "language": null
+  }
+}

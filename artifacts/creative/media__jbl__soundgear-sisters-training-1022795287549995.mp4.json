@@ -1,0 +1,118 @@
+{
+  "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+  "kind": "video",
+  "duration_ms": 53933,
+  "frame_times_ms": [
+    0,
+    1039,
+    1679,
+    2459,
+    3239,
+    4400,
+    7300,
+    31700,
+    32355,
+    33011,
+    33810,
+    34610
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "description": {
+    "summary": "A woman shares her experience training for a 5K with her runner sister, showing various outdoor running and indoor lifestyle scenes.",
+    "opening": "A woman in pink activewear walks outside while talking to the camera.",
+    "frames": [
+      {
+        "t_ms": 0,
+        "scene": "A woman in pink activewear walking down a suburban street, talking to the camera.",
+        "on_screen_text": [
+          "Signed up for a 5K with my",
+          "runner sister... accidentally",
+          "joined training camp"
+        ]
+      },
+      {
+        "t_ms": 1039,
+        "scene": "The woman continues walking and holding sunglasses.",
+        "on_screen_text": [
+          "Signed up for a 5K with my",
+          "runner sister... accidentally",
+          "joined training camp"
+        ]
+      },
+      {
+        "t_ms": 1679,
+        "scene": "The woman walking on the street with trees in the background.",
+        "on_screen_text": [
+          "Signed up for a 5K with my",
+          "runner sister... accidentally",
+          "joined training camp"
+        ]
+      },
+      {
+        "t_ms": 2459,
+        "scene": "The woman walking past a large tree with yellow autumn leaves.",
+        "on_screen_text": [
+          "Signed up for a 5K with my",
+          "runner sister... accidentally",
+          "joined training camp"
+        ]
+      },
+      {
+        "t_ms": 3239,
+        "scene": "The woman walking on the street near a house.",
+        "on_screen_text": [
+          "Signed up for a 5K with my",
+          "runner sister... accidentally",
+          "joined training camp"
+        ]
+      },
+      {
+        "t_ms": 4400,
+        "scene": "Two women indoors in a bedroom setting, smiling and posing together.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 7300,
+        "scene": "One of the women indoors with hands clasped near her face.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 31700,
+        "scene": "Two women hugging outdoors near a street sign.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 32355,
+        "scene": "A group of runners on a street, including someone walking a dog.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 33011,
+        "scene": "A first-person perspective of running outdoors on a sidewalk.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 33810,
+        "scene": "A woman walking outdoors, seen from the side profile.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 34610,
+        "scene": "The woman walking outdoors with mountains in the background.",
+        "on_screen_text": []
+      }
+    ],
+    "product_or_offer_first_shown_ms": null,
+    "cta_text": null,
+    "claims_and_offers": [],
+    "people_and_objects": [
+      "woman in pink activewear",
+      "woman in black athletic outfit",
+      "sunglasses",
+      "smartphone",
+      "running vest",
+      "dog"
+    ],
+    "language": "English"
+  }
+}

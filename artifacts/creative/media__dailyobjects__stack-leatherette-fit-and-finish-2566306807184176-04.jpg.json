@@ -1,0 +1,33 @@
+{
+  "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg",
+  "kind": "image",
+  "duration_ms": null,
+  "frame_times_ms": [],
+  "model": "gemini-3.5-flash-lite",
+  "description": {
+    "summary": "This creative showcases the raised camera bezel of a phone case designed for elevated protection.",
+    "opening": "A close-up view of the back of a smartphone inside a tan leather case, highlighting the camera lenses and the surrounding bezel.",
+    "frames": [
+      {
+        "t_ms": 0,
+        "scene": "Close-up shot of a smartphone camera module encased in a tan leather case against a white background.",
+        "on_screen_text": [
+          "Elevated Protection",
+          "Raised Camera Bezel For Everyday Protection."
+        ]
+      }
+    ],
+    "product_or_offer_first_shown_ms": 0,
+    "cta_text": null,
+    "claims_and_offers": [
+      "Elevated Protection",
+      "Raised Camera Bezel For Everyday Protection."
+    ],
+    "people_and_objects": [
+      "Smartphone",
+      "Leather phone case",
+      "Camera lenses"
+    ],
+    "language": "en"
+  }
+}

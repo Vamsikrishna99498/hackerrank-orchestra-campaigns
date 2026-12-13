@@ -1,0 +1,40 @@
+{
+  "media_path": "media/amul/parbhani-parlour-1705825387657865.jpg",
+  "kind": "image",
+  "duration_ms": null,
+  "frame_times_ms": [],
+  "model": "gemini-3.5-flash-lite",
+  "description": {
+    "summary": "An advertisement announcing the opening of a new Amul Parlour at Vidya Nagar, Nandkheda Road, Parbhani, Maharashtra.",
+    "opening": "An Amul storefront graphic against a blue and white background with store location details.",
+    "frames": [
+      {
+        "t_ms": 0,
+        "scene": "A storefront image of an Amul Parlour with two workers inside, set against a blue background with clouds and a red and white polka dot design at the bottom.",
+        "on_screen_text": [
+          "ALL OF AMUL.",
+          "ALL IN ONE PLACE.",
+          "Amul",
+          "Amul",
+          "Milk",
+          "Amul",
+          "Milk",
+          "AMUL PARLOUR NOW OPEN AT",
+          "VIDYA NAGAR, NANDKHEDA ROAD, PARBHANI, MAHARASHTRA -431401"
+        ]
+      }
+    ],
+    "product_or_offer_first_shown_ms": 0,
+    "cta_text": null,
+    "claims_and_offers": [
+      "AMUL PARLOUR NOW OPEN AT VIDYA NAGAR, NANDKHEDA ROAD, PARBHANI, MAHARASHTRA -431401"
+    ],
+    "people_and_objects": [
+      "Amul girl mascot",
+      "Two workers inside the Amul Parlour",
+      "Storefront",
+      "Location pin icon"
+    ],
+    "language": "English"
+  }
+}

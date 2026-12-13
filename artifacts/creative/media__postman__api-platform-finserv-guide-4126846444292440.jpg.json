@@ -1,0 +1,37 @@
+{
+  "media_path": "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+  "kind": "image",
+  "duration_ms": null,
+  "frame_times_ms": [],
+  "model": "gemini-3.5-flash-lite",
+  "description": {
+    "summary": "This is a single-image advertisement for a Postman guide titled Platform Engineering for Financial Services, offering tips to manage API sprawl.",
+    "opening": "The image shows the Postman logo, the headline 'A faster way to tame API sprawl.', descriptive body text, an illustration of a guide booklet, and a 'Read the guide' button.",
+    "frames": [
+      {
+        "t_ms": 0,
+        "scene": "A digital ad with a gradient background, the Postman logo and text at the top, a heading, body copy, an orange call-to-action button, and an illustrated booklet on the right side.",
+        "on_screen_text": [
+          "POSTMAN",
+          "A faster way to tame API sprawl.",
+          "Platform engineering tips for a growing API footprint.",
+          "Read the guide",
+          "POSTMAN",
+          "Platform Engineering for Financial Services: From API Sprawl to Governed by Default"
+        ]
+      }
+    ],
+    "product_or_offer_first_shown_ms": 0,
+    "cta_text": "Read the guide",
+    "claims_and_offers": [
+      "A faster way to tame API sprawl.",
+      "Platform engineering tips for a growing API footprint."
+    ],
+    "people_and_objects": [
+      "Postman logo",
+      "Booklet illustration",
+      "Button"
+    ],
+    "language": "English"
+  }
+}

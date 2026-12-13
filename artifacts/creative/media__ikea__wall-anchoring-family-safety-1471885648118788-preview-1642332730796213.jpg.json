@@ -1,0 +1,35 @@
+{
+  "media_path": "media/ikea/wall-anchoring-family-safety-1471885648118788-preview-1642332730796213.jpg",
+  "kind": "image",
+  "duration_ms": null,
+  "frame_times_ms": [],
+  "model": "gemini-3.5-flash-lite",
+  "description": {
+    "summary": "An instructional creative showing a woman standing next to a tilted white dresser with open drawers, demonstrating the importance of anchoring furniture.",
+    "opening": "A woman stands in front of a white dresser with multiple open drawers that are angled downward, holding her hand up with a warning gesture.",
+    "frames": [
+      {
+        "t_ms": 0,
+        "scene": "A woman wearing a red cardigan and floral top stands next to a white dresser with four open drawers tilted forward. On top of the dresser are a lamp, a framed photo, a stuffed toy animal, and decorative plants. The woman is pointing toward the dresser.",
+        "on_screen_text": [
+          "Anchoring furniture",
+          "keeps homes safer"
+        ]
+      }
+    ],
+    "product_or_offer_first_shown_ms": 0,
+    "cta_text": null,
+    "claims_and_offers": [
+      "Anchoring furniture keeps homes safer"
+    ],
+    "people_and_objects": [
+      "Woman",
+      "White dresser",
+      "Lamp",
+      "Framed photo",
+      "Stuffed toy animal",
+      "Plants"
+    ],
+    "language": "en"
+  }
+}

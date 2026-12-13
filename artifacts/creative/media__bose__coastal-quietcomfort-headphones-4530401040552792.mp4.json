@@ -1,0 +1,135 @@
+{
+  "media_path": "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+  "kind": "video",
+  "duration_ms": 13067,
+  "frame_times_ms": [
+    0,
+    850,
+    1700,
+    3000,
+    3616,
+    5000,
+    7000,
+    8000,
+    9000,
+    10000,
+    12000,
+    12967
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "description": {
+    "summary": "This video ad showcases the Bose Coastal Limited-Edition Collection featuring headphones and earbuds, demonstrated by a model wearing them in a denim outfit.",
+    "opening": "A product display of the Bose Coastal Limited-Edition Collection headphones and charging cases against a blue background.",
+    "frames": [
+      {
+        "t_ms": 0,
+        "scene": "Product shot of Bose Coastal Limited-Edition Collection headphones and earbuds stacked against a blue background.",
+        "on_screen_text": [
+          "BOSE",
+          "COASTAL",
+          "LIMITED-EDITION COLLECTION"
+        ]
+      },
+      {
+        "t_ms": 850,
+        "scene": "Product shot of Bose Coastal Limited-Edition Collection headphones and earbuds stacked against a blue background.",
+        "on_screen_text": [
+          "BOSE",
+          "COASTAL",
+          "LIMITED-EDITION COLLECTION"
+        ]
+      },
+      {
+        "t_ms": 1700,
+        "scene": "Close-up of a female model facing the camera, wearing light blue headphones and a denim jacket.",
+        "on_screen_text": [
+          "BOSE"
+        ]
+      },
+      {
+        "t_ms": 3000,
+        "scene": "Female model facing the camera while adjusting her denim jacket collar and wearing light blue headphones.",
+        "on_screen_text": [
+          "BOSE",
+          "Soak up"
+        ]
+      },
+      {
+        "t_ms": 3616,
+        "scene": "Female model dancing with arms raised, wearing light blue headphones and a denim jacket.",
+        "on_screen_text": [
+          "BOSE",
+          "Soak up",
+          "epic sound"
+        ]
+      },
+      {
+        "t_ms": 5000,
+        "scene": "Female model posing with her hands behind her head, wearing light blue headphones and a denim jacket.",
+        "on_screen_text": [
+          "BOSE"
+        ]
+      },
+      {
+        "t_ms": 7000,
+        "scene": "Close-up profile shot of female model wearing light blue headphones and a denim jacket.",
+        "on_screen_text": [
+          "BOSE",
+          "QuietComfort",
+          "Headphones (2nd Gen)"
+        ]
+      },
+      {
+        "t_ms": 8000,
+        "scene": "Product shot of light blue headphones draped over folded denim fabric.",
+        "on_screen_text": [
+          "BOSE"
+        ]
+      },
+      {
+        "t_ms": 9000,
+        "scene": "Product shot of light blue headphones draped over folded denim fabric.",
+        "on_screen_text": [
+          "BOSE"
+        ]
+      },
+      {
+        "t_ms": 10000,
+        "scene": "Profile shot of female model with eyes closed enjoying music in light blue headphones and denim jacket.",
+        "on_screen_text": [
+          "BOSE"
+        ]
+      },
+      {
+        "t_ms": 12000,
+        "scene": "Profile shot of female model with eyes closed enjoying music in light blue headphones and denim jacket.",
+        "on_screen_text": [
+          "BOSE"
+        ]
+      },
+      {
+        "t_ms": 12967,
+        "scene": "Profile shot of female model with eyes closed enjoying music in light blue headphones and denim jacket.",
+        "on_screen_text": [
+          "BOSE"
+        ]
+      }
+    ],
+    "product_or_offer_first_shown_ms": 0,
+    "cta_text": null,
+    "claims_and_offers": [
+      "COASTAL LIMITED-EDITION COLLECTION",
+      "Soak up epic sound",
+      "QuietComfort Headphones (2nd Gen)"
+    ],
+    "people_and_objects": [
+      "headphones",
+      "earbuds",
+      "charging cases",
+      "female model",
+      "denim jacket",
+      "rings"
+    ],
+    "language": "en"
+  }
+}

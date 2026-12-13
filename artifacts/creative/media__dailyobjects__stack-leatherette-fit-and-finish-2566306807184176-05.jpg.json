@@ -1,0 +1,41 @@
+{
+  "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg",
+  "kind": "image",
+  "duration_ms": null,
+  "frame_times_ms": [],
+  "model": "gemini-3.5-flash-lite",
+  "description": {
+    "summary": "An exploded product diagram showing the layers and materials of a phone case camera control component.",
+    "opening": "The image displays an exploded view of a phone case component on a light background with text callouts detailing its layers.",
+    "frames": [
+      {
+        "t_ms": 0,
+        "scene": "Exploded product view of a phone case component with material callout lines pointing to Matte Glass, Metal Frame, Silicone, Printed Circuit Board, and Silicone Coating.",
+        "on_screen_text": [
+          "Always In Control",
+          "Intuitive Camera Control For Effortless Interaction.",
+          "Matte Glass",
+          "Metal Frame",
+          "Silicone",
+          "Printed Circuit Board",
+          "Silicone Coating"
+        ]
+      }
+    ],
+    "product_or_offer_first_shown_ms": 0,
+    "cta_text": null,
+    "claims_and_offers": [
+      "Always In Control",
+      "Intuitive Camera Control For Effortless Interaction."
+    ],
+    "people_and_objects": [
+      "Phone case component layers",
+      "Matte Glass",
+      "Metal Frame",
+      "Silicone",
+      "Printed Circuit Board",
+      "Silicone Coating"
+    ],
+    "language": "en"
+  }
+}

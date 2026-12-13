@@ -1,0 +1,32 @@
+{
+  "media_path": "media/puma/app-early-access-1829335934289583.jpg",
+  "kind": "image",
+  "duration_ms": null,
+  "frame_times_ms": [],
+  "model": "gemini-3.5-flash-lite",
+  "description": {
+    "summary": "An advertisement featuring two models posing in a retro-styled room next to a Puma logo.",
+    "opening": "Two models standing and sitting in a room decorated with vintage posters, a boombox, and a cart.",
+    "frames": [
+      {
+        "t_ms": 0,
+        "scene": "A man wearing a cap, patterned tracksuit, and red sneakers is seated on a speaker while a woman stands behind him in a crop top and plaid skirt inside a room with a boombox on a table and a Puma logo in the upper left corner.",
+        "on_screen_text": []
+      }
+    ],
+    "product_or_offer_first_shown_ms": 0,
+    "cta_text": null,
+    "claims_and_offers": [],
+    "people_and_objects": [
+      "man",
+      "woman",
+      "boombox",
+      "Puma logo",
+      "fan",
+      "cart",
+      "table",
+      "posters"
+    ],
+    "language": null
+  }
+}

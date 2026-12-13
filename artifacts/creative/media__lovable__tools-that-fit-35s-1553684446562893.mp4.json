@@ -1,0 +1,120 @@
+{
+  "media_path": "media/lovable/tools-that-fit-35s-1553684446562893.mp4",
+  "kind": "video",
+  "duration_ms": 34633,
+  "frame_times_ms": [
+    0,
+    1000,
+    3433,
+    6867,
+    7767,
+    9000,
+    13000,
+    17000,
+    22000,
+    26000,
+    30000,
+    34000
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "description": {
+    "summary": "A man demonstrates how he built an AI booking assistant for a hair salon using Lovable, which handles WhatsApp queries, pricing, deposits, and scheduling.",
+    "opening": "A young man talking directly to the camera in a room with framed wall art.",
+    "frames": [
+      {
+        "t_ms": 0,
+        "scene": "A young man with reddish hair and a black t-shirt speaks to the camera in a room with a wave painting on the wall.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 1000,
+        "scene": "The man continues speaking to the camera, gesturing with his hand.",
+        "on_screen_text": [
+          "if you run a salon"
+        ]
+      },
+      {
+        "t_ms": 3433,
+        "scene": "The man talks to the camera with his hand raised.",
+        "on_screen_text": [
+          "after you've closed."
+        ]
+      },
+      {
+        "t_ms": 6867,
+        "scene": "A slightly blurry transition frame showing the man talking.",
+        "on_screen_text": [
+          "somewhere else."
+        ]
+      },
+      {
+        "t_ms": 7767,
+        "scene": "A laptop screen showing a website for Atelier Hair Studio with an AI Booking Assistant chat window open.",
+        "on_screen_text": [
+          "So I built this on Lovable."
+        ]
+      },
+      {
+        "t_ms": 9000,
+        "scene": "A laptop screen showing a prompt interface with pricing details for a hair salon.",
+        "on_screen_text": [
+          "I asked it to build"
+        ]
+      },
+      {
+        "t_ms": 13000,
+        "scene": "The man speaks to the camera, wearing a black t-shirt.",
+        "on_screen_text": [
+          "and takes deposits."
+        ]
+      },
+      {
+        "t_ms": 17000,
+        "scene": "A laptop screen displaying the Atelier Hair Studio landing page.",
+        "on_screen_text": [
+          "I just asked for it."
+        ]
+      },
+      {
+        "t_ms": 22000,
+        "scene": "The man holding up a red phone while talking to the camera.",
+        "on_screen_text": [
+          "you have anything"
+        ]
+      },
+      {
+        "t_ms": 26000,
+        "scene": "A laptop screen displaying chat confirmation and pricing details from the booking assistant.",
+        "on_screen_text": [
+          "answered with prices,"
+        ]
+      },
+      {
+        "t_ms": 30000,
+        "scene": "A laptop screen showing a calendar with a scheduled booking entry for Alexandria.",
+        "on_screen_text": [
+          "to the booking."
+        ]
+      },
+      {
+        "t_ms": 34000,
+        "scene": "The man speaking to the camera and gesturing downwards.",
+        "on_screen_text": [
+          "The links down below."
+        ]
+      }
+    ],
+    "product_or_offer_first_shown_ms": 7767,
+    "cta_text": "The links down below.",
+    "claims_and_offers": [],
+    "people_and_objects": [
+      "man",
+      "laptop",
+      "phone",
+      "pointer stick",
+      "paintings",
+      "books"
+    ],
+    "language": "en"
+  }
+}

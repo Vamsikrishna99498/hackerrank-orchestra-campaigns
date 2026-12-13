@@ -1,0 +1,27 @@
+{
+  "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+  "kind": "image",
+  "duration_ms": null,
+  "frame_times_ms": [],
+  "model": "gemini-3.5-flash-lite",
+  "description": {
+    "summary": "Three phones with colorful cases are displayed on a red round table against a white background.",
+    "opening": "An overhead shot of a red round table holding three phones in colored cases.",
+    "frames": [
+      {
+        "t_ms": 0,
+        "scene": "Three smartphones with cases in red, dark blue, and black are laid out on a red round table. The camera angle is from above.",
+        "on_screen_text": []
+      }
+    ],
+    "product_or_offer_first_shown_ms": 0,
+    "cta_text": null,
+    "claims_and_offers": [],
+    "people_and_objects": [
+      "smartphones",
+      "phone cases",
+      "red table"
+    ],
+    "language": null
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+  "kind": "video",
+  "duration_ms": 27861,
+  "frame_times_ms": [
+    0,
+    933,
+    1606,
+    2485,
+    3212,
+    4000,
+    5172,
+    9000,
+    14000,
+    18000,
+    23000,
+    27000
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "description": {
+    "summary": "A person discussing a software tool named Cursor in an office setting, ending with the brand's logo.",
+    "opening": "A man in a green sweater sitting at a wooden table in an office setting.",
+    "frames": [
+      {
+        "t_ms": 0,
+        "scene": "A man in a green sweater seated at a wooden desk, looking slightly down and to the side.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 933,
+        "scene": "Close-up shot of the same man in the green sweater talking.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 1606,
+        "scene": "Close-up shot of the man talking and smiling slightly.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 2485,
+        "scene": "Close-up shot of the man speaking.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 3212,
+        "scene": "A different man with dark curly hair and a dark blue sweater talking.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 4000,
+        "scene": "Close-up shot of the man with curly hair talking.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 5172,
+        "scene": "The man with curly hair facing forward and speaking directly to the camera.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 9000,
+        "scene": "The man sitting in front of a laptop computer with an Apple logo on it, talking.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 14000,
+        "scene": "The man sitting in front of the laptop computer, looking forward and talking.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 18000,
+        "scene": "Close-up of the man with curly hair talking.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 23000,
+        "scene": "The man sitting at the desk with a laptop, turning his head to look to the side.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 27000,
+        "scene": "White screen showing the Cursor logo with a cube icon and text.",
+        "on_screen_text": [
+          "CURSOR"
+        ]
+      }
+    ],
+    "product_or_offer_first_shown_ms": 27000,
+    "cta_text": null,
+    "claims_and_offers": [],
+    "people_and_objects": [
+      "man",
+      "sweater",
+      "wooden table",
+      "laptop computer",
+      "Apple logo",
+      "Cursor logo"
+    ],
+    "language": "en"
+  }
+}

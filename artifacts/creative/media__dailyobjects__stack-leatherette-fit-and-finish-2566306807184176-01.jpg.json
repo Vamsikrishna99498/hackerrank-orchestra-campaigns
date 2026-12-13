@@ -1,0 +1,28 @@
+{
+  "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg",
+  "kind": "image",
+  "duration_ms": null,
+  "frame_times_ms": [],
+  "model": "gemini-3.5-flash-lite",
+  "description": {
+    "summary": "An advertisement showcasing multiple smartphone cases in different colors with leatherette texture.",
+    "opening": "A diagonal layout of colorful smartphone cases against a light background.",
+    "frames": [
+      {
+        "t_ms": 0,
+        "scene": "A diagonal arrangement of several smartphone cases in black, dark blue, red, and tan colors against a clean white background, with branding at the top right and product text at the top left.",
+        "on_screen_text": [
+          "Stack Leatherette",
+          "A Finer Way To Stack"
+        ]
+      }
+    ],
+    "product_or_offer_first_shown_ms": 0,
+    "cta_text": null,
+    "claims_and_offers": [],
+    "people_and_objects": [
+      "smartphone cases"
+    ],
+    "language": "English"
+  }
+}

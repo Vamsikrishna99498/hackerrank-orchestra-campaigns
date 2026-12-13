@@ -1,0 +1,32 @@
+{
+  "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+  "kind": "image",
+  "duration_ms": null,
+  "frame_times_ms": [],
+  "model": "gemini-3.5-flash-lite",
+  "description": {
+    "summary": "A woman in a black blazer holding a dark red phone case.",
+    "opening": "A woman looking down at a dark red phone case she is holding.",
+    "frames": [
+      {
+        "t_ms": 0,
+        "scene": "A woman wearing a black blazer and dark shirt, looking down while holding a dark red phone case in her hands. She wears a ring and a watch.",
+        "on_screen_text": [
+          "DA"
+        ]
+      }
+    ],
+    "product_or_offer_first_shown_ms": 0,
+    "cta_text": null,
+    "claims_and_offers": [],
+    "people_and_objects": [
+      "woman",
+      "black blazer",
+      "dark shirt",
+      "dark red phone case",
+      "ring",
+      "watch"
+    ],
+    "language": null
+  }
+}

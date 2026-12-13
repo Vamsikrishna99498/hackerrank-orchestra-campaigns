@@ -1,0 +1,100 @@
+{
+  "media_path": "media/cursor/demo-first-review-1533986461599660.mp4",
+  "kind": "video",
+  "duration_ms": 26360,
+  "frame_times_ms": [
+    0,
+    960,
+    1856,
+    2565,
+    3712,
+    5000,
+    6986,
+    10000,
+    14000,
+    18000,
+    22000,
+    26000
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "description": {
+    "summary": "A man speaks in front of a laptop and chalkboard in an office setting, ending with a brand logo.",
+    "opening": "A man seated at a wooden desk with an open laptop, looking down and speaking.",
+    "frames": [
+      {
+        "t_ms": 0,
+        "scene": "Medium shot of a man sitting at a desk with an Apple laptop, chalkboard and framed pictures on the wall behind him.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 960,
+        "scene": "Medium shot of the man speaking while sitting at his desk.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 1856,
+        "scene": "Medium shot of the man continuing to speak at the desk.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 2565,
+        "scene": "Medium shot of the man looking towards the laptop.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 3712,
+        "scene": "Close-up shot of the man talking and looking slightly down.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 5000,
+        "scene": "Close-up shot of the man turning his head slightly as he speaks.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 6986,
+        "scene": "Close-up shot of the man speaking with hand gestures.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 10000,
+        "scene": "Close-up shot of the man looking directly forward while talking.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 14000,
+        "scene": "Medium shot of the man sitting at the desk with the laptop in the foreground.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 18000,
+        "scene": "Close-up shot of the man looking down pensively.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 22000,
+        "scene": "Close-up shot of the man speaking with slight head tilt.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 26000,
+        "scene": "White background with a geometric cube logo and text on the right.",
+        "on_screen_text": [
+          "CURSOR"
+        ]
+      }
+    ],
+    "product_or_offer_first_shown_ms": 26000,
+    "cta_text": null,
+    "claims_and_offers": [],
+    "people_and_objects": [
+      "man",
+      "laptop",
+      "chalkboard",
+      "pictures",
+      "desk",
+      "plant"
+    ],
+    "language": "en"
+  }
+}

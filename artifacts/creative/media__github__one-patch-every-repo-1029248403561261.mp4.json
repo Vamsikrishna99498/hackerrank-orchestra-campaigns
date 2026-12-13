@@ -1,0 +1,130 @@
+{
+  "media_path": "media/github/one-patch-every-repo-1029248403561261.mp4",
+  "kind": "video",
+  "duration_ms": 15000,
+  "frame_times_ms": [
+    0,
+    1170,
+    2000,
+    2665,
+    4000,
+    6000,
+    7000,
+    9000,
+    10000,
+    11000,
+    13000,
+    14000
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "description": {
+    "summary": "This video advertisement demonstrates how the GitHub Copilot app allows developers to make a single change and scale it across multiple repositories.",
+    "opening": "The video opens with an interface of the GitHub Copilot app displaying the home dashboard.",
+    "frames": [
+      {
+        "t_ms": 0,
+        "scene": "A software interface showing the GitHub Copilot app home screen against a gradient background.",
+        "on_screen_text": [
+          "GITHUB COPILOT APP"
+        ]
+      },
+      {
+        "t_ms": 1170,
+        "scene": "The app interface with a cursor hovering over the repository selection area.",
+        "on_screen_text": [
+          "GITHUB COPILOT APP",
+          "A single change, scaled across the stack."
+        ]
+      },
+      {
+        "t_ms": 2000,
+        "scene": "The cursor clicks to open a repository dropdown menu.",
+        "on_screen_text": [
+          "GITHUB COPILOT APP",
+          "A single change, scaled across the stack."
+        ]
+      },
+      {
+        "t_ms": 2665,
+        "scene": "The cursor hovers over release-dashboard in the repository list.",
+        "on_screen_text": [
+          "GITHUB COPILOT APP",
+          "A single change, scaled across the stack."
+        ]
+      },
+      {
+        "t_ms": 4000,
+        "scene": "Two repositories are selected from the dropdown menu.",
+        "on_screen_text": [
+          "GITHUB COPILOT APP",
+          "A single change, scaled across the stack."
+        ]
+      },
+      {
+        "t_ms": 6000,
+        "scene": "Text input field showing a prompt about adding saved views to the release dashboard.",
+        "on_screen_text": [
+          "GITHUB COPILOT APP",
+          "A single change, scaled across the stack."
+        ]
+      },
+      {
+        "t_ms": 7000,
+        "scene": "The prompt text expands to include frontend and backend changes.",
+        "on_screen_text": [
+          "GITHUB COPILOT APP",
+          "A single change, scaled across the stack."
+        ]
+      },
+      {
+        "t_ms": 9000,
+        "scene": "The interface displays progress messages for coordinating features across repositories.",
+        "on_screen_text": [
+          "GITHUB COPILOT APP",
+          "A single change, scaled across the stack."
+        ]
+      },
+      {
+        "t_ms": 10000,
+        "scene": "Session creation details update showing parallel implementations running.",
+        "on_screen_text": [
+          "GITHUB COPILOT APP",
+          "A single change, scaled across the stack."
+        ]
+      },
+      {
+        "t_ms": 11000,
+        "scene": "Results of the dashboard and API changes listed as complete on separate branches.",
+        "on_screen_text": [
+          "GITHUB COPILOT APP",
+          "A single change, scaled across the stack."
+        ]
+      },
+      {
+        "t_ms": 13000,
+        "scene": "Cursor clicks on 'Saved views UI' in the sidebar to review frontend changes.",
+        "on_screen_text": [
+          "GITHUB COPILOT APP",
+          "A single change, scaled across the stack."
+        ]
+      },
+      {
+        "t_ms": 14000,
+        "scene": "Cursor clicks on 'Saved views API' in the sidebar to review backend API changes.",
+        "on_screen_text": [
+          "GITHUB COPILOT APP",
+          "A single change, scaled across the stack."
+        ]
+      }
+    ],
+    "product_or_offer_first_shown_ms": 0,
+    "cta_text": null,
+    "claims_and_offers": [],
+    "people_and_objects": [
+      "Computer software interface",
+      "Cursor",
+      "GitHub logo"
+    ],
+    "language": "en"
+  }
+}

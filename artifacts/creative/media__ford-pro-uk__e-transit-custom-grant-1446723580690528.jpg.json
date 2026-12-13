@@ -1,0 +1,37 @@
+{
+  "media_path": "media/ford-pro-uk/e-transit-custom-grant-1446723580690528.jpg",
+  "kind": "image",
+  "duration_ms": null,
+  "frame_times_ms": [],
+  "model": "gemini-3.5-flash-lite",
+  "description": {
+    "summary": "An ad for the All-Electric Ford E-Transit Custom featuring two workers unloading a white electric van at night.",
+    "opening": "Two people unloading a white delivery van parked on a city street at night, with bold blue headline text underneath.",
+    "frames": [
+      {
+        "t_ms": 0,
+        "scene": "A street scene at night showing the back of an open white van with boxes inside, and two people standing near the open doors. The bottom half of the image is a solid dark background with blue and white text.",
+        "on_screen_text": [
+          "CLOCK IN,",
+          "FULLY CHARGED",
+          "Discover more today",
+          "ALL-ELECTRIC FORD",
+          "E-TRANSIT CUSTOM",
+          "READY SET Ford"
+        ]
+      }
+    ],
+    "product_or_offer_first_shown_ms": 0,
+    "cta_text": "Discover more today",
+    "claims_and_offers": [
+      "ALL-ELECTRIC FORD E-TRANSIT CUSTOM"
+    ],
+    "people_and_objects": [
+      "two people",
+      "white electric van",
+      "delivery boxes",
+      "building exterior"
+    ],
+    "language": "en"
+  }
+}

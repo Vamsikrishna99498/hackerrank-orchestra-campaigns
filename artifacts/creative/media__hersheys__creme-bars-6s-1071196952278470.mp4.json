@@ -1,0 +1,97 @@
+{
+  "media_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+  "kind": "video",
+  "duration_ms": 6048,
+  "frame_times_ms": [
+    0,
+    1000,
+    1610,
+    2220,
+    3483,
+    5000,
+    5948
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "description": {
+    "summary": "A video ad featuring close-up shots of Hershey's Creme candy bars followed by a group of women dancing inside a subway train.",
+    "opening": "A hand holding a HERSHEY'S Salted Caramel Creme candy bar against a blurred background.",
+    "frames": [
+      {
+        "t_ms": 0,
+        "scene": "Close-up of a hand holding a HERSHEY'S Salted Caramel Creme candy bar.",
+        "on_screen_text": [
+          "HERSYS",
+          "Salted Caramel Creme",
+          "milk chocolate with salted caramel creme filling",
+          "KING SIZE"
+        ]
+      },
+      {
+        "t_ms": 1000,
+        "scene": "Close-up of the same hand and HERSHEY'S Salted Caramel Creme candy bar, slightly shifted angle.",
+        "on_screen_text": [
+          "HERSHEY'S",
+          "Salted Caramel Creme",
+          "milk chocolate with salted caramel creme filling",
+          "KING SIZE"
+        ]
+      },
+      {
+        "t_ms": 1610,
+        "scene": "Close-up of a hand holding a HERSHEY'S Affogato candy bar.",
+        "on_screen_text": [
+          "HERSHEY'S",
+          "Affogato",
+          "milk chocolate with espresso flavored caramel and vanilla creme filling",
+          "KING SIZE"
+        ]
+      },
+      {
+        "t_ms": 2220,
+        "scene": "Close-up of the same hand holding the HERSHEY'S Affogato candy bar.",
+        "on_screen_text": [
+          "HERSHEY'S",
+          "Affogato",
+          "milk chocolate with espresso flavored caramel and vanilla creme filling",
+          "KING SIZE"
+        ]
+      },
+      {
+        "t_ms": 3483,
+        "scene": "Interior view of a moving subway car with women standing and holding overhead rails.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 5000,
+        "scene": "Interior view of the subway car as several women dance in the aisle.",
+        "on_screen_text": [
+          "NEW",
+          "HERSHEY'S",
+          "Creme Bars"
+        ]
+      },
+      {
+        "t_ms": 5948,
+        "scene": "Wide shot of three women dancing together inside the subway car.",
+        "on_screen_text": [
+          "NEW",
+          "HERSHEY'S",
+          "Creme Bars"
+        ]
+      }
+    ],
+    "product_or_offer_first_shown_ms": 0,
+    "cta_text": null,
+    "claims_and_offers": [
+      "NEW HERSHEY'S Creme Bars"
+    ],
+    "people_and_objects": [
+      "Hand with decorated nails",
+      "HERSHEY'S Salted Caramel Creme candy bar",
+      "HERSHEY'S Affogato candy bar",
+      "Subway car interior",
+      "Group of women"
+    ],
+    "language": "en"
+  }
+}

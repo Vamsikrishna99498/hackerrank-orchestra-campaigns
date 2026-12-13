@@ -1,0 +1,95 @@
+{
+  "media_path": "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+  "kind": "video",
+  "duration_ms": 49633,
+  "frame_times_ms": [
+    0,
+    1033,
+    2067,
+    3000,
+    3717,
+    10000,
+    17000,
+    23000,
+    30000,
+    36000,
+    43000,
+    49000
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "description": {
+    "summary": "Product showcase video for Daily Objects phone cases, highlighting different colors, textures, and magnetic accessories.",
+    "opening": "A black screen at timestamp 0ms.",
+    "frames": [
+      {
+        "t_ms": 0,
+        "scene": "Black screen.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 1033,
+        "scene": "Close-up shot showing part of a dark red phone case against a dark background.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 2067,
+        "scene": "Close-up of the lower back corner of a dark red phone case with a logo.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 3000,
+        "scene": "Full back view of a dark red phone case on a light background.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 3717,
+        "scene": "Full back view of a dark red phone case on a light background.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 10000,
+        "scene": "Close-up side profile view of a dark red phone case.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 17000,
+        "scene": "Close-up view of two phone case corners in different colors with logos.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 23000,
+        "scene": "A stack of multiple phone cases in various colors angled upwards.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 30000,
+        "scene": "Close-up of the back of a gold phone case with a silver magnetic cardholder attached.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 36000,
+        "scene": "Back of a dark grey phone case with a blue magnetic pop socket attached.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 43000,
+        "scene": "Multiple phone cases arranged in a circle, showing their side profiles.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 49000,
+        "scene": "White screen with a black brand logo in the center.",
+        "on_screen_text": []
+      }
+    ],
+    "product_or_offer_first_shown_ms": 1033,
+    "cta_text": null,
+    "claims_and_offers": [],
+    "people_and_objects": [
+      "phone cases",
+      "magnetic cardholder",
+      "magnetic pop socket"
+    ],
+    "language": "en"
+  }
+}

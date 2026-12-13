@@ -1,0 +1,167 @@
+{
+  "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+  "kind": "video",
+  "duration_ms": 10000,
+  "frame_times_ms": [
+    0,
+    623,
+    1247,
+    2007,
+    2768,
+    3500,
+    5151,
+    5900,
+    7102,
+    7800,
+    8553
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "description": {
+    "summary": "An ad for Starbucks Rewards demonstrating how to order ahead in the app and schedule pickup times.",
+    "opening": "A smiling woman holding up a Starbucks iced drink while funky music plays.",
+    "frames": [
+      {
+        "t_ms": 0,
+        "scene": "A smiling woman wearing a dark green sweater holds up an iced Starbucks drink toward the camera.",
+        "on_screen_text": [
+          "STARBUCKS REWARDS",
+          "[FUNKY MUSIC]"
+        ]
+      },
+      {
+        "t_ms": 623,
+        "scene": "Same scene with the addition of text appearing at the top.",
+        "on_screen_text": [
+          "STARBUCKS REWARDS",
+          "[FUNKY MUSIC]",
+          "Coffee break?",
+          "We've got"
+        ]
+      },
+      {
+        "t_ms": 1247,
+        "scene": "Same scene with completed text.",
+        "on_screen_text": [
+          "STARBUCKS REWARDS",
+          "[FUNKY MUSIC]",
+          "Coffee break?",
+          "We've got you."
+        ]
+      },
+      {
+        "t_ms": 2007,
+        "scene": "Continuation of the same scene.",
+        "on_screen_text": [
+          "STARBUCKS REWARDS",
+          "[FUNKY MUSIC]",
+          "Coffee break?",
+          "We've got you."
+        ]
+      },
+      {
+        "t_ms": 2768,
+        "scene": "A person in a denim jacket holds a smartphone and a key ring with keys.",
+        "on_screen_text": [
+          "STARBUCKS REWARDS",
+          "[FUNKY MUSIC]",
+          "Order ahead",
+          "in the app"
+        ]
+      },
+      {
+        "t_ms": 3500,
+        "scene": "Continuation of the person holding a smartphone.",
+        "on_screen_text": [
+          "STARBUCKS REWARDS",
+          "[FUNKY MUSIC]",
+          "Order ahead",
+          "in the app"
+        ]
+      },
+      {
+        "t_ms": 5151,
+        "scene": "Close-up of swirling coffee liquid with an app interface overlaying the pickup time selection.",
+        "on_screen_text": [
+          "STARBUCKS REWARDS",
+          "[FUNKY MUSIC]",
+          "Pick the time that",
+          "works for you",
+          "Pickup time",
+          "3-6 mins",
+          "or schedule",
+          "ASAP in 3-6 mins"
+        ]
+      },
+      {
+        "t_ms": 5900,
+        "scene": "Coffee background with expanded pickup time dropdown menu showing schedule options.",
+        "on_screen_text": [
+          "STARBUCKS REWARDS",
+          "[FUNKY MUSIC]",
+          "Pick the time that",
+          "works for you",
+          "Pickup time",
+          "3-6 mins",
+          "or schedule",
+          "ASAP in 3-6 mins",
+          "11:10-11:15",
+          "11:15-11:20"
+        ]
+      },
+      {
+        "t_ms": 7102,
+        "scene": "Coffee background with scheduled time option selected in the app dropdown.",
+        "on_screen_text": [
+          "STARBUCKS REWARDS",
+          "[FUNKY MUSIC]",
+          "Pick the time that",
+          "works for you",
+          "Pickup time",
+          "3-6 mins",
+          "or schedule",
+          "ASAP in 3-6 mins",
+          "11:10-11:15",
+          "11:15-11:20"
+        ]
+      },
+      {
+        "t_ms": 7800,
+        "scene": "Coffee background with call-to-action text and legal disclaimer at the bottom.",
+        "on_screen_text": [
+          "STARBUCKS REWARDS",
+          "[FUNKY MUSIC]",
+          "Download",
+          "the app",
+          "and join",
+          "At participating stores. Restrictions apply. See Starbucks.com/rewards/terms for details."
+        ]
+      },
+      {
+        "t_ms": 8553,
+        "scene": "Final frame showing coffee background and call-to-action text.",
+        "on_screen_text": [
+          "STARBUCKS REWARDS",
+          "[FUNKY MUSIC]",
+          "Download",
+          "the app",
+          "and join",
+          "At participating stores. Restrictions apply. See Starbucks.com/rewards/terms for details."
+        ]
+      }
+    ],
+    "product_or_offer_first_shown_ms": 0,
+    "cta_text": "Download the app and join",
+    "claims_and_offers": [
+      "Order ahead in the app",
+      "Pick the time that works for you"
+    ],
+    "people_and_objects": [
+      "woman",
+      "iced drink",
+      "smartphone",
+      "keys",
+      "coffee"
+    ],
+    "language": "en"
+  }
+}

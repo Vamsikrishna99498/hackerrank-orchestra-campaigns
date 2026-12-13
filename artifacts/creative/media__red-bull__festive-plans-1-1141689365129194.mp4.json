@@ -1,0 +1,72 @@
+{
+  "media_path": "media/red-bull/festive-plans-1-1141689365129194.mp4",
+  "kind": "video",
+  "duration_ms": 6000,
+  "frame_times_ms": [
+    0,
+    1340,
+    2000,
+    2680,
+    3470,
+    5000
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "description": {
+    "summary": "An animated Christmas-themed video shows dancing reindeer and partygoers holding and drinking Red Bull cans, ending with a product shot of Red Bull Zero and The Pink Edition in a sleigh.",
+    "opening": "An illustrated scene shows two dancing reindeer and two people in the background with angel wings under Christmas lights and floating music notes.",
+    "frames": [
+      {
+        "t_ms": 0,
+        "scene": "Illustrated characters and reindeer dancing under Christmas lights with music notes around them.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 1340,
+        "scene": "Close-up view of the dancing characters holding small cans with red ribbons.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 2000,
+        "scene": "A reindeer in the foreground holds up a large Red Bull can towards the other characters.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 2680,
+        "scene": "The reindeer raises the Red Bull can higher, preparing to drink.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 3470,
+        "scene": "Close-up of the reindeer drinking from the Red Bull can from behind.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 5000,
+        "scene": "End screen showing a pink sleigh carrying two Red Bull cans: Red Bull Zero and The Pink Edition Forest Fruits.",
+        "on_screen_text": [
+          "ZERO CALORIES",
+          "Red Bu",
+          "ZER",
+          "THE PINK EDITION SUGARFREE",
+          "Forest Fruits",
+          "ENERGY",
+          "Red Bull gives you wiiings."
+        ]
+      }
+    ],
+    "product_or_offer_first_shown_ms": 2000,
+    "cta_text": null,
+    "claims_and_offers": [
+      "Red Bull gives you wiiings."
+    ],
+    "people_and_objects": [
+      "reindeer",
+      "people with angel wings",
+      "Christmas lights",
+      "music notes",
+      "Red Bull cans",
+      "sleigh"
+    ],
+    "language": "en"
+  }
+}

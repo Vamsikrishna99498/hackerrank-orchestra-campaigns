@@ -1,0 +1,37 @@
+{
+  "media_path": "media/ford-pro-uk/ranger-72-hour-test-drive-1346224535237521.jpg",
+  "kind": "image",
+  "duration_ms": null,
+  "frame_times_ms": [],
+  "model": "gemini-3.5-flash-lite",
+  "description": {
+    "summary": "An advertisement for the Ford Ranger Plug-In Hybrid featuring an orange truck parked in a mountainous landscape, promoting a 72-hour test drive.",
+    "opening": "An orange Ford Ranger truck is shown parked outdoors against a scenic mountain backdrop above a black promotional banner.",
+    "frames": [
+      {
+        "t_ms": 0,
+        "scene": "Full advertisement image showing an orange pickup truck parked on wet ground with mountains in the background, awards badges on the left, large blue heading text, and black branding at the bottom.",
+        "on_screen_text": [
+          "2026 Ford Ranger PHEV PICK-UP TRUCK",
+          "WHAT CAR? VAN OF THE YEAR AWARDS 2026",
+          "BEST PICK UP TRUCK FORD RANGER",
+          "DO MORE. BOOK A 72HR TEST DRIVE.",
+          "FORD RANGER PLUG-IN HYBRID",
+          "Colour coded door handles not UK specification",
+          "READY SET Ford"
+        ]
+      }
+    ],
+    "product_or_offer_first_shown_ms": 0,
+    "cta_text": "BOOK A 72HR TEST DRIVE",
+    "claims_and_offers": [
+      "BOOK A 72HR TEST DRIVE"
+    ],
+    "people_and_objects": [
+      "orange pickup truck",
+      "mountains",
+      "award badges"
+    ],
+    "language": "en"
+  }
+}

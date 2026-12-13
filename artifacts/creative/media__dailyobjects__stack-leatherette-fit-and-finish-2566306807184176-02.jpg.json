@@ -1,0 +1,32 @@
+{
+  "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg",
+  "kind": "image",
+  "duration_ms": null,
+  "frame_times_ms": [],
+  "model": "gemini-3.5-flash-lite",
+  "description": {
+    "summary": "An advertisement image showcasing a blue leatherette smartphone case on a light background, highlighting its refined silhouette.",
+    "opening": "A product shot of a smartphone case against a plain light background with promotional text.",
+    "frames": [
+      {
+        "t_ms": 0,
+        "scene": "Close-up product shot of a blue leatherette smartphone case against a white background, angled to show the back camera bump and side buttons.",
+        "on_screen_text": [
+          "Simply Timeless",
+          "A Refined Silhouette of Rich Leatherette."
+        ]
+      }
+    ],
+    "product_or_offer_first_shown_ms": 0,
+    "cta_text": null,
+    "claims_and_offers": [
+      "Simply Timeless",
+      "A Refined Silhouette of Rich Leatherette."
+    ],
+    "people_and_objects": [
+      "smartphone",
+      "leatherette smartphone case"
+    ],
+    "language": "en"
+  }
+}

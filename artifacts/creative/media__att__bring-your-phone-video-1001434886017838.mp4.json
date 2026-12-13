@@ -1,0 +1,153 @@
+{
+  "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+  "kind": "video",
+  "duration_ms": 12000,
+  "frame_times_ms": [
+    0,
+    633,
+    1267,
+    2291,
+    3604,
+    4326,
+    7200,
+    7903,
+    8607,
+    9465,
+    10323,
+    10961
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "description": {
+    "summary": "An AT&T promotional video advertising unlimited mobile plans starting at $25 per month per line for 4 lines.",
+    "opening": "A solid blue screen appears initially, transitioning into the AT&T globe logo.",
+    "frames": [
+      {
+        "t_ms": 0,
+        "scene": "Solid blue background screen.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 633,
+        "scene": "AT&T globe logo appears centered on a blue background.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 1267,
+        "scene": "Text appears on a blue background with a white transition wave.",
+        "on_screen_text": [
+          "Same phones.",
+          "New plan."
+        ]
+      },
+      {
+        "t_ms": 2291,
+        "scene": "Text centered on a solid blue background.",
+        "on_screen_text": [
+          "Same phones.",
+          "New plan."
+        ]
+      },
+      {
+        "t_ms": 3604,
+        "scene": "Text centered on a solid blue background with 'New plan.' in darker blue.",
+        "on_screen_text": [
+          "Same phones.",
+          "New plan."
+        ]
+      },
+      {
+        "t_ms": 4326,
+        "scene": "A hand holds up four colorful smartphones against a blue background.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 7200,
+        "scene": "AT&T logo and promotional header appear on a blue background.",
+        "on_screen_text": [
+          "AT&T",
+          "Learn how to get",
+          "AT&T unlimited",
+          "starting at"
+        ]
+      },
+      {
+        "t_ms": 7903,
+        "scene": "Pricing information is added with multiple hands holding phones at the bottom.",
+        "on_screen_text": [
+          "AT&T",
+          "Learn how to get",
+          "AT&T unlimited",
+          "starting at",
+          "$25 mo per line"
+        ]
+      },
+      {
+        "t_ms": 8607,
+        "scene": "Additional line requirements and legal disclaimer text appear at the bottom.",
+        "on_screen_text": [
+          "AT&T",
+          "Learn how to get",
+          "AT&T unlimited",
+          "starting at",
+          "$25 mo per line",
+          "for 4 lines",
+          "AT&T may temporarily slow data speeds if the network is busy. Taxes & fees extra.",
+          "Terms & rest's apply"
+        ]
+      },
+      {
+        "t_ms": 9465,
+        "scene": "Continuation of the promotional end card with hands holding phones.",
+        "on_screen_text": [
+          "AT&T",
+          "Learn how to get",
+          "AT&T unlimited",
+          "starting at",
+          "$25 mo per line",
+          "for 4 lines",
+          "AT&T may temporarily slow data speeds if the network is busy. Taxes & fees extra.",
+          "Terms & rest's apply"
+        ]
+      },
+      {
+        "t_ms": 10323,
+        "scene": "Continuation of the promotional end card with hands holding phones.",
+        "on_screen_text": [
+          "AT&T",
+          "Learn how to get",
+          "AT&T unlimited",
+          "starting at",
+          "$25 mo per line",
+          "for 4 lines",
+          "AT&T may temporarily slow data speeds if the network is busy. Taxes & fees extra.",
+          "Terms & rest's apply"
+        ]
+      },
+      {
+        "t_ms": 10961,
+        "scene": "Final hold frame of the promotional end card.",
+        "on_screen_text": [
+          "AT&T",
+          "Learn how to get",
+          "AT&T unlimited",
+          "starting at",
+          "$25 mo per line",
+          "for 4 lines",
+          "AT&T may temporarily slow data speeds if the network is busy. Taxes & fees extra.",
+          "Terms & rest's apply"
+        ]
+      }
+    ],
+    "product_or_offer_first_shown_ms": 7903,
+    "cta_text": "Learn how to get",
+    "claims_and_offers": [
+      "AT&T unlimited starting at $25 mo per line for 4 lines"
+    ],
+    "people_and_objects": [
+      "Smartphones",
+      "Hands",
+      "AT&T logo"
+    ],
+    "language": "en"
+  }
+}

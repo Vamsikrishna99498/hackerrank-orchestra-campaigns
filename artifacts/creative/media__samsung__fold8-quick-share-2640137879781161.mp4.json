@@ -1,0 +1,126 @@
+{
+  "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+  "kind": "video",
+  "duration_ms": 15015,
+  "frame_times_ms": [
+    0,
+    833,
+    1667,
+    2683,
+    3700,
+    4450,
+    7800,
+    8473,
+    9147,
+    9968,
+    10789,
+    11394
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "description": {
+    "summary": "A Samsung ad demonstrating Quick Share features on a foldable phone with a group of friends.",
+    "opening": "A woman holding a Samsung phone sitting on a couch with friends, with the text 'SAMSUNG presents' overlaid.",
+    "frames": [
+      {
+        "t_ms": 0,
+        "scene": "A woman with long dark curly hair holding a phone while sitting on a blue couch next to a man.",
+        "on_screen_text": [
+          "SAMSUNG",
+          "presents"
+        ]
+      },
+      {
+        "t_ms": 833,
+        "scene": "A woman looking slightly away while holding a purple phone on a couch.",
+        "on_screen_text": [
+          "SAMSUNG",
+          "presents"
+        ]
+      },
+      {
+        "t_ms": 1667,
+        "scene": "The same woman sitting on the couch while the text on screen changes.",
+        "on_screen_text": [
+          "switchers"
+        ]
+      },
+      {
+        "t_ms": 2683,
+        "scene": "A man with dark hair in a green knit cardigan sitting on the couch.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 3700,
+        "scene": "A woman with long brown and blonde hair leaning forward.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 4450,
+        "scene": "The woman holding her phone while looking towards the man next to her on the couch.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 7800,
+        "scene": "Close up on a person's hands holding an unfolded purple foldable phone, showing the dual-screen interface.",
+        "on_screen_text": [
+          "Quick Share available between select Galaxy devices and compatible Apple devices, subj. to change without notice,",
+          "and provided by Google. Requires Bluetooth connection. AirDrop® is a registered trademark of Apple Inc."
+        ]
+      },
+      {
+        "t_ms": 8473,
+        "scene": "Close up showing the outer and inner screens of the purple foldable phone being held.",
+        "on_screen_text": [
+          "Quick Share available between select Galaxy devices and compatible Apple devices, subj. to change without notice,",
+          "and provided by Google. Requires Bluetooth connection. AirDrop® is a registered trademark of Apple Inc."
+        ]
+      },
+      {
+        "t_ms": 9147,
+        "scene": "A person holding the unfolded phone horizontally, showing a Quick Share notification prompt on screen.",
+        "on_screen_text": [
+          "Quick Share",
+          "Quick Share available between select Galaxy devices and compatible Apple devices, subj. to change without notice,",
+          "and provided by Google. Requires Bluetooth connection. AirDrop® is a registered trademark of Apple Inc."
+        ]
+      },
+      {
+        "t_ms": 9968,
+        "scene": "A finger tapping the Quick Share accept button on the phone screen.",
+        "on_screen_text": [
+          "Quick Share",
+          "Quick Share available between select Galaxy devices and compatible Apple devices, subj. to change without notice,",
+          "and provided by Google. Requires Bluetooth connection. AirDrop® is a registered trademark of Apple Inc."
+        ]
+      },
+      {
+        "t_ms": 10789,
+        "scene": "The phone screen displays a photo shared via Quick Share.",
+        "on_screen_text": [
+          "Quick Share",
+          "Quick Share available between select Galaxy devices and compatible Apple devices, subj. to change without notice,",
+          "and provided by Google. Requires Bluetooth connection. AirDrop® is a registered trademark of Apple Inc."
+        ]
+      },
+      {
+        "t_ms": 11394,
+        "scene": "The shirtless man from earlier sitting on the couch and speaking.",
+        "on_screen_text": []
+      }
+    ],
+    "product_or_offer_first_shown_ms": 7800,
+    "cta_text": null,
+    "claims_and_offers": [
+      "Quick Share available between select Galaxy devices and compatible Apple devices, subj. to change without notice, and provided by Google."
+    ],
+    "people_and_objects": [
+      "woman with curly hair",
+      "man in green cardigan",
+      "woman with brown hair",
+      "shirtless man",
+      "foldable smartphone",
+      "blue couch"
+    ],
+    "language": "en"
+  }
+}

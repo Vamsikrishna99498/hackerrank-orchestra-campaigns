@@ -1,0 +1,32 @@
+{
+  "media_path": "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+  "kind": "image",
+  "duration_ms": null,
+  "frame_times_ms": [],
+  "model": "gemini-3.5-flash-lite",
+  "description": {
+    "summary": "An advertisement featuring a young man wearing Bose Sport Open Earbuds while holding the hood of his jacket.",
+    "opening": "The creative shows a split-image advertisement for Bose Sport Open Earbuds with a person wearing the earbuds in both frames.",
+    "frames": [
+      {
+        "t_ms": 0,
+        "scene": "A split-image showing a person wearing a blue jacket with a hood up in the top frame, and a close-up shot of the ear wearing a blue Bose earbud in the bottom frame.",
+        "on_screen_text": [
+          "Flex a cool hue",
+          "BOSE",
+          "Sport Open Earbuds"
+        ]
+      }
+    ],
+    "product_or_offer_first_shown_ms": 0,
+    "cta_text": null,
+    "claims_and_offers": [],
+    "people_and_objects": [
+      "Young man",
+      "Blue jacket",
+      "Green t-shirt",
+      "Bose Sport Open Earbuds"
+    ],
+    "language": "en"
+  }
+}

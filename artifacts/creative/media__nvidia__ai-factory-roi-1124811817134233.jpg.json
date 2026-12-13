@@ -1,0 +1,28 @@
+{
+  "media_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+  "kind": "image",
+  "duration_ms": null,
+  "frame_times_ms": [],
+  "model": "gemini-3.5-flash-lite",
+  "description": {
+    "summary": "This image shows the interior aisle of a modern server room or data center with server racks lining the left side and a gridded raised floor.",
+    "opening": "An interior shot of a server room corridor with server racks and bright overhead lighting.",
+    "frames": [
+      {
+        "t_ms": 0,
+        "scene": "A medium shot down the aisle of a server room. Rows of server racks line the left side with beige-faced equipment, and a white gridded raised floor extends down the corridor under bright overhead lights.",
+        "on_screen_text": []
+      }
+    ],
+    "product_or_offer_first_shown_ms": null,
+    "cta_text": null,
+    "claims_and_offers": [],
+    "people_and_objects": [
+      "server racks",
+      "servers",
+      "raised floor",
+      "overhead lights"
+    ],
+    "language": null
+  }
+}

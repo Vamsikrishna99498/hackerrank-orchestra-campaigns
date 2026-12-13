@@ -1,0 +1,29 @@
+{
+  "media_path": "media/anker-soundcore/aeroclip-open-ear-lifestyle-preview-1018299103893792.jpg",
+  "kind": "image",
+  "duration_ms": null,
+  "frame_times_ms": [],
+  "model": "gemini-3.5-flash-lite",
+  "description": {
+    "summary": "An advertisement showcasing Anker wireless earbuds styled like jewelry inserted into an ear.",
+    "opening": "Close-up shot of a person inserting a jeweled earbud into their ear.",
+    "frames": [
+      {
+        "t_ms": 0,
+        "scene": "A close-up shot of an ear as a hand places a decorative, gem-encrusted wireless earbud into it, with the Anker brand logo visible in the top left corner.",
+        "on_screen_text": [
+          "ANKER"
+        ]
+      }
+    ],
+    "product_or_offer_first_shown_ms": 0,
+    "cta_text": null,
+    "claims_and_offers": [],
+    "people_and_objects": [
+      "Ear",
+      "Hand",
+      "Wireless earbud with crystal or gemstone decorations"
+    ],
+    "language": "en"
+  }
+}

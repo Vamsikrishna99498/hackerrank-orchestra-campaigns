@@ -1,0 +1,30 @@
+{
+  "media_path": "media/renault/kangoo-electric-test-drive-958576530566999.jpg",
+  "kind": "image",
+  "duration_ms": null,
+  "frame_times_ms": [],
+  "model": "gemini-3.5-flash-lite",
+  "description": {
+    "summary": "An advertisement showcasing the white Renault Kangoo E-Tech Electric van parked outside buildings under a blue sky.",
+    "opening": "A white Renault Kangoo E-Tech Electric van is parked outdoors between a green wall and a blue brick building.",
+    "frames": [
+      {
+        "t_ms": 0,
+        "scene": "A white Renault Kangoo E-Tech Electric van parked outdoors on a street, with a blue sky, green wall, and blue building in the background. The Renault logo is displayed in the bottom right corner.",
+        "on_screen_text": [
+          "RENAULT KANGOO E-TECH ELECTRIC"
+        ]
+      }
+    ],
+    "product_or_offer_first_shown_ms": 0,
+    "cta_text": null,
+    "claims_and_offers": [],
+    "people_and_objects": [
+      "White Renault Kangoo E-Tech Electric van",
+      "Renault logo",
+      "Green wall",
+      "Blue brick building"
+    ],
+    "language": "English"
+  }
+}

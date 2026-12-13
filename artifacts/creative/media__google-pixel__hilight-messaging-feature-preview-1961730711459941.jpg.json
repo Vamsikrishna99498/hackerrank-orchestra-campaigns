@@ -1,0 +1,30 @@
+{
+  "media_path": "media/google-pixel/hilight-messaging-feature-preview-1961730711459941.jpg",
+  "kind": "image",
+  "duration_ms": null,
+  "frame_times_ms": [],
+  "model": "gemini-3.5-flash-lite",
+  "description": {
+    "summary": "An image showing a smartwatch with a glowing screen overlaid with a WhatsApp message saying 'You're glowing'.",
+    "opening": "A close-up view of a smartwatch against a pink background with a chat bubble overlay.",
+    "frames": [
+      {
+        "t_ms": 0,
+        "scene": "Close-up of a dark smartwatch screen with a glowing teal light, partially set in a reddish band against a pink background. A green chat bubble overlay is at the bottom.",
+        "on_screen_text": [
+          "You're glowing",
+          "10:01 AM"
+        ]
+      }
+    ],
+    "product_or_offer_first_shown_ms": 0,
+    "cta_text": null,
+    "claims_and_offers": [
+      "You're glowing"
+    ],
+    "people_and_objects": [
+      "smartwatch"
+    ],
+    "language": "en"
+  }
+}

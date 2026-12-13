@@ -1,0 +1,35 @@
+{
+  "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+  "kind": "image",
+  "duration_ms": null,
+  "frame_times_ms": [],
+  "model": "gemini-3.5-flash-lite",
+  "description": {
+    "summary": "An advertisement for LinkedIn featuring a man lounging in a unique green chair with a laptop, displaying branding and bold text.",
+    "opening": "A man is shown reclining with his legs up on a modern green chair in an office setting, holding a laptop.",
+    "frames": [
+      {
+        "t_ms": 0,
+        "scene": "A man sitting in a wavy green armchair with his feet propped up, holding a laptop. Large white text and the LinkedIn logo are overlaid.",
+        "on_screen_text": [
+          "Cut the bull$pend.",
+          "Linked in"
+        ]
+      }
+    ],
+    "product_or_offer_first_shown_ms": 0,
+    "cta_text": null,
+    "claims_and_offers": [
+      "Cut the bull$pend."
+    ],
+    "people_and_objects": [
+      "man",
+      "green chair",
+      "laptop",
+      "shoes",
+      "watch",
+      "LinkedIn logo"
+    ],
+    "language": "English"
+  }
+}

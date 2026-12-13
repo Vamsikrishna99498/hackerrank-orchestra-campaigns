@@ -1,0 +1,224 @@
+{
+  "media_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+  "kind": "video",
+  "duration_ms": 46296,
+  "frame_times_ms": [
+    0,
+    1000,
+    3086,
+    6173,
+    7153,
+    21000,
+    21773,
+    22547,
+    23490,
+    24433,
+    25116,
+    46000
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "description": {
+    "summary": "A video featuring a man discussing payment software features, showing interface screengrabs and ending with the Stripe logo.",
+    "opening": "A man wearing glasses and a cap speaks to the camera in a room.",
+    "frames": [
+      {
+        "t_ms": 0,
+        "scene": "Medium close-up of a man speaking to the camera in an office setting",
+        "on_screen_text": [
+          "I WAS"
+        ]
+      },
+      {
+        "t_ms": 1000,
+        "scene": "Man speaking to the camera, slight change in facial expression",
+        "on_screen_text": [
+          "COUNTLESS"
+        ]
+      },
+      {
+        "t_ms": 3086,
+        "scene": "Man speaking to the camera",
+        "on_screen_text": [
+          "BUSINESS,"
+        ]
+      },
+      {
+        "t_ms": 6173,
+        "scene": "Man speaking to the camera",
+        "on_screen_text": [
+          "I USE"
+        ]
+      },
+      {
+        "t_ms": 7153,
+        "scene": "Screengrab of software interface displayed above the speaker",
+        "on_screen_text": [
+          "LINKS",
+          "Create a payment link",
+          "Select type",
+          "Products or subscriptions",
+          "Products or subscriptions",
+          "Best for ecommerce or software-as-a-service.",
+          "Customers choose what to pay",
+          "Best for tipping, donations, or pay-what-you-want.",
+          "Name or add a first product",
+          "Add recommended products",
+          "Options",
+          "Collect tax automatically",
+          "Collect customers' addresses",
+          "Require customers to provide a phone number",
+          "Limit the number of payments",
+          "Advanced options",
+          "Preview",
+          "Digital Bond Marketing Certificate",
+          "A$0.00",
+          "You can enable more payment methods"
+        ]
+      },
+      {
+        "t_ms": 21000,
+        "scene": "Screengrab of payment interface showing various checkout options",
+        "on_screen_text": [
+          "CAN PAY",
+          "Pay with link",
+          "Or",
+          "Email",
+          "email@example.com",
+          "Payment method",
+          "Card",
+          "Card information",
+          "1234 1234 1234 1234",
+          "MM / YY",
+          "CVC",
+          "Cardholder name",
+          "Full name on card",
+          "Country or region",
+          "Australia",
+          "AU BECS Direct Debit",
+          "WeChat"
+        ]
+      },
+      {
+        "t_ms": 21773,
+        "scene": "Screengrab of payment method selection interface",
+        "on_screen_text": [
+          "WHATEVER",
+          "Email",
+          "email@example.com",
+          "Payment method",
+          "Card",
+          "Card information",
+          "1234 1234 1234 1234",
+          "MM / YY",
+          "CVC",
+          "Cardholder name",
+          "Full name on card",
+          "Country or region",
+          "Australia",
+          "AU BECS Direct Debit",
+          "WeChat",
+          "Alipay"
+        ]
+      },
+      {
+        "t_ms": 22547,
+        "scene": "Screengrab showing AU BECS Direct Debit selected",
+        "on_screen_text": [
+          "PREFER",
+          "Email",
+          "email@example.com",
+          "Payment method",
+          "Card",
+          "AU BECS Direct Debit",
+          "BSB number",
+          "018-800",
+          "Account number",
+          "000123456",
+          "Name on account",
+          "WeChat",
+          "Alipay",
+          "Pay"
+        ]
+      },
+      {
+        "t_ms": 23490,
+        "scene": "Screengrab showing WeChat payment method selected",
+        "on_screen_text": [
+          "WALLETS,",
+          "Pay with link",
+          "Email",
+          "email@example.com",
+          "Payment method",
+          "Card",
+          "AU BECS Direct Debit",
+          "WeChat",
+          "Name",
+          "You will be shown a QR code to scan using WeChat",
+          "Alipay",
+          "Generate QR code",
+          "Powered by stripe",
+          "Terms",
+          "Privacy"
+        ]
+      },
+      {
+        "t_ms": 24433,
+        "scene": "Screengrab showing Alipay payment method selected",
+        "on_screen_text": [
+          "EVEN",
+          "Pay with link",
+          "Email",
+          "email@example.com",
+          "Payment method",
+          "Card",
+          "AU BECS Direct Debit",
+          "WeChat",
+          "Alipay",
+          "After submitting, you will be redirected to securely complete your payment.",
+          "Continue with Alipay",
+          "Powered by stripe",
+          "Terms",
+          "Privacy"
+        ]
+      },
+      {
+        "t_ms": 25116,
+        "scene": "Screengrab of Alipay payment continuation interface",
+        "on_screen_text": [
+          "PAYMENT",
+          "Pay with link",
+          "Email",
+          "email@example.com",
+          "Payment method",
+          "Card",
+          "AU BECS Direct Debit",
+          "WeChat",
+          "Alipay",
+          "After submitting, you will be redirected to securely complete your payment.",
+          "Continue with Alipay",
+          "Powered by stripe",
+          "Terms",
+          "Privacy"
+        ]
+      },
+      {
+        "t_ms": 46000,
+        "scene": "White background with purple Stripe logo",
+        "on_screen_text": [
+          "stripe"
+        ]
+      }
+    ],
+    "product_or_offer_first_shown_ms": 7153,
+    "cta_text": null,
+    "claims_and_offers": [],
+    "people_and_objects": [
+      "man",
+      "glasses",
+      "cap",
+      "computer screen",
+      "logo"
+    ],
+    "language": "en"
+  }
+}

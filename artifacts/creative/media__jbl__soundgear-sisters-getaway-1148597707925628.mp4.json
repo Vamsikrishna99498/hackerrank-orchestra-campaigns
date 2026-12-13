@@ -1,0 +1,123 @@
+{
+  "media_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+  "kind": "video",
+  "duration_ms": 43067,
+  "frame_times_ms": [
+    0,
+    1216,
+    2433,
+    3400,
+    4000,
+    10000,
+    15000,
+    21000,
+    26000,
+    32000,
+    37000,
+    42967
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "description": {
+    "summary": "A video showing travel vlogs and festival highlights with family and friends.",
+    "opening": "A young woman running through a modern building.",
+    "frames": [
+      {
+        "t_ms": 0,
+        "scene": "A young woman runs through a spacious building with modern architecture.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 1216,
+        "scene": "Two women hugging and smiling.",
+        "on_screen_text": [
+          "distance sister is"
+        ]
+      },
+      {
+        "t_ms": 2433,
+        "scene": "Driving inside a car at night, viewed from the passenger seat.",
+        "on_screen_text": [
+          "actually be illegal"
+        ]
+      },
+      {
+        "t_ms": 3400,
+        "scene": "Walking while carrying luggage near a car.",
+        "on_screen_text": [
+          "actually be illegal"
+        ]
+      },
+      {
+        "t_ms": 4000,
+        "scene": "A woman holding luggage and smiling at the camera outdoors at night.",
+        "on_screen_text": [
+          "ask her to do"
+        ]
+      },
+      {
+        "t_ms": 10000,
+        "scene": "A woman putting in an earbud outdoors during daytime.",
+        "on_screen_text": [
+          "let's go to Salt Lake City"
+        ]
+      },
+      {
+        "t_ms": 15000,
+        "scene": "A woman in a Brazil crop top sitting in a room.",
+        "on_screen_text": [
+          "She also cooked"
+        ]
+      },
+      {
+        "t_ms": 21000,
+        "scene": "A tablet showing photos of two women at a festival.",
+        "on_screen_text": [
+          "at the festival",
+          "LOOK HERE",
+          "UBL",
+          "e your open ear style",
+          "selfie"
+        ]
+      },
+      {
+        "t_ms": 26000,
+        "scene": "A woman dancing in front of a festival crowd at night.",
+        "on_screen_text": [
+          "And then the next day"
+        ]
+      },
+      {
+        "t_ms": 32000,
+        "scene": "A woman walking outdoors along a street during daytime.",
+        "on_screen_text": [
+          "to talk and"
+        ]
+      },
+      {
+        "t_ms": 37000,
+        "scene": "Close-up of hands showing custom keychains and accessories.",
+        "on_screen_text": [
+          "I'm obsessed with them"
+        ]
+      },
+      {
+        "t_ms": 42967,
+        "scene": "Two women hugging inside a building corridor.",
+        "on_screen_text": [
+          "I have a yes sister"
+        ]
+      }
+    ],
+    "product_or_offer_first_shown_ms": null,
+    "cta_text": null,
+    "claims_and_offers": [],
+    "people_and_objects": [
+      "women",
+      "luggage",
+      "tablet",
+      "keychains",
+      "earbud"
+    ],
+    "language": "en"
+  }
+}

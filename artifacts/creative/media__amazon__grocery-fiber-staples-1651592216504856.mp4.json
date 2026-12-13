@@ -1,0 +1,118 @@
+{
+  "media_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+  "kind": "video",
+  "duration_ms": 15015,
+  "frame_times_ms": [
+    0,
+    1334,
+    2000,
+    2669,
+    3753,
+    4900,
+    5800,
+    6700,
+    7797,
+    8895,
+    9697,
+    14915
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "description": {
+    "summary": "An Amazon Grocery video ad featuring a woman and a man at home, showing grocery delivery bags, a smartphone app screen, and ending with branding text.",
+    "opening": "A woman stands in an open doorway looking at Amazon Grocery paper bags on the porch.",
+    "frames": [
+      {
+        "t_ms": 0,
+        "scene": "A woman standing in a doorway looking at three Amazon Grocery bags on the porch.",
+        "on_screen_text": [
+          "amazon grocery",
+          "amazon grocery",
+          "amazon grocery"
+        ]
+      },
+      {
+        "t_ms": 1334,
+        "scene": "Medium shot of the woman speaking outdoors.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 2000,
+        "scene": "Close-up shot of the woman speaking outdoors.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 2669,
+        "scene": "Close-up of a hand holding a smartphone displaying the Amazon Grocery screen.",
+        "on_screen_text": [
+          "amazon",
+          "Low prices, every day.",
+          "amazon grocery"
+        ]
+      },
+      {
+        "t_ms": 3753,
+        "scene": "Clearer close-up of a hand holding a smartphone displaying the Amazon Grocery app interface.",
+        "on_screen_text": [
+          "amazon",
+          "Low prices, every day.",
+          "amazon grocery"
+        ]
+      },
+      {
+        "t_ms": 4900,
+        "scene": "Medium shot of the woman in a kitchen holding a white mug.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 5800,
+        "scene": "Medium shot of the woman in the kitchen talking while holding a mug.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 6700,
+        "scene": "Medium shot of the woman in the kitchen lifting her mug.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 7797,
+        "scene": "A man in a grey sweatshirt standing in the kitchen holding a green drink.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 8895,
+        "scene": "The man drinking from a glass of green juice in the kitchen.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 9697,
+        "scene": "The woman in the kitchen holding a mug and looking at the camera.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 14915,
+        "scene": "An Amazon Grocery paper bag filled with fresh produce sitting on a wooden table.",
+        "on_screen_text": [
+          "Spend less.",
+          "Smile more.",
+          "amazon grocery"
+        ]
+      }
+    ],
+    "product_or_offer_first_shown_ms": 0,
+    "cta_text": null,
+    "claims_and_offers": [
+      "Low prices, every day.",
+      "Spend less. Smile more."
+    ],
+    "people_and_objects": [
+      "woman",
+      "man",
+      "Amazon Grocery paper bags",
+      "smartphone",
+      "white mug",
+      "glass with green juice",
+      "fresh produce"
+    ],
+    "language": "en"
+  }
+}

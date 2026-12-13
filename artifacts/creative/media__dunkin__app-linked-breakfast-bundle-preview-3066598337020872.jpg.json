@@ -1,0 +1,35 @@
+{
+  "media_path": "media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg",
+  "kind": "image",
+  "duration_ms": null,
+  "frame_times_ms": [],
+  "model": "gemini-3.5-flash-lite",
+  "description": {
+    "summary": "A young man holds a Dunkin' sandwich and iced coffee while preparing to eat, with overlay text introducing a meal deal.",
+    "opening": "A close-up shot of a man holding a Dunkin' sandwich in a branded wrapper and a Dunkin' iced coffee with an orange straw.",
+    "frames": [
+      {
+        "t_ms": 0,
+        "scene": "Medium close-up shot of a young man with dark hair and a beard, wearing a blue t-shirt and a chain necklace. He is holding a breakfast sandwich in a Dunkin' wrapper in his left hand and an iced coffee with an orange straw in his right hand, looking down at the sandwich.",
+        "on_screen_text": [
+          "trying Dunkin's",
+          "$6 Meal Deal"
+        ]
+      }
+    ],
+    "product_or_offer_first_shown_ms": 0,
+    "cta_text": null,
+    "claims_and_offers": [
+      "Dunkin's $6 Meal Deal"
+    ],
+    "people_and_objects": [
+      "young man",
+      "sandwich",
+      "Dunkin' paper bag/wrapper",
+      "Dunkin' iced coffee cup",
+      "orange straw",
+      "chain necklace"
+    ],
+    "language": "en"
+  }
+}

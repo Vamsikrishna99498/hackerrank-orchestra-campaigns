@@ -1,0 +1,35 @@
+{
+  "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg",
+  "kind": "image",
+  "duration_ms": null,
+  "frame_times_ms": [],
+  "model": "gemini-3.5-flash-lite",
+  "description": {
+    "summary": "An advertisement showcasing modular smartphone cases and accessories in various colors with a lanyard and stand features.",
+    "opening": "A studio product shot displaying multiple colorful smartphone cases, accessories, and a lanyard against a light grey background.",
+    "frames": [
+      {
+        "t_ms": 0,
+        "scene": "Studio shot of modular smartphone cases in grey, red, and beige, with a hanging beige case attached to a green lanyard, an orange circular stand accessory, and a wallet stand holding cards.",
+        "on_screen_text": [
+          "Do More With Stack",
+          "Mix. Match. Make It Yours!"
+        ]
+      }
+    ],
+    "product_or_offer_first_shown_ms": 0,
+    "cta_text": null,
+    "claims_and_offers": [
+      "Do More With Stack",
+      "Mix. Match. Make It Yours!"
+    ],
+    "people_and_objects": [
+      "smartphone cases",
+      "lanyard",
+      "card wallet stand",
+      "phone stand",
+      "cards"
+    ],
+    "language": "en"
+  }
+}

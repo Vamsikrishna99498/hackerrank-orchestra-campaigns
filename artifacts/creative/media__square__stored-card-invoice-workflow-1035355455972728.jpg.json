@@ -1,0 +1,34 @@
+{
+  "media_path": "media/square/stored-card-invoice-workflow-1035355455972728.jpg",
+  "kind": "image",
+  "duration_ms": null,
+  "frame_times_ms": [],
+  "model": "gemini-3.5-flash-lite",
+  "description": {
+    "summary": "An advertisement for Square showing a service setting with payment terminals and the text \"Switch to Square and get paid faster.\"",
+    "opening": "The image displays the Square logo, headline text, and a photo of a woman working at a counter with payment hardware.",
+    "frames": [
+      {
+        "t_ms": 0,
+        "scene": "A still image showing the Square logo and headline at the top, and a photo of a cafe or bar setting below with people using Square payment hardware.",
+        "on_screen_text": [
+          "Square",
+          "Switch to Square and",
+          "get paid faster."
+        ]
+      }
+    ],
+    "product_or_offer_first_shown_ms": 0,
+    "cta_text": null,
+    "claims_and_offers": [
+      "Switch to Square and get paid faster."
+    ],
+    "people_and_objects": [
+      "Square logo",
+      "Square Register hardware",
+      "Square Reader hardware",
+      "People at a counter"
+    ],
+    "language": "English"
+  }
+}

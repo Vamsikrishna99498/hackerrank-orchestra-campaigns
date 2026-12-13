@@ -1,0 +1,39 @@
+{
+  "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+  "kind": "image",
+  "duration_ms": null,
+  "frame_times_ms": [],
+  "model": "gemini-3.5-flash-lite",
+  "description": {
+    "summary": "An advertisement showcasing two variations of the CHAGEE tea'ramisu Matcha Latte, explaining their components.",
+    "opening": "The single image advertisement displays the CHAGEE logo, two cups of tea, and descriptive text detailing their ingredients.",
+    "frames": [
+      {
+        "t_ms": 0,
+        "scene": "A product image featuring two clear plastic cups of matcha latte on a brown background inside a polaroid-style white frame, with the CHAGEE logo at the top and handwritten-style labels pointing to different parts of the drinks.",
+        "on_screen_text": [
+          "CHAGEE",
+          "tea'ramisu Matcha Latte",
+          "(earthy, creamy, smooth)",
+          "tiramisu base",
+          "Matcha tea base",
+          "silky cap",
+          "tea'ramisu Matcha Latte with Cap",
+          "(layered, creamy, indulgent)"
+        ]
+      }
+    ],
+    "product_or_offer_first_shown_ms": 0,
+    "cta_text": null,
+    "claims_and_offers": [
+      "earthy, creamy, smooth",
+      "layered, creamy, indulgent"
+    ],
+    "people_and_objects": [
+      "CHAGEE logo",
+      "Two plastic cups of matcha latte",
+      "Polaroid-style frame"
+    ],
+    "language": "en"
+  }
+}

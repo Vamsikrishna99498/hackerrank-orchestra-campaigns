@@ -1,0 +1,38 @@
+{
+  "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+  "kind": "image",
+  "duration_ms": null,
+  "frame_times_ms": [],
+  "model": "gemini-3.5-flash-lite",
+  "description": {
+    "summary": "An AT&T promotional creative showcasing unlimited plans starting at $25 per line for 4 lines, featuring hands holding various colorful smartphones against a blue background.",
+    "opening": "The creative opens with a solid blue background displaying the AT&T logo and promotional text above multiple hands holding colorful smartphones.",
+    "frames": [
+      {
+        "t_ms": 0,
+        "scene": "A solid blue vertical background shows the AT&T logo at the top with promotional text and pricing in the center. At the bottom, multiple hands are holding four different colored smartphones (yellow, white, green, and orange).",
+        "on_screen_text": [
+          "AT&T",
+          "Learn how to get",
+          "AT&T unlimited",
+          "starting at",
+          "$25 mo per line",
+          "for 4 lines",
+          "AT&T may temporarily slow data speeds if the network is busy.",
+          "Taxes & fees extra. Terms & rest's apply."
+        ]
+      }
+    ],
+    "product_or_offer_first_shown_ms": 0,
+    "cta_text": null,
+    "claims_and_offers": [
+      "AT&T unlimited starting at $25 mo per line for 4 lines"
+    ],
+    "people_and_objects": [
+      "AT&T logo",
+      "Four smartphones in various colors (yellow, white, green, orange)",
+      "Hands holding smartphones"
+    ],
+    "language": "en"
+  }
+}

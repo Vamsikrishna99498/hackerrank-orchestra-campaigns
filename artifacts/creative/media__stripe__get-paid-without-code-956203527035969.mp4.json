@@ -1,0 +1,143 @@
+{
+  "media_path": "media/stripe/get-paid-without-code-956203527035969.mp4",
+  "kind": "video",
+  "duration_ms": 25900,
+  "frame_times_ms": [
+    0,
+    1000,
+    1975,
+    3950,
+    5125,
+    13000,
+    20700,
+    21307,
+    21915,
+    22656,
+    23397,
+    25000
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "description": {
+    "summary": "This is a Stripe promotional video highlighting how to build faster and launch quickly with payment links.",
+    "opening": "A solid blue background appears at 0 seconds.",
+    "frames": [
+      {
+        "t_ms": 0,
+        "scene": "Solid blue background.",
+        "on_screen_text": []
+      },
+      {
+        "t_ms": 1000,
+        "scene": "Blue background with animated white line circles and text at the top.",
+        "on_screen_text": [
+          "Now that you can",
+          "build faster"
+        ]
+      },
+      {
+        "t_ms": 1975,
+        "scene": "Blue background showing concentric white line circles animating.",
+        "on_screen_text": [
+          "Now that you can",
+          "build faster"
+        ]
+      },
+      {
+        "t_ms": 3950,
+        "scene": "Blue background showing a white dot moving along a curved line.",
+        "on_screen_text": [
+          "Launch"
+        ]
+      },
+      {
+        "t_ms": 5125,
+        "scene": "Blue background with a white ball rolling on a curved white track.",
+        "on_screen_text": [
+          "Launch sooner",
+          "with Stripe"
+        ]
+      },
+      {
+        "t_ms": 13000,
+        "scene": "A product payment page interface showing a product selection dropdown.",
+        "on_screen_text": [
+          "Payment page",
+          "After payment",
+          "Product",
+          "Choose existing or add new",
+          "Add new product",
+          "Lora.app",
+          "$15.00 USD"
+        ]
+      },
+      {
+        "t_ms": 20700,
+        "scene": "Blue background with centered text.",
+        "on_screen_text": [
+          "Start selling",
+          "in minutes with",
+          "payment links"
+        ]
+      },
+      {
+        "t_ms": 21307,
+        "scene": "Blue background with centered text.",
+        "on_screen_text": [
+          "Start selling",
+          "in minutes with",
+          "payment links"
+        ]
+      },
+      {
+        "t_ms": 21915,
+        "scene": "Blue background with centered text.",
+        "on_screen_text": [
+          "Start selling",
+          "in minutes with",
+          "payment links"
+        ]
+      },
+      {
+        "t_ms": 22656,
+        "scene": "Blue background with centered text.",
+        "on_screen_text": [
+          "Start selling",
+          "in minutes with",
+          "payment links"
+        ]
+      },
+      {
+        "t_ms": 23397,
+        "scene": "Blue background with centered text.",
+        "on_screen_text": [
+          "Start selling",
+          "in minutes with",
+          "payment links"
+        ]
+      },
+      {
+        "t_ms": 25000,
+        "scene": "Blue background displaying the Stripe logo and call to action.",
+        "on_screen_text": [
+          "stripe",
+          "Get started today"
+        ]
+      }
+    ],
+    "product_or_offer_first_shown_ms": 13000,
+    "cta_text": "Get started today",
+    "claims_and_offers": [
+      "Now that you can build faster",
+      "Launch sooner with Stripe",
+      "$15.00 USD",
+      "Start selling in minutes with payment links"
+    ],
+    "people_and_objects": [
+      "White line circles",
+      "White ball",
+      "Cursor pointer",
+      "UI window for payment page"
+    ],
+    "language": "en"
+  }
+}

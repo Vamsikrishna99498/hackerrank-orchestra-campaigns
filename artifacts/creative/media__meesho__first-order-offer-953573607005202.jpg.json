@@ -1,0 +1,30 @@
+{
+  "media_path": "media/meesho/first-order-offer-953573607005202.jpg",
+  "kind": "image",
+  "duration_ms": null,
+  "frame_times_ms": [],
+  "model": "gemini-3.5-flash-lite",
+  "description": {
+    "summary": "An image showing a traditional Indian girl's outfit consisting of a red top with gold embroidery, a white and gold skirt, and a matching shawl.",
+    "opening": "The single product image is shown immediately against a white background.",
+    "frames": [
+      {
+        "t_ms": 0,
+        "scene": "Flat lay of a traditional Indian children's ethnic clothing set on a plain white background, consisting of a red short-sleeve top with gold floral embroidery, a flared white skirt with gold and red borders and hanging tassels, and a folded white shawl with a gold border.",
+        "on_screen_text": [
+          "s-10022669"
+        ]
+      }
+    ],
+    "product_or_offer_first_shown_ms": 0,
+    "cta_text": null,
+    "claims_and_offers": [],
+    "people_and_objects": [
+      "red top",
+      "white skirt",
+      "gold embroidery",
+      "shawl"
+    ],
+    "language": "en"
+  }
+}
