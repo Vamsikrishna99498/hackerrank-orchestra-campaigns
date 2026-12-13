@@ -105,6 +105,7 @@ def build_graph(client: LLMClient, repo: Repository, store: CreativeStore | None
             "notes": state.get("notes", []),
             "judge_called": bool(judge and not judge.skipped),
             "judge_rejected": judge.rejected if judge else [],
+            "judge_applied": [c.model_dump() for c in judge.applied] if judge else [],
             "attempts": result.attempts if result else 0,
             "fallback": result.fallback if result else False,
             "violations": [v.model_dump() for v in result.violations] if result else [],

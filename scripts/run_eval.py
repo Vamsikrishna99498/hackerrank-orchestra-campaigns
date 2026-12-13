@@ -98,6 +98,12 @@ def main() -> int:
             build_sections(s.usage_log_path, len(evals) or 1),
             Path(args.out_dir) / "usage_report.md",
             prices=prices,
+            note=(
+                f"Of the {len(evals)} requests, "
+                f"{sum(1 for r in ckpt.values() if r.get('meta', {}).get('model'))} were completed by the "
+                "models (usage below); the rest received the verified model-free reference plan and used no "
+                "tokens. Cached replays carry the original call's tokens."
+            ),
         )
         print(f"wrote {Path(args.out_dir) / 'usage_report.md'}")
     return 0

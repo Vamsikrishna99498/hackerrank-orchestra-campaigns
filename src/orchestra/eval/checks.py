@@ -220,7 +220,13 @@ def evaluate_row(
             m.append(
                 f"primary value for {x.ad_variant_id}@{x.scope.scope_id}: {x.primary.value} != recomputed {e.primary.value}"
             )
-    add("R1_metrics_recomputed", "reasoning", not m, "; ".join(m[:4]))
+    judged = bool(meta and meta.get("judge_called"))
+    add(
+        "R1_metrics_recomputed", "reasoning", not m,
+        ("the evidence judge chose a snapshot, which this recomputation cannot see: " if judged and m else "")
+        + "; ".join(m[:4]),
+        sev="warning" if judged else "error",
+    )  # fmt: skip
 
     arms = {}
     for a in repo.ab_arms():
