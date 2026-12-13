@@ -12,6 +12,7 @@ from collections.abc import Mapping
 from pydantic import BaseModel
 
 from orchestra.data.repository import Repository
+from orchestra.metrics.allocate import AllocationConstraints
 from orchestra.metrics.decision import build_case_metrics
 from orchestra.schemas.output import CasePlan
 from orchestra.schemas.request import MarketingRequest
@@ -28,11 +29,15 @@ def verify_plan(
     repo: Repository,
     *,
     min_confirmed_outcomes: int | None = None,
+    constraints: AllocationConstraints | None = None,
     value_per_outcome: Mapping[str, float] | float | None = None,
     tol: float = 0.011,
 ) -> list[Violation]:
     repo.set_case(request)
     out: list[Violation] = []
+    con = constraints or AllocationConstraints()
+    if min_confirmed_outcomes is None:
+        min_confirmed_outcomes = con.min_confirmed_outcomes
 
     def bad(code: str, message: str) -> None:
         out.append(Violation(code=code, message=message))
@@ -95,6 +100,15 @@ def verify_plan(
                 "MIN_OUTCOMES",
                 f"{label}: {m.qualifying_outcomes} confirmed outcomes < {min_confirmed_outcomes}",
             )
+    if con.max_placements is not None and len(plan.allocations) > con.max_placements:
+        bad("TOO_MANY_PLACEMENTS", f"{len(plan.allocations)} placements > {con.max_placements}")
+    for a in plan.allocations:
+        if a.ad_variant_id in con.exclude_ads:
+            bad("EXCLUDED_AD", f"{a.ad_variant_id} was excluded by the request")
+    for cap in con.shared_caps:
+        spent = sum(a.allocation_usd for a in plan.allocations if a.ad_variant_id in cap.ad_ids)
+        if spent > cap.cap_usd + tol:
+            bad("SHARED_CAP", f"{cap.ad_ids}: {spent} allocated > shared cap {cap.cap_usd}")
     for key, n in seen.items():
         if n > 1:
             bad("DUPLICATE_SLOT", f"{key[1]} in {key[0]} allocated {n} times")

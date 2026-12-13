@@ -19,13 +19,23 @@ from orchestra.schemas.request import MarketingRequest
 Slot = tuple[str, str]  # (scope_id, ad_id)
 
 
+class SharedCap(BaseModel):
+    """One cap covering several ads together, across all scopes."""
+
+    ad_ids: list[str]
+    cap_usd: float
+
+
 class AllocationConstraints(BaseModel):
     """Rules extracted from the question text (by the interpret node)."""
 
     min_confirmed_outcomes: int | None = None
     max_placements: int | None = None
     exclude: list[Slot] = Field(default_factory=list)
+    exclude_ads: list[str] = Field(default_factory=list)
     priority_order: list[Slot] = Field(default_factory=list)  # funded first, in this order
+    priority_scopes: list[str] = Field(default_factory=list)  # scopes booked first, in order
+    shared_caps: list[SharedCap] = Field(default_factory=list)
 
 
 def _rank(request: MarketingRequest, m: DecisionMetricRow) -> tuple:
@@ -42,6 +52,8 @@ def _rank(request: MarketingRequest, m: DecisionMetricRow) -> tuple:
 def fundable(m: DecisionMetricRow, constraints: AllocationConstraints | None = None) -> bool:
     c = constraints or AllocationConstraints()
     if (m.scope.scope_id, m.ad_variant_id) in {tuple(x) for x in c.exclude}:
+        return False
+    if m.ad_variant_id in c.exclude_ads:
         return False
     if m.primary.status != "confirmed" or m.primary.value is None:
         return False
@@ -63,12 +75,15 @@ def baseline_allocation(
     by_slot = {(s["scope_id"], s["ad_id"]): s for s in slots}
     candidates = [m for m in metrics if fundable(m, c)]
     order = {tuple(k): i for i, k in enumerate(c.priority_order)}
+    scope_order = {s: i for i, s in enumerate(c.priority_scopes)}
     candidates.sort(
         key=lambda m: (
             order.get((m.scope.scope_id, m.ad_variant_id), len(order)),
+            scope_order.get(m.scope.scope_id, len(scope_order)),
             _rank(request, m),
         )
     )
+    shared_used: Counter[int] = Counter()
     left = request.budget_usd
     used: Counter[str] = Counter()
     result: list[Allocation] = []
@@ -82,6 +97,9 @@ def baseline_allocation(
             scope_cap - used[m.scope.scope_id] if scope_cap is not None else left,
             ad_cap if ad_cap is not None else left,
         )
+        covering = [i for i, sc in enumerate(c.shared_caps) if m.ad_variant_id in sc.ad_ids]
+        for i in covering:
+            room = min(room, c.shared_caps[i].cap_usd - shared_used[i])
         room = round(room, 2)
         if room > 0:
             result.append(
@@ -93,4 +111,6 @@ def baseline_allocation(
             )
             left = round(left - room, 2)
             used[m.scope.scope_id] += room
+            for i in covering:
+                shared_used[i] += room
     return result

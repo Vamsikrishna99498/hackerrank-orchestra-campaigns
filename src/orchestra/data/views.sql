@@ -37,21 +37,33 @@ SELECT delivery_id FROM v_case_delivery UNION SELECT delivery_id FROM v_peer_del
 -- Every visible snapshot, with a status and a rank. current_rank = 1 is the latest confirmed
 -- snapshot (or the latest snapshot if none is confirmed). The measurement_definition text is
 -- kept untouched: deciding whether it disqualifies the number is the LLM's job.
+-- The judge node (N4) can pin the snapshot that is the signed final count, or mark a delivery's
+-- outcome unusable. Its choices live in outcome_choice and are cleared by set_case().
+CREATE TEMP TABLE outcome_choice (
+    delivery_id TEXT, event TEXT, report_id TEXT, usable INTEGER DEFAULT 1,
+    PRIMARY KEY (delivery_id, event)
+);
+
 CREATE TEMP VIEW v_outcome_visible AS
 WITH vis AS (
     SELECT o.report_id, o.delivery_id, o.event, o.stage, o.count, o.reported_on,
            o.settles_on, o.measurement_definition,
-           CASE WHEN o.count IS NULL AND o.settles_on > ctx.as_of THEN 'pending'
+           (c.report_id IS NOT NULL AND c.report_id = o.report_id) AS pinned,
+           CASE WHEN c.usable = 0 THEN 'excluded'
+                WHEN o.count IS NULL AND o.settles_on > ctx.as_of THEN 'pending'
                 WHEN o.count IS NULL THEN 'unavailable'
                 WHEN o.settles_on IS NOT NULL AND o.settles_on > ctx.as_of THEN 'pending'
                 ELSE 'confirmed' END AS status
-    FROM outcome_reports_db.outcome_reports o, ctx
+    FROM outcome_reports_db.outcome_reports o
+    CROSS JOIN ctx
+    LEFT JOIN outcome_choice c ON c.delivery_id = o.delivery_id AND c.event = o.event
     WHERE o.reported_on <= ctx.as_of
       AND o.delivery_id IN (SELECT delivery_id FROM v_scope_delivery_ids)
 )
 SELECT vis.*,
        ROW_NUMBER() OVER (PARTITION BY delivery_id, event
-           ORDER BY CASE WHEN status = 'confirmed' THEN 0 ELSE 1 END,
+           ORDER BY CASE WHEN pinned THEN 0 ELSE 1 END,
+                    CASE WHEN status = 'confirmed' THEN 0 ELSE 1 END,
                     reported_on DESC, report_id DESC) AS current_rank,
        COUNT(*) OVER (PARTITION BY delivery_id, event) AS n_snapshots
 FROM vis;

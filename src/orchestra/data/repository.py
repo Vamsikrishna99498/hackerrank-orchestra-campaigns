@@ -11,6 +11,7 @@ import sqlite3
 from pathlib import Path
 from typing import Any
 
+from orchestra.schemas.judge import ReportChoice
 from orchestra.schemas.request import MarketingRequest
 
 _DATABASES = {
@@ -44,6 +45,7 @@ class Repository:
     def set_case(self, request: MarketingRequest) -> None:
         """Point every view at this case and its evidence cutoff."""
         self._con.execute("DELETE FROM ctx")
+        self._con.execute("DELETE FROM outcome_choice")
         self._con.execute(
             "INSERT INTO ctx VALUES (?, ?, ?, ?, ?)",
             (
@@ -55,6 +57,14 @@ class Repository:
             ),
         )
         self.request = request
+
+    def set_outcome_choices(self, choices: list[ReportChoice]) -> None:
+        """Apply the judge's decisions: pin a snapshot, or mark a delivery's outcome unusable."""
+        self._con.execute("DELETE FROM outcome_choice")
+        self._con.executemany(
+            "INSERT OR REPLACE INTO outcome_choice VALUES (?, ?, ?, ?)",
+            [(c.delivery_id, c.event, c.chosen_report_id, int(c.usable)) for c in choices],
+        )
 
     def _rows(self, sql: str, params: tuple = ()) -> list[Row]:
         if self.request is None:
