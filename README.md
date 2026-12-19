@@ -1,8 +1,32 @@
-# Are the Campaigns Working? Ad-budget decision agent
+# Are the Campaigns Working? An evidence-bound ad-budget agent
 
-For each marketing request (30 client campaigns, 500 requests) the agent recommends which ads to fund,
-where, and how much; leaves unsupported money unallocated; and explains what would change the plan. It
-can also propose a creative edit or an A/B test. Output: `output.csv` (schema from `problem_statement.md`).
+A LangGraph agent and evaluator built for the HackerRank Orchestrate challenge. For each of 500 marketing
+requests (30 client campaigns) it recommends **which ads to fund, in which market, and how many dollars**,
+leaves unsupported money unallocated, explains what would change the plan, and can propose a creative edit or
+an A/B test. Output: `output.csv` (8-column schema from `problem_statement.md`).
+
+## At a glance
+| | |
+|---|---|
+| **Problem** | Allocate a budget across ads using only evidence available at each request's cutoff date, under spend limits and a protected secondary metric. |
+| **Approach** | Hybrid: the LLM does judgment and writing; code does arithmetic, cutoff rules and hard constraints. |
+| **Stack** | Python, LangGraph / LangChain, pydantic, SQLite + SQL views, OpenCV, pytest, ruff, uv. Models: Gemini 3.5 Flash-Lite, Groq `gpt-oss-120b`. |
+| **Evaluator** | 13 checks per case across Evidence, Reasoning and Decision, re-derived from raw data; calibrated on 37 worked samples. |
+| **Tests** | 99 unit tests (`uv run pytest`), including fake-LLM graph tests. |
+| **Honest status** | 272 of 500 plans were written by the LLM agent; 228 come from the reference allocation rule (see Results). |
+
+## Design decisions worth a look
+- **The model never does the math.** Rates, costs, net value, caps and the unallocated amount are computed in
+  code and checked by a verifier; the model chooses and explains. This keeps arithmetic
+  errors out of the model's hands.
+- **The evidence cutoff lives in SQL views, not in prompts.** Nothing published after `as_of` can reach the
+  model, and a result counts as confirmed only once it has settled. Spend limits are versioned (in effect vs
+  announced but not yet effective).
+- **Deviations must be justified.** The planner starts from a reference allocation and may differ only by citing
+  a rule stated in the request.
+- **Fail closed.** If the verifier rejects a plan twice, a verified fallback is written instead of a guess.
+- **Small bugs found by testing against samples:** shared per-scope caps (22/37 -> 37/37 sample allocations),
+  float-style rounding to match published values, and a rule-versus-ask confusion in the interpret prompt.
 
 ## How it works
 `LLM = judgment and writing; code = arithmetic, cutoff rules and hard constraints.`
@@ -47,6 +71,15 @@ request -> N0 guards -> N2 interpret (LLM) -> N4 judge evidence (LLM, only if ne
 `scripts/run_eval.py` checks every case on Evidence, Reasoning and Decision, re-deriving everything from the data
 (see `evaluation/evaluation.md`), and calibrates against the worked samples. `evaluation/usage_report.md` has the
 token and cost report. An optional LLM judge (`--llm-judge`) is advisory and was not used.
+
+## Repo map
+```
+src/orchestra/  data/ metrics/ schemas/ guards/ llm/ creative/ graph/ tools/ run/ eval/   verify.py
+scripts/        run_agent.py  run_parallel.py  finalize_output.py  run_eval.py  package_submission.py
+tests/          99 tests         docs/  architecture + Mermaid diagrams         notebooks/  data exploration
+evaluation/     evaluation.md (verdict per case) and usage_report.md              artifacts/creative/  88 cached descriptions
+```
+The challenge dataset is not in the repo; point `DATASET_DIR` at your copy.
 
 ## Run it
 ```
