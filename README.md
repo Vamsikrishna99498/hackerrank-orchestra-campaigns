@@ -12,7 +12,7 @@ an A/B test. Output: `output.csv` (8-column schema from `problem_statement.md`).
 | **Approach** | Hybrid: the LLM does judgment and writing; code does arithmetic, cutoff rules and hard constraints. |
 | **Stack** | Python, LangGraph / LangChain, pydantic, SQLite + SQL views, OpenCV, pytest, ruff, uv. Models: Gemini 3.5 Flash-Lite, Groq `gpt-oss-120b`. |
 | **Evaluator** | 13 checks per case across Evidence, Reasoning and Decision, re-derived from raw data; calibrated on 37 worked samples. |
-| **Tests** | 99 unit tests (`uv run pytest`), including fake-LLM graph tests. |
+| **Tests** | 102 unit tests (`uv run pytest`), including fake-LLM graph tests. |
 | **Honest status** | 272 of 500 plans were written by the LLM agent; 228 come from the reference allocation rule (see Results). |
 
 ## Design decisions worth a look
@@ -76,7 +76,7 @@ token and cost report. An optional LLM judge (`--llm-judge`) is advisory and was
 ```
 src/orchestra/  data/ metrics/ schemas/ guards/ llm/ creative/ graph/ tools/ run/ eval/   verify.py
 scripts/        run_agent.py  run_parallel.py  finalize_output.py  run_eval.py  package_submission.py
-tests/          99 tests         docs/  architecture + Mermaid diagrams         notebooks/  data exploration
+tests/          102 tests         docs/  architecture + Mermaid diagrams         notebooks/  data exploration
 evaluation/     evaluation.md (verdict per case) and usage_report.md              artifacts/creative/  88 cached descriptions
 ```
 The challenge dataset is not in the repo; point `DATASET_DIR` at your copy.
@@ -90,6 +90,17 @@ uv run python scripts/run_parallel.py --models "google_genai|gemini-3.5-flash-li
 uv run python scripts/finalize_output.py          # complete output.csv (reference-rule plan for unfinished cases)
 uv run python scripts/run_eval.py --checkpoint checkpoints/scored_final.jsonl --usage-report
 ```
+
+## Observe the agent in LangSmith Studio
+```
+uv sync --group dev
+uv run langgraph dev           # opens Studio; run the graph with {"case_id": "case_17"}
+```
+`langgraph.json` points at `src/orchestra/studio.py`. Studio shows each node (guards, interpret, judge, plan,
+write) with its inputs and outputs, and lets you re-run from any step. It needs a free LangSmith login in the
+browser; put `LANGSMITH_API_KEY` in `.env` only if you want it. Keep `LANGSMITH_TRACING=false` (the default) to
+send nothing to LangSmith's cloud; turning tracing on uploads prompts and request data. If your browser blocks
+`localhost` (Safari, Brave), add `--tunnel`.
 
 ## Known limitations
 - Models are free-tier and unequal (Gemini 3.5 Flash-Lite on two keys, Groq `gpt-oss-120b`); Mistral keys were
