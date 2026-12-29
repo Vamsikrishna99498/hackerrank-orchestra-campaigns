@@ -20,3 +20,9 @@ checkpoints/
 
 # LangGraph dev server state
 .langgraph_api/
+
+# local-only: archived previous run, transcript build, chat export
+old_outputs/
+transcript_build/
+submission/transcript_submission.zip
+2026-*-hey-we-are-doing-a-green-project-*.txt
