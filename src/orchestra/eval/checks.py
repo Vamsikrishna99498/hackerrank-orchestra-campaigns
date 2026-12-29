@@ -302,7 +302,7 @@ def evaluate_row(
                 )
     add("R4_creative_claims_grounded", "reasoning", not bad, "; ".join(bad[:3]), sev="warning")
 
-    m = msgs({"TEXT_ARTIFACT", "RATIONALE_EMPTY"})
+    m = msgs({"TEXT_ARTIFACT", "RATIONALE_EMPTY", "RATIONALE_TOO_LONG"})
     add("R5_clean_text", "reasoning", not m, "; ".join(m))
 
     pending = any(d["secondary_status"] == "pending" for ds in delivs.values() for d in ds) or any(

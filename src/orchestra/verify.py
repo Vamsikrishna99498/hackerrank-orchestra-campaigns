@@ -18,6 +18,7 @@ from orchestra.metrics.decision import build_case_metrics
 from orchestra.schemas.output import CasePlan
 from orchestra.schemas.request import MarketingRequest
 
+MAX_RATIONALE_CHARS = 3000  # normal rationales run 400-1,100 chars; a runaway loop is far longer
 _SELF_TALK = re.compile(r"\?|\bwait\b|\bactually,|\bhmm\b|\blet me\b", re.IGNORECASE)
 
 
@@ -158,6 +159,13 @@ def verify_plan(
     for where, text in texts:
         if _SELF_TALK.search(text):
             bad("TEXT_ARTIFACT", f"{where} contains unfinished reasoning or a question; rewrite it")
+
+    if len(plan.rationale) > MAX_RATIONALE_CHARS:
+        bad(
+            "RATIONALE_TOO_LONG",
+            f"rationale is {len(plan.rationale):,} characters; rewrite it in under "
+            f"{MAX_RATIONALE_CHARS:,} (a few short paragraphs)",
+        )
 
     # ---- completeness of the written parts
     if not plan.rationale.strip():
