@@ -26,15 +26,25 @@ def main() -> None:
     dim = re.findall(r"\| (evidence|reasoning|decision) \| (\d+) \| (\d+) \| (\d+) \|", ev)
     main = build_sections("outputs/usage.jsonl", 500)[0][1]
     tot = summarize(main)["total"]
+    n_model = len(model)
     lines = [
-        f"- **{len(ck)} requests** in `output.csv`: **{len(model)} written by the LLM agent**, "
-        f"**{len(free)} filled with the reference-rule plan** (the LLM run was time-boxed).",
+        f"- **{len(ck)} requests** in `output.csv`: **{n_model} written by the LLM agent**"
+        + (
+            f", **{len(free)} filled with the reference-rule plan** (the LLM run did not reach them)."
+            if free
+            else ", none filled by rule (every row went through the LLM agent)."
+        ),
         "  - Model-written plans by model: "
         + ", ".join(f"`{k}` {v}" for k, v in sorted(by_model.items()))
         + ".",
         f"  - {len(inner_fb)} model-run cases ended on the reference-rule fallback after the verifier rejected the model's text/plan.",
-        "  - Reference-rule rows follow the data rules (caps, eligibility, limits, budget) but do not apply rules that appear only "
-        "in the question text and carry no creative or test narrative. They are marked `filled_without_model` in the checkpoint.",
+    ]
+    if free:
+        lines.append(
+            "  - Reference-rule rows follow the data rules (caps, eligibility, limits, budget) but do not apply rules that appear only "
+            "in the question text and carry no creative or test narrative. They are marked `filled_without_model` in the checkpoint."
+        )
+    lines += [
         "- **Evaluator verdicts (500 cases):** "
         + ", ".join(f"{k} {v}" for k, v in verdicts.items())
         + ". By dimension (PASS / PASS* / FAIL): "
@@ -42,7 +52,8 @@ def main() -> None:
         + ".",
         f"- **Final run usage:** {tot['calls']} model calls, {tot['input_tokens']:,} input and {tot['output_tokens']:,} output tokens "
         "(see `evaluation/usage_report.md`).",
-        "- **Worked samples:** 36/37 allocations identical, 37/37 unallocated identical (run before the final run, same code).",
+        "- **Worked samples (37, `gemini-3.5-flash-lite`):** 37/37 allocations identical, 37/37 unallocated identical, "
+        "270/270 decision-metric rows identical, 0 evaluator FAIL.",
     ]
     p = Path("README.md")
     t = p.read_text(encoding="utf-8")

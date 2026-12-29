@@ -89,21 +89,28 @@ def main() -> int:
     c = {v: sum(e.verdict == v for e in evals) for v in ("PASS", "PASS*", "FAIL")}
     print(f"evaluated {len(evals)} case(s): {c}; not run: {len(missing)}; wrote {out}")
     if args.usage_report:
-        from orchestra.eval.usage_sections import build_sections
+        from orchestra.eval.usage_sections import build_sections, plan_call_profile
 
         prices = {
             "gemini-3.5-flash-lite": (0.30, 2.50)
         }  # list price; other models: no price applied
+        sections = build_sections(s.usage_log_path, len(evals) or 1)
+        by_model = sum(1 for r in ckpt.values() if r.get("meta", {}).get("model"))
+        profile = plan_call_profile(sections[0][1])
+        note = (
+            f"Of the {len(evals)} requests, {by_model} were completed by the models (usage below)."
+        )
+        if by_model < len(evals):
+            note += " The rest received the reference-rule plan and used no tokens."
+        note += " Cached replays carry the original call's tokens. Average output tokens per planner call: "
+        note += (
+            "; ".join(f"{m} {avg:,} ({n} calls)" for m, (n, avg) in sorted(profile.items())) + "."
+        )
         write_usage_report(
-            build_sections(s.usage_log_path, len(evals) or 1),
+            sections,
             Path(args.out_dir) / "usage_report.md",
             prices=prices,
-            note=(
-                f"Of the {len(evals)} requests, "
-                f"{sum(1 for r in ckpt.values() if r.get('meta', {}).get('model'))} were completed by the "
-                "models (usage below); the rest received the reference-rule plan and used no "
-                "tokens. Cached replays carry the original call's tokens."
-            ),
+            note=note,
         )
         print(f"wrote {Path(args.out_dir) / 'usage_report.md'}")
     return 0
