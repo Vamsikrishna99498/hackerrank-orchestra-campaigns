@@ -28,8 +28,10 @@ def check_request(req: MarketingRequest) -> list[GuardIssue]:
     def err(field: str, msg: str) -> None:
         issues.append(GuardIssue(level="error", field=field, message=msg))
 
-    if req.budget_usd <= 0:
-        err("budget_usd", "budget must be positive")
+    if req.budget_usd < 0:
+        err(
+            "budget_usd", "budget must not be negative"
+        )  # $0 is valid: nothing to fund, still analyse
     if req.as_of > req.decision_deadline:
         err("as_of", "evidence cutoff is after the decision deadline")
     if not 0 <= req.secondary_limit_pct <= 100:

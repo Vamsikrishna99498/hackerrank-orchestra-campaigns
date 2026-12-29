@@ -32,10 +32,14 @@ def test_clean_request_has_no_issues():
 
 def test_errors_are_detected():
     issues = check_request(
-        make(budget_usd=0, as_of=date(2026, 6, 9), secondary_limit_pct=150, question="  ")
+        make(budget_usd=-5, as_of=date(2026, 6, 9), secondary_limit_pct=150, question="  ")
     )
     assert {i.field for i in issues} == {"budget_usd", "as_of", "secondary_limit_pct", "question"}
     assert has_errors(issues)
+
+
+def test_zero_budget_is_a_valid_request():
+    assert check_request(make(budget_usd=0)) == []
 
 
 def test_net_value_without_value_is_only_a_warning():
