@@ -17,3 +17,6 @@ __pycache__/
 .cache/
 outputs/
 checkpoints/
+
+# LangGraph dev server state
+.langgraph_api/
