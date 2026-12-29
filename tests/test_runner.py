@@ -132,3 +132,16 @@ def test_output_csv_follows_request_order_and_reports_missing(repo, samples, tmp
     assert (n, missing) == (1, ["case_12"])
     rows = list(csv.DictReader(out.open(encoding="utf-8")))
     assert list(rows[0]) == OUTPUT_COLUMNS and rows[0]["case_id"] == "case_01"
+
+
+def test_studio_graph_takes_only_a_case_id(repo, samples):
+    from orchestra.studio import build_studio_graph
+
+    backend = FakeBackend(responder)
+    client = LLMClient(backend, requests_per_minute=0, sleep=lambda s: None, max_retries=0)
+    store = CreativeStore(ROOT / "artifacts/creative")
+    graph = build_studio_graph(client, repo, samples, store)
+    state = graph.invoke({"case_id": "case_01"})
+    assert state["row"]["case_id"] == "case_01" and len(backend.calls) == 2
+    with pytest.raises(KeyError, match="unknown case_id"):
+        graph.invoke({"case_id": "nope"})
